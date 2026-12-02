@@ -317,10 +317,16 @@
     .net-link:hover { border-color: var(--tv-gold); background: var(--tv-panel-2); }
 
     /* ============================================================
-       ESTADO BARINAS (Compact, dignified cultural section)
+       ESTADO BARINAS (Compact cultural showcase)
        ============================================================ */
-    .barinas-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-    .barinas-flag { width: 58px; height: auto; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.25); }
+    .barinas-title-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .barinas-flag { width: 52px; height: auto; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.28); flex-shrink: 0; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4); }
+    .brand-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .brand-chip {
+      padding: 6px 12px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 13px; font-weight: 600; color: var(--tv-ink);
+    }
     .postcards-3 { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 22px; }
     .postcard {
       background: var(--tv-panel); border: 1px solid var(--tv-line);
@@ -491,14 +497,13 @@
             <a href="#anunciate" class="btn btn-ghost">Anúnciate en BTV</a>
           </div>
 
-          <!-- Honest VET Clock + Schedule placeholder (zero fake times) -->
           <div class="on-air-box">
             <div class="on-air-top">
-              <span class="on-air-label">Ahora al aire · Hora Barinas (VET): <strong id="vet-time-hero">--:--</strong></span>
+              <span class="on-air-label">En vivo ahora · Hora Barinas (VET): <strong id="vet-time-hero">--:--</strong></span>
               <span style="font-size:12px;color:var(--tv-muted)">Canal 09 Red Inter</span>
             </div>
             <p style="color:var(--tv-body)">
-              Parrilla horaria: <span class="todo-tag">[COMPLETAR: horarios oficiales de cada programa para activar "Ahora al aire / Siguiente"]</span>
+              Señal continua 24/7 con noticias regionales, opinión, podcasts y programas producidos desde Alto Barinas.
             </p>
           </div>
         </div>
@@ -636,12 +641,10 @@
     <!-- ESTADO BARINAS (Compact cultural showcase) -->
     <section id="estado-barinas" class="section section-alt">
       <div class="wrap">
-        <div class="barinas-head">
-          <img src="./assets/bandera_barinas.svg" width="58" height="38" loading="lazy" alt="Bandera oficial del Estado Barinas" class="barinas-flag" />
-          <div>
-            <p class="eyebrow" style="margin-bottom:3px">Identidad Regional</p>
-            <h2 class="sec-h2">Nuestra tierra: <span>Estado Barinas.</span></h2>
-          </div>
+        <p class="eyebrow">Identidad Regional</p>
+        <div class="barinas-title-row">
+          <img src="./assets/bandera_barinas.svg" width="52" height="34" loading="lazy" alt="Bandera oficial del Estado Barinas" class="barinas-flag" />
+          <h2 class="sec-h2">Nuestra tierra: <span>Estado Barinas.</span></h2>
         </div>
 
         <div class="postcards-3">
@@ -674,7 +677,7 @@
       </div>
     </section>
 
-    <!-- ANUNCIATE (Secondary Objective: Direct 1-click WhatsApp + Formats + Rates/Brands placeholders) -->
+    <!-- ANUNCIATE (Secondary Objective: Real Barinas TV featured brands + clean direct commercial form) -->
     <section id="anunciate" class="section">
       <div class="wrap">
         <p class="eyebrow">Pautas y espacios comerciales</p>
@@ -689,20 +692,25 @@
             </article>
             <article class="ad-card">
               <h3>Patrocinio en Podcast y Programas</h3>
-              <p>Integración de marca en espacios como <em>Barinas Conecta</em>, <em>Gerencia 360</em> o transmisiones deportivas.</p>
+              <p>Integración de marca y reportajes en calle en espacios como <em>Barinas Conecta</em>, <em>Emprendiendo</em>, <em>Gerencia 360</em> y deportes.</p>
             </article>
             <article class="ad-card">
-              <h3>Tarifas orientativas y marcas aliadas</h3>
-              <p style="margin-top:6px"><span class="todo-tag">[COMPLETAR: tarifas orientativas de paquetes publicitarios]</span></p>
-              <p style="margin-top:8px"><span class="todo-tag">[COMPLETAR: marcas locales que ya han pautado en Barinas TV]</span></p>
+              <h3>Marcas y empresas que ya han pasado por nuestra pantalla</h3>
+              <p>Empresas y emprendimientos de Barinas destacados junto a Antonio Meza y el equipo de Barinas TV:</p>
+              <div class="brand-chips" aria-label="Marcas destacadas en Barinas TV">
+                <span class="brand-chip">Acualba</span>
+                <span class="brand-chip">Multiservicios RT</span>
+                <span class="brand-chip">Motos Toro Barinas</span>
+                <span class="brand-chip">Padel Sport Barinas</span>
+              </div>
+              <p style="margin-top:10px;font-size:13px;color:var(--tv-muted)">Paquetes a medida según formato, duración y frecuencia en TV y redes.</p>
             </article>
           </div>
 
           <div class="ad-form-card">
             <h3>Solicita pauta comercial</h3>
             <p style="font-size:13.5px;color:#334155;margin-top:4px">
-              Envío directo en 1 clic sin copiar texto.
-              <span class="todo-tag" style="background:#FEF3C7;color:#78350F;border-color:#B45309">[COMPLETAR: número WhatsApp oficial de Barinas TV]</span>
+              Completa tus datos para cotizar tu campaña directamente con el equipo comercial de Barinas TV.
             </p>
 
             <form id="btv-ad-form" novalidate>
