@@ -377,6 +377,8 @@
     .f-inp::placeholder { color: #475569; }
     .f-inp:focus { border-color: var(--tv-red); }
     textarea.f-inp { min-height: 82px; resize: vertical; }
+    .ad-chk { display: flex; align-items: flex-start; gap: 10px; margin-top: 12px; font-size: 13.5px; color: #334155; cursor: pointer; }
+    .ad-chk input { width: 19px; height: 19px; margin-top: 2px; accent-color: var(--tv-red); flex-shrink: 0; }
     .ad-status { display: none; margin-top: 12px; padding: 12px 14px; border-radius: 10px; font-size: 14px; font-weight: 600; }
     .ad-status.err { display: block; background: #FEE2E2; color: #7F1D1D; border: 1px solid #DC2626; }
     .ad-status.ok { display: block; background: #DCFCE7; color: #14532D; border: 1px solid #16A34A; }
@@ -760,6 +762,11 @@
                 </div>
               </div>
 
+              <label class="ad-chk">
+                <input id="ad-consent" type="checkbox" required />
+                <span>Acepto la <button type="button" data-legal="privacidad" style="color:#B91C1C;text-decoration:underline;font-weight:700">Política de Privacidad</button> para enviar esta consulta comercial.</span>
+              </label>
+
               <div id="btv-ad-status" class="ad-status" role="status" aria-live="polite"></div>
               <button type="submit" class="btn btn-live btn-full" style="margin-top:12px">Enviar consulta comercial →</button>
             </form>
@@ -798,6 +805,8 @@
           <ul class="footer-ul">
             <li><button type="button" data-legal="privacidad">Política de Privacidad</button></li>
             <li><button type="button" data-legal="terminos">Términos de Uso</button></li>
+            <li><button type="button" data-legal="cookies">Política de Cookies</button></li>
+            <li><button type="button" data-legal="datos">Eliminación de Datos</button></li>
             <li><button type="button" data-legal="derechos">Derechos y Créditos</button></li>
           </ul>
         </div>
@@ -971,9 +980,10 @@
       const phone = document.getElementById("ad-phone").value.trim();
       const fmt = document.getElementById("ad-format").value;
       const msg = document.getElementById("ad-msg").value.trim();
-      if (!name || !phone || !msg) {
+      const consent = document.getElementById("ad-consent").checked;
+      if (!name || !phone || !msg || !consent) {
         adStatus.className = "ad-status err";
-        adStatus.textContent = "Completa nombre/empresa, teléfono WhatsApp y el objetivo de tu campaña.";
+        adStatus.textContent = "Completa todos los campos obligatorios y acepta la Política de Privacidad.";
         return;
       }
       const text = `Hola Barinas TV, solicito información para pautar:\n• Empresa/Marca: ${name}\n• WhatsApp: ${phone}\n• Formato: ${fmt}\n• Campaña: ${msg}`;
@@ -1002,6 +1012,19 @@
         body: [
           "Este portal ofrece acceso informativo a la señal abierta web de Barinas TV (Canal 09 Red Inter) y a episodios publicados en su canal oficial de YouTube.",
           "La disponibilidad de la transmisión en vivo depende del proveedor externo de streaming web (Lorini) y de la conexión a internet del visitante."
+        ]
+      },
+      cookies: {
+        title: "Política de Cookies — Barinas TV",
+        body: [
+          "Este sitio web NO instala cookies propias de rastreo, analítica ni publicidad al navegar por la página.",
+          "Los reproductores externos de señal en vivo (Lorini) y episodios bajo demanda (YouTube en modo privacidad mejorada youtube-nocookie.com) solo se cargan cuando haces clic en reproducir, momento en el que dichos proveedores pueden aplicar sus propias cookies técnicas."
+        ]
+      },
+      datos: {
+        title: "Eliminación de Datos",
+        body: [
+          "Este portal estático no guarda bases de datos ni perfiles de usuario. Si enviaste una consulta comercial por nuestros canales oficiales y deseas que eliminemos tus datos de contacto, escríbenos por mensaje directo a @barinastvoficial en Instagram."
         ]
       },
       derechos: {
