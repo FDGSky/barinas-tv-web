@@ -78,7 +78,7 @@
     /* Buttons (min 46px touch target) */
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      min-height: 46px; padding: 11px 20px; border-radius: 10px;
+      min-height: 46px; padding: 11px 20px; border-radius: 6px;
       font-size: 14px; font-weight: 700; line-height: 1.2;
       transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
     }
@@ -144,9 +144,7 @@
        HERO: LIVE PLAYER ABOVE THE FOLD (ZERO EMPTY BLACK VOID!)
        ============================================================ */
     .tv-hero {
-      background:
-        radial-gradient(ellipse 60% 55% at 80% 25%, rgba(225, 29, 42, 0.16) 0%, transparent 65%),
-        linear-gradient(180deg, #0D1017 0%, #080A0F 100%);
+      background: #080A0F;
       padding: 32px 0 40px;
       border-bottom: 1px solid var(--tv-line);
     }
@@ -170,7 +168,7 @@
 
     /* Now on Air + VET schedule status */
     .on-air-box {
-      margin-top: 20px; padding: 14px 16px; border-radius: 14px;
+      margin-top: 20px; padding: 14px 16px; border-radius: 8px;
       background: var(--tv-panel); border: 1px solid var(--tv-line);
       display: flex; flex-direction: column; gap: 6px; font-size: 13.5px;
     }
@@ -180,7 +178,7 @@
     /* 16:9 Live Signal Monitor right in the hero */
     .live-player-card {
       background: var(--tv-panel); border: 1px solid rgba(255, 255, 255, 0.18);
-      border-radius: 18px; overflow: hidden;
+      border-radius: 10px; overflow: hidden;
       box-shadow: 0 28px 56px -22px rgba(0, 0, 0, 0.7);
     }
     .player-stage {
@@ -216,15 +214,16 @@
     }
     .player-bar a { color: var(--tv-gold); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 
-    /* Non-duplicated Broadcast Ribbon (respects prefers-reduced-motion) */
+    /* Quiet Editorial Broadcast Metadata Strip */
     .tv-ribbon {
-      background: var(--tv-red); color: #FFFFFF;
-      padding: 10px 0; font-size: 13px; font-weight: 600;
+      background: #0C0F17; color: var(--tv-muted);
+      border-bottom: 1px solid var(--tv-line);
+      padding: 13px 0; font-size: 12.5px; font-weight: 500; letter-spacing: 0.03em;
     }
     .tv-ribbon-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 18px; }
 
     /* Shared section styling */
-    .section { padding: 52px 0; }
+    .section { padding: 72px 0; }
     .section-alt { background: #0D111A; border-top: 1px solid var(--tv-line); border-bottom: 1px solid var(--tv-line); }
     .eyebrow {
       font-family: var(--font-sans); font-size: 13px; font-weight: 700;
@@ -254,14 +253,15 @@
     .shows-grid { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 24px; }
     .show-card {
       background: var(--tv-panel); border: 1px solid var(--tv-line);
-      border-radius: 16px; overflow: hidden;
+      border-radius: 10px; overflow: hidden;
       display: flex; flex-direction: column;
     }
     .show-thumb-btn {
       position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #0A0C10; border-bottom: 1px solid var(--tv-line);
     }
     .show-thumb-btn img { transition: transform 0.25s ease; }
-    .show-card:hover .show-thumb-btn img { transform: scale(1.03); }
+    .show-card { transition: border-color 0.35s cubic-bezier(0.22,1,0.36,1), transform 0.35s cubic-bezier(0.22,1,0.36,1); }
+    .show-card:hover { border-color: rgba(255,255,255,0.28); transform: translateY(-2px); }
     .show-thumb-btn img { width: 100%; height: 100%; object-fit: cover; }
     .show-play-badge {
       position: absolute; right: 10px; bottom: 10px;
@@ -289,14 +289,14 @@
     .timeline-grid { display: grid; grid-template-columns: 1fr; gap: 22px; margin-top: 24px; align-items: stretch; }
     .timeline-list { display: flex; flex-direction: column; gap: 14px; }
     .tl-item {
-      padding: 16px 18px; border-radius: 14px;
+      padding: 16px 18px; border-radius: 8px;
       background: var(--tv-panel); border: 1px solid var(--tv-line);
       border-left: 4px solid var(--tv-red);
     }
     .tl-year { font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--tv-gold); }
     .tl-item h3 { font-family: var(--font-display); font-size: 15px; margin-top: 3px; }
     .tl-item p { font-size: 14px; color: var(--tv-body); margin-top: 4px; }
-    .studio-photo { border-radius: 18px; overflow: hidden; border: 1px solid var(--tv-line); min-height: 280px; }
+    .studio-photo { border-radius: 10px; overflow: hidden; border: 1px solid var(--tv-line); min-height: 280px; }
     .studio-photo img { width: 100%; height: 100%; object-fit: cover; }
 
     /* ============================================================
@@ -304,7 +304,7 @@
        ============================================================ */
     .social-grid { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 22px; }
     .tt-box {
-      padding: 20px; border-radius: 18px;
+      padding: 20px; border-radius: 10px;
       background: var(--tv-panel); border: 1px solid var(--tv-line);
       display: flex; flex-direction: column; gap: 14px;
     }
@@ -337,14 +337,14 @@
     .postcards-3 { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 22px; }
     .postcard {
       background: var(--tv-panel); border: 1px solid var(--tv-line);
-      border-radius: 16px; overflow: hidden;
+      border-radius: 10px; overflow: hidden;
     }
     .postcard img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
     .postcard-body { padding: 14px 16px; }
     .postcard-body h3 { font-family: var(--font-display); font-size: 14.5px; }
     .postcard-body p { font-size: 13.5px; color: var(--tv-body); margin-top: 4px; }
     .muni-strip {
-      margin-top: 16px; padding: 14px 16px; border-radius: 14px;
+      margin-top: 16px; padding: 14px 16px; border-radius: 8px;
       background: var(--tv-panel); border: 1px solid var(--tv-line);
       font-size: 13.5px; color: var(--tv-body);
     }
@@ -355,7 +355,7 @@
     .ad-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 24px; align-items: start; }
     .ad-formats { display: flex; flex-direction: column; gap: 12px; }
     .ad-card {
-      padding: 16px 18px; border-radius: 14px;
+      padding: 16px 18px; border-radius: 8px;
       background: var(--tv-panel); border: 1px solid var(--tv-line);
     }
     .ad-card h3 { font-family: var(--font-display); font-size: 15px; color: var(--tv-gold); }
@@ -364,7 +364,7 @@
     /* High-contrast light form card for WCAG AA readability */
     .ad-form-card {
       background: #F8FAFC; color: #0F172A;
-      border-radius: 20px; padding: 22px;
+      border-radius: 12px; padding: 22px;
       border: 1px solid rgba(255, 255, 255, 0.2);
     }
     .ad-form-card h3 { font-family: var(--font-display); font-size: 17px; color: #0F172A; }
@@ -402,7 +402,7 @@
     .modal-box {
       width: 100%; max-width: 780px; max-height: 90vh; overflow-y: auto;
       background: var(--tv-panel); color: #FFFFFF;
-      border: 1px solid var(--tv-line); border-radius: 18px; padding: 20px;
+      border: 1px solid var(--tv-line); border-radius: 10px; padding: 20px;
     }
     .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
     .modal-close { width: 44px; height: 44px; border-radius: 10px; background: var(--tv-panel-2); color: #FFFFFF; font-size: 18px; font-weight: 700; }
@@ -495,7 +495,7 @@
     <section id="en-vivo" class="tv-hero">
       <div class="wrap hero-grid">
         <div>
-          <span class="live-pill"><span class="live-dot" aria-hidden="true"></span> Canal 09 Red Inter · Señal Web 24/7</span>
+          <p style="font-size:12.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--tv-gold);margin-bottom:12px">Canal 09 Red Inter · Señal Web 24/7</p>
           <h1 class="hero-h1">La señal en vivo de <span>Barinas.</span></h1>
           <p class="hero-sub">
             Educar, informar y entretener desde la Ciudad Marquesa. Noticias regionales, opinión, gerencia, folklore y deporte en vivo las 24 horas.
@@ -534,7 +534,7 @@
           </div>
           <div class="player-bar">
             <span>Señal externa vía Lorini Web</span>
-            <span>¿No carga la señal? <a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer">Ver emisiones en YouTube ↗</a></span>
+            <span>¿No carga la señal? <a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer">Ver en YouTube</a></span>
           </div>
         </div>
       </div>
@@ -543,9 +543,9 @@
     <!-- CLEAN NON-DUPLICATED BROADCAST RIBBON -->
     <div class="tv-ribbon" aria-label="Resumen de señal">
       <div class="wrap tv-ribbon-inner">
-        <span>● CANAL 09 RED INTER · SEÑAL REGIONAL EN BARINAS</span>
-        <span>+1.200 VIDEOS EN ARCHIVO OFICIAL DE YOUTUBE</span>
-        <span>SEDE: URB. TERRAZAS DE ALTO BARINAS, CALLE 8</span>
+        <span>Canal 09 Red Inter · Barinas</span>
+        <span>+1.200 videos en YouTube</span>
+        <span>Alto Barinas, Calle 8</span>
       </div>
     </div>
 
@@ -555,7 +555,7 @@
         <div class="sec-head-row">
           <div>
             <p class="eyebrow">Producción Regional · +1.200 videos en YouTube</p>
-            <h2 class="sec-h2">Programación en <span>pantalla.</span></h2>
+            <h2 class="sec-h2">Programación en pantalla</h2>
           </div>
           <div class="filter-row" role="tablist" aria-label="Filtrar programas por categoría">
             <button type="button" class="filter-btn active" data-genre="all">Todos</button>
@@ -572,8 +572,7 @@
     <!-- HISTORIA: Honest Timeline (replaces confusing CH 01-04 channel metaphor) -->
     <section class="section section-alt">
       <div class="wrap">
-        <p class="eyebrow">Nuestra trayectoria</p>
-        <h2 class="sec-h2">Desde 2008 en <span>señal abierta.</span></h2>
+        <h2 class="sec-h2">Desde 2008 en señal abierta</h2>
 
         <div class="timeline-grid">
           <div class="timeline-list">
@@ -604,8 +603,7 @@
     <!-- TIKTOK & REDES (Balanced secondary weight; 46.5K mentioned ONCE) -->
     <section id="redes" class="section">
       <div class="wrap">
-        <p class="eyebrow">Comunidad digital</p>
-        <h2 class="sec-h2">Comunidad y <span>canales oficiales.</span></h2>
+        <h2 class="sec-h2">Canales oficiales</h2>
         <p class="sec-lead">Sigue clips diarios de la calle barinesa, programas completos y noticias en nuestras plataformas oficiales.</p>
 
         <div class="social-grid">
@@ -620,7 +618,7 @@
             <p style="font-size:14px;color:var(--tv-body)">
               Entrevistas cortas, reportajes de calle y momentos destacados de la programación de Barinas TV en formato vertical.
             </p>
-            <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Ver perfil en TikTok ↗</a>
+            <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Abrir @antoniomezabarinastv</a>
           </div>
 
           <div class="net-links">
@@ -653,7 +651,7 @@
         <p class="eyebrow">Identidad Regional</p>
         <div class="barinas-title-row">
           <img src="./assets/bandera_barinas.svg" width="52" height="34" loading="lazy" alt="Bandera oficial del Estado Barinas" class="barinas-flag" />
-          <h2 class="sec-h2">Nuestra tierra: <span>Estado Barinas.</span></h2>
+          <h2 class="sec-h2">Estado Barinas</h2>
         </div>
 
         <div class="postcards-3">
@@ -703,8 +701,7 @@
     <!-- ANUNCIATE (Secondary Objective: Real Barinas TV featured brands + clean direct commercial form) -->
     <section id="anunciate" class="section">
       <div class="wrap">
-        <p class="eyebrow">Pautas y espacios comerciales</p>
-        <h2 class="sec-h2">Impulsa tu marca en <span>Canal 09.</span></h2>
+        <h2 class="sec-h2">Pauta tu marca en Canal 09</h2>
         <p class="sec-lead">Lleva tu marca a la audiencia regional en Canal 09, señal web 24/7 y redes sociales oficiales.</p>
 
         <div class="ad-grid">
@@ -768,7 +765,7 @@
               </label>
 
               <div id="btv-ad-status" class="ad-status" role="status" aria-live="polite"></div>
-              <button type="submit" class="btn btn-live btn-full" style="margin-top:12px">Enviar consulta comercial →</button>
+              <button type="submit" class="btn btn-live btn-full" style="margin-top:12px">Enviar consulta comercial</button>
             </form>
           </div>
         </div>
@@ -786,7 +783,7 @@
             Sede: Urb. Terrazas de Alto Barinas, Calle 8, Casa 18 PP, Barinas 5201, Venezuela.
           </p>
           <p style="margin-top:8px">
-            <a href="https://www.google.com/maps/search/?api=1&query=Urbanizacion+Terrazas+de+Alto+Barinas+Calle+8+Barinas+Venezuela" target="_blank" rel="noopener noreferrer" style="color:var(--tv-gold);font-size:13.5px;font-weight:700;text-decoration:underline">Ver ubicación en Google Maps ↗</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Urbanizacion+Terrazas+de+Alto+Barinas+Calle+8+Barinas+Venezuela" target="_blank" rel="noopener noreferrer" style="color:var(--tv-gold);font-size:13.5px;font-weight:700;text-decoration:underline">Ver ubicación en Google Maps</a>
           </p>
         </div>
 
@@ -814,10 +811,10 @@
         <div>
           <div class="footer-h">Canales Oficiales</div>
           <ul class="footer-ul">
-            <li><a href="https://lorini.net/barinastv/" target="_blank" rel="noopener noreferrer">Lorini Web 24/7 ↗</a></li>
-            <li><a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer">YouTube Oficial ↗</a></li>
-            <li><a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer">Instagram @barinastvoficial ↗</a></li>
-            <li><a href="https://barinastvoficial.com.free/" target="_blank" rel="noopener noreferrer">barinastvoficial.com.free ↗</a></li>
+            <li><a href="https://lorini.net/barinastv/" target="_blank" rel="noopener noreferrer">Lorini Web 24/7</a></li>
+            <li><a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer">YouTube Oficial</a></li>
+            <li><a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer">Instagram @barinastvoficial</a></li>
+            <li><a href="https://barinastvoficial.com.free/" target="_blank" rel="noopener noreferrer">barinastvoficial.com.free</a></li>
           </ul>
         </div>
       </div>
@@ -838,7 +835,7 @@
       </div>
       <div id="yt-frame-wrap" class="yt-frame-wrap"></div>
       <div style="margin-top:12px;display:flex;justify-content:flex-end">
-        <a id="yt-ext-link" href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" style="color:var(--tv-gold);font-size:13.5px;font-weight:700;text-decoration:underline">Abrir en YouTube ↗</a>
+        <a id="yt-ext-link" href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" style="color:var(--tv-gold);font-size:13.5px;font-weight:700;text-decoration:underline">Abrir en YouTube</a>
       </div>
     </div>
   </div>
