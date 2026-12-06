@@ -4,9 +4,40 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0A0A0C" />
-  <title>Barinas TV — Señal En Vivo 24/7 · Canal 09</title>
-  <meta name="description" content="Barinas TV (Canal 09 Red Inter) en vivo 24/7. Programación regional de Barinas, archivo en YouTube, clips de Antonio Meza y pauta comercial." />
+  <title>Barinas TV — Señal Regional, Programas y Archivo · Canal 09</title>
+  <meta name="description" content="Barinas TV (Canal 09 Red Inter). Emisiones regionales de Barinas, entrevistas, archivo oficial en YouTube, clips de Antonio Meza y pauta comercial." />
+  <link rel="canonical" href="https://fdgsky.github.io/barinas-tv-web/" />
   <link rel="icon" href="./assets/btv_logo.webp" type="image/webp" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_VE" />
+  <meta property="og:site_name" content="Barinas TV" />
+  <meta property="og:title" content="Barinas TV — Tu Televisora Regional · Canal 09" />
+  <meta property="og:description" content="Programas, entrevistas en estudio, archivo oficial de Barinas TV, clips de Antonio Meza y pauta comercial en Barinas." />
+  <meta property="og:url" content="https://fdgsky.github.io/barinas-tv-web/" />
+  <meta property="og:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Barinas TV — Canal 09 · Tu Televisora Regional" />
+  <meta name="twitter:description" content="Periodismo regional, entrevistas en estudio, archivo oficial en YouTube y señal web desde Alto Barinas." />
+  <meta name="twitter:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BroadcastService",
+    "name": "Barinas TV (Canal 09)",
+    "broadcastDisplayName": "Barinas TV · Tu Televisora Regional",
+    "url": "https://fdgsky.github.io/barinas-tv-web/",
+    "areaServed": { "@type": "AdministrativeArea", "name": "Estado Barinas, Venezuela" },
+    "sameAs": [
+      "https://www.youtube.com/@barinastv.tutelevisora8383",
+      "https://www.instagram.com/barinastvoficial/",
+      "https://www.tiktok.com/@antoniomezabarinastv",
+      "https://www.facebook.com/barinastv.tutelevisoraregional/",
+      "https://x.com/barinastv_09"
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -30,7 +61,7 @@
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; overflow-x: clip; -webkit-text-size-adjust: 100%; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; overflow-x: clip; -webkit-text-size-adjust: 100%; }
     body {
       font-family: var(--font-body);
       font-size: 16px;
@@ -390,11 +421,26 @@
     }
     .f-inp:focus { border-color: var(--brass); outline: none; }
     textarea.f-inp { min-height: 92px; resize: vertical; }
-    .chk-row { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--muted); cursor: pointer; }
-    .chk-row input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--crimson); flex-shrink: 0; }
-    .form-msg { display: none; padding: 12px 14px; border-radius: 2px; font-size: 14px; font-weight: 600; margin-bottom: 10px; }
+    .chk-row { display: flex; align-items: flex-start; gap: 11px; font-size: 14px; color: var(--muted); cursor: pointer; }
+    .chk-row input {
+      appearance: none; -webkit-appearance: none;
+      width: 20px; height: 20px; min-width: 20px; margin-top: 2px;
+      border-radius: 2px; border: 1.5px solid var(--hairline-strong);
+      background: #0A0A0C; cursor: pointer; position: relative; flex-shrink: 0;
+    }
+    .chk-row input:checked { background: var(--crimson); border-color: var(--crimson); }
+    .chk-row input:checked::after {
+      content: ""; position: absolute; left: 5px; top: 1px; width: 6px; height: 11px;
+      border: solid #FFF; border-width: 0 2px 2px 0; transform: rotate(45deg);
+    }
+    .form-msg { display: none; padding: 13px 14px; border-radius: 2px; font-size: 14px; font-weight: 500; margin-bottom: 12px; line-height: 1.5; }
     .form-msg.err { display: block; background: rgba(217, 22, 30, 0.16); color: #FCA5A5; border: 1px solid var(--crimson); }
-    .form-msg.ok { display: block; background: rgba(34, 197, 94, 0.15); color: #86EFAC; border: 1px solid #22C55E; }
+    .form-msg.ok { display: block; background: rgba(242, 239, 233, 0.05); color: var(--parchment); border: 1px solid var(--brass); }
+    .ad-summary-pre {
+      margin: 8px 0 10px; padding: 10px 12px; background: #0A0A0C; border: 1px solid var(--hairline);
+      font-family: var(--font-body); font-size: 13px; color: var(--body); white-space: pre-wrap;
+    }
+    .ad-summary-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
     /* ===== CENTERED EDITORIAL FAQ ===== */
     .faq-list { max-width: 820px; margin: 0 auto; border-top: 1px solid var(--hairline); }
@@ -429,9 +475,16 @@
     .f-ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--body); }
     .f-ul a, .f-ul button { min-height: 32px; display: inline-flex; align-items: center; text-align: left; }
     .f-ul a:hover, .f-ul button:hover { color: var(--parchment); text-decoration: underline; }
-    .f-bot { margin-top: 22px; font-size: 13.5px; color: var(--muted); display: flex; flex-direction: column; gap: 6px; }
+    .f-bot { margin-top: 22px; font-size: 13.5px; color: var(--muted); display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+    .footer-cookie-btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      border: 1px solid var(--hairline-strong); border-radius: 2px;
+      padding: 6px 12px; font-family: var(--font-tech); font-size: 12.5px;
+      color: var(--brass); letter-spacing: 0.04em;
+    }
+    .footer-cookie-btn:hover { background: var(--parchment); color: #0A0A0C; border-color: var(--parchment); }
 
-    /* ===== MODALS & COOKIE TOAST ===== */
+    /* ===== MODALS ===== */
     .modal-bg {
       position: fixed; inset: 0; z-index: 340; background: rgba(5, 5, 7, 0.90); backdrop-filter: blur(8px);
       display: none; align-items: center; justify-content: center; padding: 16px;
@@ -444,19 +497,11 @@
     .yt-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
     .yt-wrap.vertical { aspect-ratio: 9 / 16; max-height: 70vh; margin: 0 auto; }
     .yt-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .cue-item.playing { background: rgba(217, 22, 30, 0.14); border-left: 2px solid var(--crimson); }
 
-    .cookie-bar {
-      position: fixed; right: 18px; bottom: 18px; z-index: 220; max-width: 420px;
-      background: #121318; color: var(--parchment); border: 1px solid var(--hairline-strong);
-      border-radius: 2px; padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    @media (max-width: 639px) {
+      .cinema-actions .btn-sharp { width: 100%; }
     }
-    .cookie-bar.hidden { display: none; }
-    .cookie-bar p { margin: 0; font-size: 13.5px; color: var(--body); }
-    .cookie-actions { display: flex; gap: 6px; flex-shrink: 0; }
-    .cookie-link { min-height: 34px; padding: 0 10px; border: 1px solid var(--hairline-strong); font-family: var(--font-tech); font-size: 12.5px; color: var(--parchment); }
-    .cookie-ok { min-height: 34px; padding: 0 12px; background: var(--crimson); color: #FFF; font-family: var(--font-tech); font-size: 12.5px; font-weight: 700; }
-
-    @media (max-width: 639px) { .cookie-bar { left: 10px; right: 10px; bottom: 8px; max-width: none; } }
     @media (min-width: 640px) {
       #nav-live-btn { display: inline-flex; }
       .timecode { display: inline-flex; }
@@ -473,7 +518,7 @@
       .screening-grid { grid-template-columns: 1.15fr 0.85fr; }
       .ad-grid { grid-template-columns: 0.96fr 1.04fr; }
       .f-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; }
-      .f-bot { flex-direction: row; justify-content: space-between; }
+      .f-bot { flex-direction: row; justify-content: space-between; align-items: center; }
     }
     @media (prefers-reduced-motion: reduce) {
       .reel-track, .reel-frame { transition: none !important; }
@@ -534,38 +579,38 @@
 
       <div class="wrap cinema-inner">
         <div class="cinema-meta">
-          <span id="bb-pill" class="live-mark">● EN VIVO 24/7</span>
+          <span id="bb-pill" class="live-mark">● CANAL 09 · RED INTER</span>
           <span>/</span>
-          <span id="bb-meta">CANAL 09 RED INTER · BARINAS · DESDE 2008</span>
+          <span id="bb-meta">ALTO BARINAS · DESDE 2008</span>
         </div>
         <h1 id="bb-title" class="cinema-title">Barinas TV <em>en Vivo</em></h1>
         <p id="bb-desc" class="cinema-lead">
-          Señal abierta las 24 horas desde Alto Barinas. Periodismo regional, entrevistas en estudio, análisis económico, cultura llanera y cobertura deportiva.
+          Televisión regional desde Alto Barinas. Periodismo local, entrevistas en estudio, análisis económico, cultura llanera y cobertura deportiva.
         </p>
         <div class="cinema-actions">
           <button type="button" id="bb-primary-btn" class="btn-sharp btn-parchment">
-            ▶ <span id="bb-primary-txt">Reproducir Señal</span>
+            ▶ <span id="bb-primary-txt">Ver Emisión y Canal</span>
           </button>
-          <a href="#programas" class="btn-sharp btn-wire">Explorar Programación</a>
+          <a href="#programas" class="btn-sharp btn-wire">Ver Programas y Episodios</a>
         </div>
       </div>
 
       <div class="chapter-rail">
         <div class="wrap">
           <div class="chapter-grid" role="tablist" aria-label="Destacados de portada">
-            <button type="button" class="chapter-btn active" data-slide="0">
-              <span class="chap-num">01 · Señal 24/7</span>
+            <button type="button" class="chapter-btn active" data-slide="0" role="tab" aria-selected="true">
+              <span class="chap-num">01 · Canal 09</span>
               <span class="chap-name">Barinas TV En Vivo</span>
             </button>
-            <button type="button" class="chapter-btn" data-slide="1">
+            <button type="button" class="chapter-btn" data-slide="1" role="tab" aria-selected="false">
               <span class="chap-num">02 · Noticiero</span>
               <span class="chap-name">Panorama Informativo</span>
             </button>
-            <button type="button" class="chapter-btn" data-slide="2">
+            <button type="button" class="chapter-btn" data-slide="2" role="tab" aria-selected="false">
               <span class="chap-num">03 · Entrevistas</span>
               <span class="chap-name">Barinas Conecta</span>
             </button>
-            <button type="button" class="chapter-btn" data-slide="3">
+            <button type="button" class="chapter-btn" data-slide="3" role="tab" aria-selected="false">
               <span class="chap-num">04 · Archivo</span>
               <span class="chap-name">Historia de BTV</span>
             </button>
@@ -574,27 +619,27 @@
       </div>
     </section>
 
-    <!-- BROADCAST CONTROL ROOM (LIVE 24/7 + CUE SHEET) -->
+    <!-- BROADCAST CONTROL ROOM (RELIABLE YOUTUBE MONITOR + DIRECT LORINI LINK) -->
     <section id="en-vivo" class="sec-band live-band">
       <div class="wrap">
         <div class="ed-head">
           <div>
             <span class="ed-index">Emisión Continua · Canal 09</span>
-            <h2 class="ed-title">Señal en Vivo 24/7</h2>
+            <h2 class="ed-title">Cabina y Señal de Barinas TV</h2>
           </div>
-          <a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" style="font-family:var(--font-tech);font-size:13px;color:var(--brass);text-transform:uppercase;letter-spacing:0.06em;text-decoration:underline">Respaldo en YouTube ↗</a>
+          <a href="https://lorini.net/barinastv/" target="_blank" rel="noopener noreferrer" class="btn-sharp btn-crimson">Abrir Señal Web en Lorini ↗</a>
         </div>
 
         <div class="theatre-grid">
           <div class="monitor-frame">
-            <button type="button" id="live-poster" class="player-poster" aria-label="Activar transmisión en vivo de Barinas TV">
+            <button type="button" id="live-poster" class="player-poster" aria-label="Reproducir emisión reciente oficial de Barinas TV">
               <img src="./assets/btv_studio.webp" width="800" height="450" loading="lazy" alt="Estudio de televisión de Barinas TV" />
               <span class="poster-cta">
                 <span class="play-ring" aria-hidden="true">
                   <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
                 </span>
-                <strong style="font-family:var(--font-serif);font-size:21px;color:#FFF">Activar Señal Web 24/7 (Lorini)</strong>
-                <span style="font-family:var(--font-tech);font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:var(--body)">Señal abierta sin registro · Con audio</span>
+                <strong style="font-family:var(--font-serif);font-size:21px;color:#FFF">Reproducir Emisión Reciente (YouTube)</strong>
+                <span style="font-family:var(--font-tech);font-size:12.5px;letter-spacing:0.06em;text-transform:uppercase;color:var(--body)">Reproducción HD directa · Canal 09 en Red Inter</span>
               </span>
             </button>
             <div id="live-mount" class="player-mount" aria-live="polite"></div>
@@ -602,8 +647,8 @@
 
           <aside class="cue-sheet" aria-label="Episodios recientes">
             <div class="cue-header">
-              <span>Episodios bajo demanda</span>
-              <span style="color:var(--brass)">+1.200 videos</span>
+              <span>Reproducir en pantalla</span>
+              <span style="color:var(--brass)">Archivo oficial</span>
             </div>
 
             <button type="button" class="cue-item" data-vid="PznvXG-OjyY" data-title="Panorama Informativo — William Dávila">
@@ -633,7 +678,10 @@
               </div>
             </button>
 
-            <a href="https://lorini.net/barinastv/" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:14px;font-family:var(--font-tech);font-size:13px;color:var(--body);text-decoration:underline">Abrir señal directa en lorini.net/barinastv ↗</a>
+            <div style="margin-top:14px;display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)">
+              <span>Señal abierta en Barinas por Canal 09 (Red Inter).</span>
+              <a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" style="font-family:var(--font-tech);color:var(--brass);text-decoration:underline">Ver catálogo completo en YouTube ↗</a>
+            </div>
           </aside>
         </div>
       </div>
@@ -677,7 +725,7 @@
               <img src="./assets/tt_avatar.webp" width="64" height="64" loading="lazy" alt="Antonio Meza de Barinas TV" />
               <div>
                 <strong style="font-family:var(--font-tech);font-size:18px;display:block">@antoniomezabarinastv</strong>
-                <span style="font-size:14px;color:var(--muted)">46.5K seguidores en TikTok · Barinas Conecta y reportajes de calle</span>
+                <span style="font-size:14px;color:var(--muted)">TikTok oficial · Barinas Conecta y reportajes de calle</span>
               </div>
             </div>
 
@@ -721,7 +769,7 @@
             <div class="ad-panel">
               <h3 style="font-family:var(--font-serif);font-size:21px;margin-bottom:4px">Espacios en Pantalla</h3>
               <p style="font-size:15px;color:var(--body)">
-                Cuñas rotativas y cintillos en Canal 09 (Red Inter), menciones en <em>Barinas Conecta</em>, <em>Gerencia 360</em>, <em>Emprendiendo</em> y coberturas deportivas regionales.
+                Cuñas rotativas y cintillos en Canal 09 (Red Inter), menciones en <em>Panorama Informativo</em>, <em>Barinas Conecta</em>, <em>Gerencia 360</em> y coberturas deportivas regionales.
               </p>
             </div>
 
@@ -811,11 +859,11 @@
           </details>
           <details class="faq-item">
             <summary>¿Dónde veo programas y entrevistas anteriores?</summary>
-            <p>Todos los episodios de Panorama Informativo, Barinas Conecta, Reporte Especial, Gerencia 360 y demás espacios están disponibles en nuestra sección de Programas y en el canal oficial de YouTube (+1.200 videos).</p>
+            <p>Todos los episodios de Panorama Informativo, Barinas Conecta, Reporte Especial, Gerencia 360 y demás espacios están disponibles en nuestra sección de Programas y en el canal oficial de YouTube de Barinas TV.</p>
           </details>
           <details class="faq-item">
             <summary>¿Cómo pauto publicidad de mi comercio en el canal?</summary>
-            <p>Completa el formulario de Anúnciate en esta página o escribe por mensaje directo a @barinastvoficial en Instagram para consultar formatos en TV regional y redes.</p>
+            <p>Completa el formulario de Anúnciate en esta página para generar tu resumen listo para copiar y enviarlo al canal oficial @barinastvoficial en Instagram.</p>
           </details>
         </div>
       </div>
@@ -831,7 +879,7 @@
         <div class="socials-row">
           <a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" class="social-sq">
             <svg viewBox="0 0 24 24" fill="#FF3D47" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
-            YouTube (+1.200 videos)
+            YouTube Oficial
           </a>
           <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="social-sq">
             <svg viewBox="0 0 24 24" fill="none" stroke="#F472B6" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#F472B6"/></svg>
@@ -851,7 +899,7 @@
           </a>
           <a href="https://lorini.net/barinastv/" target="_blank" rel="noopener noreferrer" class="social-sq">
             <svg viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M17 2l-5 5-5-5"/></svg>
-            Señal Web 24/7 (Lorini)
+            Señal Web (Lorini)
           </a>
         </div>
       </div>
@@ -872,7 +920,7 @@
         <div>
           <p class="f-h">Secciones</p>
           <ul class="f-ul">
-            <li><a href="#en-vivo">Señal En Vivo 24/7</a></li>
+            <li><a href="#en-vivo">Cabina y Señal</a></li>
             <li><a href="#programas">Programas</a></li>
             <li><a href="./historia.html">Historia y Estado Barinas</a></li>
             <li><a href="./anunciate.html">Pauta Publicitaria</a></li>
@@ -903,18 +951,10 @@
 
       <div class="f-bot">
         <span>© 2026 Barinas TV — Tu Televisora Regional (Canal 09 Red Inter).</span>
-        <span>Contenidos y transmisiones propiedad de Barinas TV y sus productores asociados.</span>
+        <button type="button" class="footer-cookie-btn" data-legal="cookies">0 cookies de rastreo · Política de Cookies</button>
       </div>
     </div>
   </footer>
-
-  <aside class="cookie-bar" id="cookieBar" aria-label="Aviso de cookies">
-    <p><strong>0 cookies de rastreo.</strong> Lorini/YouTube solo cargan al reproducir.</p>
-    <div class="cookie-actions">
-      <button type="button" class="cookie-link" data-legal="cookies">Política</button>
-      <button type="button" class="cookie-ok" id="cookieAccept">OK</button>
-    </div>
-  </aside>
 
   <div id="yt-modal" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="yt-title" aria-hidden="true">
     <div class="modal-box" id="yt-modal-box">
@@ -941,7 +981,7 @@
 
   <script>
     const WHATSAPP_BTV = "";
-    const OFFICIAL_LIVE_EMBED = "https://lorini.net/barinastv/";
+    const FEATURED_BROADCAST_VID = "PznvXG-OjyY";
 
     const header = document.getElementById("ott-header");
     window.addEventListener("scroll", () => header.classList.toggle("solid", window.scrollY > 36), { passive: true });
@@ -952,7 +992,7 @@
         clockEl.textContent = new Intl.DateTimeFormat("es-VE", {
           timeZone: "America/Caracas", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
         }).format(new Date());
-      } catch { clockEl.textContent = "EN VIVO"; }
+      } catch { clockEl.textContent = "BARINAS"; }
     }
     tickClock();
     setInterval(tickClock, 1000);
@@ -967,24 +1007,21 @@
     document.getElementById("menu-close").addEventListener("click", () => setDrawer(false));
     drawer.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setDrawer(false)));
 
-    let liveLoaded = false;
-    function activateLive() {
+    function playInMonitor(vid, title) {
       const mount = document.getElementById("live-mount");
       const poster = document.getElementById("live-poster");
-      if (!liveLoaded) {
-        liveLoaded = true;
-        poster.style.display = "none";
-        mount.innerHTML = `<iframe src="${OFFICIAL_LIVE_EMBED}" title="Barinas TV Señal En Vivo 24/7" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>`;
-      }
+      poster.style.display = "none";
+      mount.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="${title}" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+      document.querySelectorAll(".cue-item").forEach(c => c.classList.toggle("playing", c.dataset.vid === vid));
       document.getElementById("en-vivo").scrollIntoView({ behavior: "smooth" });
     }
-    document.getElementById("live-poster").addEventListener("click", activateLive);
-    document.getElementById("nav-live-btn").addEventListener("click", activateLive);
-    document.getElementById("drawer-live-btn").addEventListener("click", () => { setDrawer(false); activateLive(); });
+    document.getElementById("live-poster").addEventListener("click", () => playInMonitor(FEATURED_BROADCAST_VID, "Barinas TV — Emisión reciente"));
+    document.getElementById("nav-live-btn").addEventListener("click", () => playInMonitor(FEATURED_BROADCAST_VID, "Barinas TV — Emisión reciente"));
+    document.getElementById("drawer-live-btn").addEventListener("click", () => { setDrawer(false); playInMonitor(FEATURED_BROADCAST_VID, "Barinas TV — Emisión reciente"); });
 
     const SLIDES = [
-      { img: "./assets/btv_live_poster.webp", pill: "● EN VIVO 24/7", meta: "CANAL 09 RED INTER · BARINAS · DESDE 2008", title: "Barinas TV <em>en Vivo</em>", desc: "Señal abierta las 24 horas desde Alto Barinas. Periodismo regional, entrevistas en estudio, análisis económico, cultura llanera y cobertura deportiva.", btn: "Reproducir Señal", action: "live" },
-      { img: "./assets/show_panorama.webp", pill: "NOTICIERO", meta: "WILLIAM DÁVILA · 12 MUNICIPIOS", title: "Panorama <em>Informativo</em>", desc: "El resumen noticioso del Estado Barinas: información comunitaria, servicios públicos, economía local y actualidad regional.", btn: "Ver Episodio Reciente", action: "vid", vid: "PznvXG-OjyY" },
+      { img: "./assets/btv_live_poster.webp", pill: "● CANAL 09 · RED INTER", meta: "ALTO BARINAS · DESDE 2008", title: "Barinas TV <em>en Vivo</em>", desc: "Televisión regional desde Alto Barinas. Periodismo local, entrevistas en estudio, análisis económico, cultura llanera y cobertura deportiva.", btn: "Ver Emisión y Canal", action: "live" },
+      { img: "./assets/show_panorama.webp", pill: "NOTICIERO", meta: "WILLIAM DÁVILA · ESTADO BARINAS", title: "Panorama <em>Informativo</em>", desc: "El resumen noticioso del Estado Barinas: información comunitaria, servicios públicos, economía local y actualidad regional.", btn: "Ver Episodio Reciente", action: "vid", vid: "PznvXG-OjyY" },
       { img: "./assets/show_conecta.webp", pill: "ENTREVISTAS", meta: "JOSÉ ANTONIO MEZA · @ANTONIOMEZABARINASTV", title: "Barinas <em>Conecta</em>", desc: "Conversaciones directas con comerciantes, emprendedores, atletas y protagonistas de la vida barinesa.", btn: "Reproducir Episodio", action: "vid", vid: "W0_hFCiNKkU" },
       { img: "./assets/barinas_palacio.webp", pill: "ARCHIVO REGIONAL", meta: "DESDE 2008 · ESTADO BARINAS", title: "Historia de <em>Barinas TV</em>", desc: "Recorrido por nuestra señal desde Alto Barinas y la Colección Especial dedicada a la Ciudad Marquesa y sus 12 municipios.", btn: "Abrir Historia", action: "link", href: "./historia.html" }
     ];
@@ -996,8 +1033,11 @@
       btn.addEventListener("click", () => {
         curSlide = Number(btn.dataset.slide);
         const s = SLIDES[curSlide];
-        document.querySelectorAll(".chapter-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
+        document.querySelectorAll(".chapter-btn").forEach(b => {
+          const active = b === btn;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", String(active));
+        });
         bbImg.src = s.img;
         bbPill.textContent = s.pill;
         bbMeta.textContent = s.meta;
@@ -1008,7 +1048,7 @@
     });
     document.getElementById("bb-primary-btn").addEventListener("click", () => {
       const s = SLIDES[curSlide];
-      if (s.action === "live") activateLive();
+      if (s.action === "live") playInMonitor(FEATURED_BROADCAST_VID, "Barinas TV — Emisión reciente");
       else if (s.action === "vid") openVideo(s.vid, s.title.replace(/<[^>]+>/g, ""), false);
       else if (s.action === "link") window.location.href = s.href;
     });
@@ -1142,9 +1182,13 @@
       ytWrap.innerHTML = "";
       document.body.classList.remove("modal-open");
     }
-    document.querySelectorAll(".cue-item").forEach(b => b.addEventListener("click", () => openVideo(b.dataset.vid, b.dataset.title, false)));
+    document.querySelectorAll(".cue-item").forEach(b => b.addEventListener("click", () => playInMonitor(b.dataset.vid, b.dataset.title)));
     document.getElementById("yt-close").addEventListener("click", closeYT);
     ytModal.addEventListener("click", e => { if (e.target === ytModal) closeYT(); });
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
+    }
 
     document.getElementById("btv-ad-form").addEventListener("submit", e => {
       e.preventDefault();
@@ -1155,21 +1199,32 @@
       const msg = document.getElementById("ad-msg").value.trim();
       if (!name || !phone || !msg) { st.className = "form-msg err"; st.textContent = "Completa nombre, teléfono y objetivo de tu campaña."; return; }
       if (!document.getElementById("ad-consent").checked) { st.className = "form-msg err"; st.textContent = "Marca la casilla de Política de Privacidad para continuar."; return; }
-      const text = `Hola Barinas TV, solicito cotización comercial:\n• Empresa: ${name}\n• Teléfono: ${phone}\n• Formato: ${format}\n• Objetivo: ${msg}`;
+      const text = `Hola Barinas TV, solicito cotización comercial:\n• Empresa: ${name}\n• WhatsApp: ${phone}\n• Formato: ${format}\n• Objetivo: ${msg}`;
       if (WHATSAPP_BTV) {
         window.open(`https://wa.me/${WHATSAPP_BTV}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
         st.className = "form-msg ok"; st.textContent = "Abriendo WhatsApp con tu solicitud comercial.";
       } else {
         if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
         st.className = "form-msg ok";
-        st.innerHTML = `Solicitud copiada al portapapeles. Envíala por mensaje directo a <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" style="color:#FFFFFF;text-decoration:underline">@barinastvoficial</a>.`;
+        st.innerHTML = `
+          <strong>Tu solicitud fue copiada al portapapeles (lista para pegar):</strong>
+          <div class="ad-summary-pre">${escapeHtml(text)}</div>
+          <div class="ad-summary-actions">
+            <button type="button" id="copy-ad-again" class="btn-sharp btn-wire" style="min-height:38px;padding:0 14px;font-size:12px">Copiar de nuevo</button>
+            <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="btn-sharp btn-parchment" style="min-height:38px;padding:0 14px;font-size:12px">Pegar en @barinastvoficial ↗</a>
+          </div>
+        `;
+        const copyAgain = document.getElementById("copy-ad-again");
+        if (copyAgain) copyAgain.addEventListener("click", () => {
+          if (navigator.clipboard) navigator.clipboard.writeText(text).then(() => { copyAgain.textContent = "✓ Copiado"; }).catch(() => {});
+        });
       }
     });
 
     const LEGAL = {
-      privacidad: { title: "Política de Privacidad", body: ["Barinas TV (Tu Televisora Regional, Canal 09) usa los datos ingresados en el formulario comercial exclusivamente para responder cotizaciones publicitarias.", "Este portal no almacena bases de datos personales ni comercializa datos con terceros."] },
-      terminos: { title: "Términos de Uso", body: ["El acceso a la señal abierta web 24/7 y al catálogo de programas es público y gratuito.", "Las marcas y logotipos pertenecen a Barinas TV y a sus respectivos titulares."] },
-      cookies: { title: "Política de Cookies", body: ["Este sitio web NO instala cookies propias de rastreo, analítica ni publicidad al navegar.", "Al reproducir la señal en vivo (Lorini) o videos (YouTube en modo youtube-nocookie.com / TikTok), dichos proveedores externos aplican sus propias políticas."] },
+      privacidad: { title: "Política de Privacidad", body: ["Barinas TV (Tu Televisora Regional, Canal 09) utiliza los datos preparados en el formulario comercial exclusivamente para responder cotizaciones publicitarias.", "Este portal no almacena bases de datos personales ni comercializa datos con terceros."] },
+      terminos: { title: "Términos de Uso", body: ["El acceso a los episodios publicados y a la señal regional es público y gratuito.", "Las marcas y logotipos pertenecen a Barinas TV y a sus respectivos titulares."] },
+      cookies: { title: "Política de Cookies", body: ["Este sitio web NO instala cookies propias de rastreo, analítica ni publicidad al navegar.", "Solo al reproducir un video de YouTube (modo youtube-nocookie.com) o abrir enlaces externos (Lorini, Instagram, TikTok), dichas plataformas aplican sus propias políticas."] },
       eliminacion: { title: "Eliminación de Datos", body: ["Para solicitar la eliminación de una consulta comercial enviada, escribe por mensaje directo a @barinastvoficial en Instagram indicando el nombre de tu empresa y teléfono."] },
       derechos: { title: "Derechos y Créditos del Contenido", body: ["Las emisiones, programas y logotipos pertenecen a Barinas TV y a sus productores asociados. Los logotipos de comercios mostrados pertenecen a sus respectivos propietarios."] }
     };
@@ -1189,13 +1244,6 @@
     document.getElementById("legal-close").addEventListener("click", closeLegal);
     lModal.addEventListener("click", e => { if (e.target === lModal) closeLegal(); });
     document.addEventListener("keydown", e => { if (e.key === "Escape") { closeYT(); closeLegal(); setDrawer(false); } });
-
-    const cookieBar = document.getElementById("cookieBar");
-    try { if (localStorage.getItem("btv_cookie_notice_ok") === "1") cookieBar.classList.add("hidden"); } catch (_) {}
-    document.getElementById("cookieAccept").addEventListener("click", () => {
-      cookieBar.classList.add("hidden");
-      try { localStorage.setItem("btv_cookie_notice_ok", "1"); } catch (_) {}
-    });
   </script>
 </body>
 </html>
