@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B0C10" />
+  <title>Anúnciate en Barinas TV — Pauta Publicitaria Canal 09</title>
+  <meta name="description" content="Promociona tu marca o comercio en Barinas TV (Canal 09 Red Inter), Barinas Conecta y redes sociales regionales." />
+  <link rel="icon" href="./assets/btv_logo.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B0C10; --bg-card: #151821; --red: #E50914; --red-hover: #F6121D;
+      --gold: #F5C518; --ink: #FFFFFF; --body: #D1D5DB; --muted: #9CA3AF;
+      --line: rgba(255, 255, 255, 0.12);
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-sans); background: var(--bg); color: var(--ink); line-height: 1.55; overflow-x: clip; }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    input, select, textarea, button { font-family: inherit; font-size: 15px; color: inherit; }
+    .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 3.6vw, 44px); }
+
+    .ott-header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(11, 12, 16, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
+    }
+    .ott-nav { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 68px; }
+    .ott-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
+    .ott-brand-logo { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 5px; background: var(--red); font-size: 13px; }
+    .ott-brand-logo img { width: 20px; height: 15px; object-fit: contain; }
+    .ott-links { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.82); }
+    .ott-links a:hover, .ott-links a.active { color: #FFFFFF; }
+    .btn-red { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 6px; background: var(--red); color: #FFF; font-size: 14.5px; font-weight: 700; border: 0; cursor: pointer; }
+    .btn-red:hover { background: var(--red-hover); }
+
+    .ad-hero { padding: 112px 0 64px; }
+    .ad-grid { display: grid; grid-template-columns: 0.96fr 1.04fr; gap: 34px; align-items: stretch; }
+    .ad-hero h1 { font-size: clamp(2.1rem, 4.4vw, 3.2rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 14px; }
+    .ad-hero p.lead { font-size: 16.5px; color: var(--body); margin-bottom: 22px; }
+
+    .logos-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 14px; }
+    .logo-card {
+      background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 14px;
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 9px;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .logo-card:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.38); }
+    .logo-box { width: 100%; height: 74px; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 6px; }
+    .logo-box.dark { background: #12151E; }
+    .logo-box.light { background: #FFFFFF; }
+    .logo-box.full { padding: 0; background: #0C3A64; }
+    .logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .logo-box.full img { width: 100%; height: 100%; object-fit: cover; }
+    .logo-card strong { font-size: 14px; }
+    .logo-card span { font-size: 12.5px; color: var(--muted); }
+
+    .form-card { background: var(--bg-card); border: 1px solid var(--line); border-radius: 12px; padding: 28px; display: flex; flex-direction: column; }
+    .f-stack { display: flex; flex-direction: column; gap: 14px; margin-top: 16px; flex: 1; justify-content: space-between; }
+    .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .f-lbl { display: block; font-size: 13.5px; font-weight: 700; color: var(--body); margin-bottom: 5px; }
+    .f-inp { width: 100%; min-height: 48px; padding: 10px 14px; border-radius: 6px; background: #0D1017; border: 1px solid rgba(255,255,255,0.25); color: #FFF; }
+    .f-inp:focus { border-color: var(--red); outline: none; }
+    textarea.f-inp { min-height: 92px; resize: vertical; }
+    .chk-row { display: flex; align-items: flex-start; gap: 10px; font-size: 13.5px; color: var(--muted); cursor: pointer; }
+    .chk-row input { width: 18px; height: 18px; accent-color: var(--red); margin-top: 2px; }
+    .msg { display: none; padding: 12px 14px; border-radius: 6px; font-size: 14px; font-weight: 600; margin-bottom: 10px; }
+    .msg.err { display: block; background: rgba(229,9,20,0.18); color: #FCA5A5; border: 1px solid var(--red); }
+    .msg.ok { display: block; background: rgba(34,197,94,0.18); color: #86EFAC; border: 1px solid #22C55E; }
+
+    .ott-footer { background: #07080B; border-top: 1px solid var(--line); padding: 32px 0; font-size: 14px; color: var(--muted); }
+    .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a:hover { color: #FFF; text-decoration: underline; }
+
+    @media (max-width: 900px) {
+      .ott-links { display: none; }
+      .ad-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) { .f-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="ott-header">
+    <div class="wrap ott-nav">
+      <a href="./index.html" class="ott-brand">
+        <span class="ott-brand-logo"><img src="./assets/btv_logo.webp" width="20" height="15" alt="" /> CH 09</span>
+        <span>Barinas TV</span>
+      </a>
+      <nav class="ott-links" aria-label="Navegación">
+        <a href="./index.html">Inicio</a>
+        <a href="./index.html#en-vivo">En Vivo</a>
+        <a href="./historia.html">Historia</a>
+        <a href="./anunciate.html" class="active">Anúnciate</a>
+      </nav>
+      <a href="./index.html#en-vivo" class="btn-red">▶ Ver En Vivo</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="ad-hero">
+      <div class="wrap ad-grid">
+        <div style="display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <h1>Posiciona tu marca en Barinas TV</h1>
+            <p class="lead">Llega a audiencias de todo el Estado Barinas con cuñas rotativas en Canal 09, menciones en <em>Barinas Conecta</em> y presencia en nuestras plataformas digitales.</p>
+          </div>
+
+          <div>
+            <strong style="font-size:16px;color:var(--gold);display:block">Comercios que participan en nuestra pantalla</strong>
+            <div class="logos-grid">
+              <a href="https://www.instagram.com/acualbaoficial/" target="_blank" rel="noopener noreferrer" class="logo-card">
+                <div class="logo-box full"><img src="./assets/logo_acualba.webp" width="240" height="126" alt="Logo Acualba" /></div>
+                <strong>Acualba</strong><span>@acualbaoficial</span>
+              </a>
+              <a href="https://www.instagram.com/multiserviciosrt110/" target="_blank" rel="noopener noreferrer" class="logo-card">
+                <div class="logo-box light"><img src="./assets/logo_rt110.webp" width="240" height="240" alt="Logo Multiservicios RT 110" /></div>
+                <strong>Multiservicios RT 110</strong><span>@multiserviciosrt110</span>
+              </a>
+              <a href="https://www.instagram.com/motostorobarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="logo-card">
+                <div class="logo-box dark"><img src="./assets/logo_toro.webp" width="240" height="180" alt="Logo Motos Toro Barinas" /></div>
+                <strong>Motos Toro Barinas</strong><span>@motostorobarinas</span>
+              </a>
+              <a href="https://www.instagram.com/padelsportbarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="logo-card">
+                <div class="logo-box light"><img src="./assets/logo_padel.webp" width="240" height="240" alt="Logo Pádel Sport Barinas" /></div>
+                <strong>Pádel Sport Barinas</strong><span>@padelsportbarinas</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <strong style="font-size:22px;display:block">Solicita tu cotización comercial</strong>
+          <p style="font-size:14px;color:var(--muted);margin-top:4px">Te responderemos por el canal oficial de ventas de Barinas TV.</p>
+          <form id="pForm" class="f-stack" novalidate>
+            <div style="display:flex;flex-direction:column;gap:14px">
+              <div class="f-row">
+                <div><label class="f-lbl" for="pName">Nombre y empresa *</label><input id="pName" type="text" class="f-inp" placeholder="Tu nombre o marca" required /></div>
+                <div><label class="f-lbl" for="pPhone">Teléfono WhatsApp *</label><input id="pPhone" type="tel" class="f-inp" placeholder="Ej. 0414-1234567" required /></div>
+              </div>
+              <div>
+                <label class="f-lbl" for="pFmt">Formato de interés *</label>
+                <select id="pFmt" class="f-inp">
+                  <option value="Cuña en TV (Canal 09)">Cuña en TV (Canal 09)</option>
+                  <option value="Mención / Podcast Barinas Conecta">Mención / Podcast Barinas Conecta</option>
+                  <option value="Paquete TV + Redes Sociales">Paquete TV + Redes Sociales</option>
+                </select>
+              </div>
+              <div>
+                <label class="f-lbl" for="pMsg">¿Qué deseas promocionar? *</label>
+                <textarea id="pMsg" class="f-inp" placeholder="Fechas, producto o servicio..." required></textarea>
+              </div>
+              <label class="chk-row"><input id="pOk" type="checkbox" required /><span>Autorizo a Barinas TV a responder esta consulta comercial.</span></label>
+            </div>
+            <div>
+              <div id="pSt" class="msg" role="status" aria-live="polite"></div>
+              <button type="submit" class="btn-red" style="min-height:50px;width:100%">Enviar consulta comercial</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ott-footer">
+    <div class="wrap foot-row">
+      <span>© 2026 Barinas TV — Tu Televisora Regional (Canal 09 Red Inter).</span>
+      <div class="foot-links">
+        <a href="./index.html">Inicio</a>
+        <a href="./historia.html">Historia y Estado Barinas</a>
+        <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer">@barinastvoficial</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("pForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const st = document.getElementById("pSt");
+      const name = document.getElementById("pName").value.trim();
+      const phone = document.getElementById("pPhone").value.trim();
+      const fmt = document.getElementById("pFmt").value;
+      const msg = document.getElementById("pMsg").value.trim();
+      if (!name || !phone || !msg) { st.className = "msg err"; st.textContent = "Completa todos los campos obligatorios."; return; }
+      if (!document.getElementById("pOk").checked) { st.className = "msg err"; st.textContent = "Marca la autorización para enviar tu consulta."; return; }
+      const txt = `Hola Barinas TV, solicito cotización comercial:\n• Empresa: ${name}\n• Teléfono: ${phone}\n• Formato: ${fmt}\n• Campaña: ${msg}`;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
+      st.className = "msg ok";
+      st.innerHTML = `Consulta copiada al portapapeles. Envíala directo a <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" style="color:#FFF;text-decoration:underline">@barinastvoficial</a>.`;
+    });
+  </script>
+</body>
+</html>

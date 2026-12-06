@@ -5,10 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0B0C10" />
   <title>Barinas TV — Señal En Vivo 24/7 · Canal 09</title>
-  <meta name="description" content="Mira Barinas TV (Canal 09 Red Inter) en vivo 24/7. Programación regional de Barinas, noticieros, podcasts, cultura llanera, deportes y espacios para anunciantes." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Barinas TV — Señal En Vivo 24/7 · Canal 09" />
-  <meta property="og:description" content="Tu Televisora Regional en vivo 24/7. Mira Canal 09, programas en YouTube y contenido del Estado Barinas." />
+  <meta name="description" content="Mira Barinas TV (Canal 09 Red Inter) en vivo 24/7. Programación regional, clips de Antonio Meza en TikTok, pauta comercial y televisión barinesa." />
+  <link rel="icon" href="./assets/btv_logo.webp" type="image/webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -59,9 +57,7 @@
     .wrap { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 clamp(16px, 3.6vw, 48px); }
     section[id] { scroll-margin-top: 76px; }
 
-    /* ============================================================
-       STREAMING TOPBAR (Transparent over Hero -> Solid on Scroll)
-       ============================================================ */
+    /* ===== TOPBAR ===== */
     .ott-header {
       position: fixed; top: 0; left: 0; right: 0; z-index: 200;
       background: linear-gradient(180deg, rgba(11, 12, 16, 0.88) 0%, rgba(11, 12, 16, 0) 100%);
@@ -84,7 +80,7 @@
     .ott-brand-logo img { width: 20px; height: 15px; object-fit: contain; }
     .ott-brand-text { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
 
-    .ott-links { display: none; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; color: rgba(255, 255, 255, 0.8); }
+    .ott-links { display: none; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; color: rgba(255, 255, 255, 0.82); }
     .ott-links a { padding: 8px 2px; transition: color 0.18s ease; }
     .ott-links a:hover { color: #FFFFFF; }
 
@@ -97,11 +93,12 @@
     }
     .btn-ott-red {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      min-height: 40px; padding: 0 18px; border-radius: 5px;
-      background: var(--red); color: #FFFFFF; font-size: 13.5px; font-weight: 700; white-space: nowrap;
+      min-height: 42px; padding: 0 18px; border-radius: 6px;
+      background: var(--red); color: #FFFFFF; font-size: 14px; font-weight: 700; white-space: nowrap;
       transition: background-color 0.18s ease;
     }
     .btn-ott-red:hover { background: var(--red-hover); }
+    #nav-live-btn { display: none; }
     .ott-burger {
       width: 42px; height: 42px; border-radius: 6px;
       background: rgba(255, 255, 255, 0.1); color: #FFFFFF;
@@ -116,62 +113,31 @@
     .drawer-links { display: flex; flex-direction: column; margin-top: 24px; }
     .drawer-links a { font-size: 22px; font-weight: 700; padding: 14px 0; border-bottom: 1px solid var(--line); }
 
-    /* ============================================================
-       HERO: FULL-BLEED CINEMATIC BILLBOARD (PRIME / MAX / CRUNCHYROLL)
-       ============================================================ */
+    /* ===== HERO BILLBOARD ===== */
     .billboard {
-      position: relative;
-      width: 100%;
-      min-height: min(90svh, 780px);
-      display: flex;
-      align-items: flex-end;
-      padding: 112px 0 56px;
-      overflow: hidden;
-      background: #050608;
+      position: relative; width: 100%; min-height: min(90svh, 780px);
+      display: flex; align-items: flex-end; padding: 112px 0 56px;
+      overflow: hidden; background: #050608;
     }
-    .billboard-bg {
-      position: absolute; inset: 0; z-index: 0;
-    }
-    .billboard-bg img {
-      width: 100%; height: 100%; object-fit: cover; object-position: center 30%;
-      transition: opacity 0.45s ease;
-    }
-    /* Directional streaming vignette (exact Prime Video / Netflix / Crunchyroll gradient) */
+    .billboard-bg { position: absolute; inset: 0; z-index: 0; }
+    .billboard-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 0.45s ease; }
     .billboard-bg::after {
       content: ""; position: absolute; inset: 0;
       background:
         linear-gradient(90deg, rgba(11, 12, 16, 0.96) 0%, rgba(11, 12, 16, 0.78) 42%, rgba(11, 12, 16, 0.25) 75%, rgba(11, 12, 16, 0.45) 100%),
         linear-gradient(0deg, #0B0C10 0%, rgba(11, 12, 16, 0.55) 24%, transparent 60%);
     }
-
-    .billboard-content {
-      position: relative; z-index: 2;
-      width: 100%;
-      display: flex; flex-direction: column; gap: 28px;
-    }
+    .billboard-content { position: relative; z-index: 2; width: 100%; display: flex; flex-direction: column; gap: 28px; }
     .bb-copy { max-width: 600px; }
-    .bb-badge-row {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px;
-      font-size: 12.5px; font-weight: 700;
-    }
+    .bb-badge-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 13px; font-weight: 700; }
     .badge-live {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 4px 10px; border-radius: 4px; background: var(--red); color: #FFFFFF;
-      letter-spacing: 0.06em; text-transform: uppercase; font-size: 11.5px;
+      display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 4px;
+      background: var(--red); color: #FFFFFF; letter-spacing: 0.06em; text-transform: uppercase; font-size: 11.5px;
     }
     .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #FFFFFF; }
-    .badge-hd {
-      padding: 2px 7px; border-radius: 4px; border: 1px solid rgba(255, 255, 255, 0.42);
-      font-size: 11px; color: #FFFFFF;
-    }
-    .bb-title {
-      font-size: clamp(2.3rem, 6.2vw, 4.35rem);
-      font-weight: 800; line-height: 1.02; letter-spacing: -0.025em; color: #FFFFFF;
-    }
-    .bb-synopsis {
-      margin-top: 14px; font-size: clamp(0.98rem, 2.2vw, 1.12rem);
-      color: rgba(255, 255, 255, 0.88); max-width: 540px; line-height: 1.55;
-    }
+    .badge-hd { padding: 2px 7px; border-radius: 4px; border: 1px solid rgba(255, 255, 255, 0.42); font-size: 11px; color: #FFFFFF; }
+    .bb-title { font-size: clamp(2.3rem, 6.2vw, 4.35rem); font-weight: 800; line-height: 1.02; letter-spacing: -0.025em; color: #FFFFFF; }
+    .bb-synopsis { margin-top: 14px; font-size: clamp(0.98rem, 2.2vw, 1.12rem); color: rgba(255, 255, 255, 0.88); max-width: 540px; line-height: 1.55; }
     .bb-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
     .btn-play-main {
       display: inline-flex; align-items: center; justify-content: center; gap: 10px;
@@ -183,118 +149,22 @@
     .btn-more {
       display: inline-flex; align-items: center; justify-content: center; gap: 9px;
       min-height: 50px; padding: 0 24px; border-radius: 6px;
-      background: rgba(109, 109, 110, 0.55); color: #FFFFFF;
-      backdrop-filter: blur(8px); font-size: 15px; font-weight: 700;
-      transition: background-color 0.18s ease;
+      background: rgba(109, 109, 110, 0.55); color: #FFFFFF; backdrop-filter: blur(8px); font-size: 15px; font-weight: 700;
     }
     .btn-more:hover { background: rgba(109, 109, 110, 0.8); }
 
-    /* Crunchyroll / Prime Video Hero Featured Switcher Strip */
-    .bb-switcher {
-      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 720px;
-    }
+    .bb-switcher { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 720px; }
     .bb-slide-btn {
       text-align: left; padding: 10px 12px; border-radius: 6px;
-      background: rgba(21, 24, 33, 0.72); border: 1px solid rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(10px); transition: border-color 0.2s ease, background-color 0.2s ease;
+      background: rgba(21, 24, 33, 0.72); border: 1px solid rgba(255, 255, 255, 0.14); backdrop-filter: blur(10px);
     }
     .bb-slide-btn:hover { background: rgba(30, 34, 48, 0.88); }
     .bb-slide-btn.active { border-color: var(--red); background: rgba(229, 9, 20, 0.18); }
-    .bb-slide-k { display: block; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); }
-    .bb-slide-t { display: block; font-size: 13.5px; font-weight: 700; color: #FFFFFF; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bb-slide-k { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold); }
+    .bb-slide-t { display: block; font-size: 14px; font-weight: 700; color: #FFFFFF; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-    /* ============================================================
-       STREAMING RAILS (NETFLIX TOP-RANKED + HORIZONTAL CAROUSEL)
-       ============================================================ */
-    .rail-sec { padding: 34px 0 28px; }
-    .rail-head {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
-      margin-bottom: 18px;
-    }
-    .rail-title { font-size: clamp(1.25rem, 3vw, 1.65rem); font-weight: 800; letter-spacing: -0.015em; display: flex; align-items: center; gap: 10px; }
-    .rail-controls { display: flex; align-items: center; gap: 8px; }
-    .rail-arrow {
-      width: 40px; height: 40px; border-radius: 50%;
-      background: var(--bg-card); border: 1px solid var(--line); color: #FFFFFF;
-      display: inline-flex; align-items: center; justify-content: center; font-size: 18px;
-    }
-    .rail-arrow:hover { background: var(--bg-hover); border-color: rgba(255, 255, 255, 0.35); }
-
-    .genre-bar { display: flex; flex-wrap: wrap; gap: 8px; }
-    .genre-chip {
-      min-height: 38px; padding: 0 15px; border-radius: 999px;
-      background: var(--bg-card); border: 1px solid var(--line); color: var(--body);
-      font-size: 13px; font-weight: 600;
-    }
-    .genre-chip.active { background: #FFFFFF; color: #0B0C10; border-color: #FFFFFF; }
-
-    /* Horizontal Streaming Rail */
-    .ott-rail {
-      display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
-      padding: 8px 2px 16px; scrollbar-width: thin; scrollbar-color: #374151 transparent;
-    }
-    .ott-rail::-webkit-scrollbar { height: 6px; }
-    .ott-rail::-webkit-scrollbar-thumb { background: #374151; border-radius: 999px; }
-
-    /* Netflix-style Ranked Card */
-    .rank-card {
-      flex: 0 0 min(300px, 78vw);
-      scroll-snap-align: start;
-      position: relative;
-      display: flex; align-items: flex-end;
-      padding-left: 34px;
-    }
-    .rank-num {
-      position: absolute; left: -2px; bottom: 8px; z-index: 1;
-      font-family: var(--font-rank); font-size: 112px; line-height: 0.78;
-      color: #0B0C10;
-      -webkit-text-stroke: 2.5px rgba(255, 255, 255, 0.62);
-      user-select: none; pointer-events: none;
-    }
-    .show-tile {
-      position: relative; z-index: 2; width: 100%;
-      background: var(--bg-card); border-radius: 8px; overflow: hidden;
-      border: 1px solid var(--line);
-      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-    .show-tile:hover {
-      transform: translateY(-4px); border-color: rgba(255, 255, 255, 0.36);
-      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.65);
-    }
-    .tile-thumb {
-      position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #07080C;
-    }
-    .tile-thumb img { width: 100%; height: 100%; object-fit: cover; }
-    .tile-play-hover {
-      position: absolute; inset: 0; background: rgba(11, 12, 16, 0.45);
-      display: flex; align-items: center; justify-content: center;
-      opacity: 0; transition: opacity 0.2s ease;
-    }
-    .show-tile:hover .tile-play-hover, .tile-thumb:focus-visible .tile-play-hover { opacity: 1; }
-    .tile-play-circle {
-      width: 48px; height: 48px; border-radius: 50%; background: var(--red); color: #FFFFFF;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .tile-info { padding: 13px 14px; display: flex; flex-direction: column; gap: 4px; }
-    .tile-cat { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); }
-    .tile-name { font-size: 15.5px; font-weight: 800; color: #FFFFFF; line-height: 1.25; }
-    .tile-host { font-size: 12.5px; color: var(--muted); }
-    .tile-foot {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 12.5px; font-weight: 700;
-    }
-    .tile-foot button { color: #FFFFFF; min-height: 32px; }
-    .tile-foot button:hover { color: var(--red); }
-    .tile-foot a { color: var(--muted); }
-    .tile-foot a:hover { color: #FFFFFF; text-decoration: underline; }
-
-    /* ============================================================
-       INLINE LIVE THEATRE (OPENS SMOOTHLY RIGHT UNDER BILLBOARD)
-       ============================================================ */
-    .live-theatre {
-      background: #06070A; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-      padding: 40px 0;
-    }
+    /* ===== LIVE THEATRE ===== */
+    .live-theatre { background: #06070A; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 42px 0; }
     .theatre-grid { display: grid; grid-template-columns: 1fr; gap: 22px; align-items: start; }
     .player-16x9 {
       position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 10px;
@@ -302,139 +172,232 @@
     }
     .player-poster {
       position: absolute; inset: 0; width: 100%; height: 100%;
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      text-align: center; padding: 20px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px;
     }
     .player-poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.62; }
     .player-poster::after { content: ""; position: absolute; inset: 0; background: rgba(6, 7, 10, 0.45); }
     .poster-cta { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 10px; }
     .big-red-play {
       width: 68px; height: 68px; border-radius: 50%; background: var(--red); color: #FFFFFF;
-      display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 0 0 8px rgba(229, 9, 20, 0.25);
+      display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 8px rgba(229, 9, 20, 0.25);
     }
     .player-mount iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-
-    .channel-rail-box {
-      background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 18px;
-      display: flex; flex-direction: column; gap: 14px;
-    }
+    .channel-rail-box { background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: flex; flex-direction: column; gap: 14px; }
     .upnext-item {
       width: 100%; text-align: left; display: grid; grid-template-columns: 106px 1fr; gap: 12px; align-items: center;
       padding: 8px; border-radius: 6px; background: rgba(255, 255, 255, 0.03); border: 1px solid transparent;
-      transition: background-color 0.18s ease, border-color 0.18s ease;
     }
     .upnext-item:hover { background: var(--bg-hover); border-color: var(--line); }
     .upnext-item img { width: 106px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
 
-    /* ============================================================
-       COLECCIÓN ESPECIAL: ESTADO BARINAS + EXTRAS TIKTOK/REDES
-       ============================================================ */
-    .collection-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
-    .col-card {
-      position: relative; border-radius: 8px; overflow: hidden; border: 1px solid var(--line);
-      aspect-ratio: 16 / 10; background: #10131C;
+    /* ===== STREAMING RAIL (CLEAN HIDDEN SCROLLBAR) ===== */
+    .rail-sec { padding: 42px 0 34px; }
+    .rail-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 20px; }
+    .rail-head-center { flex-direction: column; align-items: center; text-align: center; }
+    .rail-title { font-size: clamp(1.45rem, 3.2vw, 2rem); font-weight: 800; letter-spacing: -0.015em; display: flex; align-items: center; gap: 10px; }
+    .rail-controls { display: flex; align-items: center; gap: 8px; }
+    .rail-arrow {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: var(--bg-card); border: 1px solid rgba(255, 255, 255, 0.2); color: #FFFFFF;
+      display: inline-flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1;
     }
-    .col-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
-    .col-card:hover img { transform: scale(1.04); }
-    .col-card::after {
+    .rail-arrow:hover { background: var(--red); border-color: var(--red); }
+
+    .genre-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+    .genre-chip {
+      min-height: 40px; padding: 0 16px; border-radius: 999px;
+      background: var(--bg-card); border: 1px solid var(--line); color: var(--body); font-size: 13.5px; font-weight: 600;
+    }
+    .genre-chip.active { background: #FFFFFF; color: #0B0C10; border-color: #FFFFFF; }
+
+    .ott-rail {
+      display: flex; gap: 18px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
+      padding: 8px 2px 12px; scrollbar-width: none; -ms-overflow-style: none;
+    }
+    .ott-rail::-webkit-scrollbar { display: none; }
+
+    .rank-card {
+      flex: 0 0 min(300px, 78vw); scroll-snap-align: start; position: relative;
+      display: flex; align-items: flex-end; padding-left: 34px;
+    }
+    .rank-num {
+      position: absolute; left: -2px; bottom: 8px; z-index: 1;
+      font-family: var(--font-rank); font-size: 112px; line-height: 0.78;
+      color: #0B0C10; -webkit-text-stroke: 2.5px rgba(255, 255, 255, 0.62);
+      user-select: none; pointer-events: none;
+    }
+    .show-tile {
+      position: relative; z-index: 2; width: 100%; background: var(--bg-card);
+      border-radius: 8px; overflow: hidden; border: 1px solid var(--line);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .show-tile:hover { transform: translateY(-4px); border-color: rgba(255, 255, 255, 0.36); }
+    .tile-thumb { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #07080C; }
+    .tile-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .tile-play-hover {
+      position: absolute; inset: 0; background: rgba(11, 12, 16, 0.45);
+      display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.2s ease;
+    }
+    .show-tile:hover .tile-play-hover, .tile-thumb:focus-visible .tile-play-hover { opacity: 1; }
+    .tile-play-circle { width: 48px; height: 48px; border-radius: 50%; background: var(--red); color: #FFFFFF; display: flex; align-items: center; justify-content: center; }
+    .tile-info { padding: 13px 14px; display: flex; flex-direction: column; gap: 4px; }
+    .tile-cat { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold); }
+    .tile-name { font-size: 15.5px; font-weight: 800; color: #FFFFFF; line-height: 1.25; }
+    .tile-host { font-size: 13px; color: var(--muted); }
+    .tile-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 13px; font-weight: 700; }
+    .tile-foot button:hover { color: var(--red); }
+    .tile-foot a { color: var(--muted); }
+    .tile-foot a:hover { color: #FFFFFF; text-decoration: underline; }
+
+    /* ===== ANTONIO MEZA 5-CLIP TIKTOK / REELS MINI-SWIPER ===== */
+    .tiktok-sec { background: #0E1017; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 48px 0; }
+    .tt-swiper-grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; }
+    .tt-profile-panel { display: flex; flex-direction: column; gap: 18px; }
+    .tt-author-row { display: flex; align-items: center; gap: 14px; }
+    .tt-author-row img { width: 68px; height: 68px; border-radius: 50%; object-fit: cover; border: 2.5px solid var(--gold); }
+    .tt-clip-list { display: grid; gap: 8px; }
+    .tt-clip-btn {
+      width: 100%; text-align: left; display: flex; align-items: center; gap: 12px;
+      padding: 10px 14px; border-radius: 8px; background: var(--bg-card); border: 1px solid var(--line);
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+    .tt-clip-btn:hover { background: var(--bg-hover); border-color: rgba(255,255,255,0.28); }
+    .tt-clip-btn.active { background: rgba(229, 9, 20, 0.16); border-color: var(--red); }
+    .tt-clip-idx {
+      width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,0.1);
+      display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; flex-shrink: 0;
+    }
+    .tt-clip-btn.active .tt-clip-idx { background: var(--red); color: #FFFFFF; }
+    .tt-clip-meta { min-width: 0; flex: 1; }
+    .tt-clip-meta strong { display: block; font-size: 14px; color: #FFFFFF; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .tt-clip-meta span { font-size: 12.5px; color: var(--muted); }
+
+    /* Animated 9:16 Vertical Phone Mini-Swiper */
+    .reel-stage { display: flex; flex-direction: column; align-items: center; gap: 14px; perspective: 1100px; }
+    .reel-phone {
+      width: 268px; max-width: 100%; background: #050608; border-radius: 34px; padding: 10px;
+      border: 3px solid rgba(255, 255, 255, 0.18); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reel-phone.swap-left { transform: rotateY(-12deg) translateX(-8px) scale(0.96); }
+    .reel-phone.swap-right { transform: rotateY(12deg) translateX(8px) scale(0.96); }
+    .reel-viewport { border-radius: 24px; overflow: hidden; aspect-ratio: 9 / 16; background: #000; position: relative; }
+    .reel-track {
+      display: flex; width: 500%; height: 100%;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reel-slide {
+      width: 20%; height: 100%; flex-shrink: 0; position: relative; cursor: pointer;
+    }
+    .reel-slide img { width: 100%; height: 100%; object-fit: cover; }
+    .reel-slide::after {
       content: ""; position: absolute; inset: 0;
-      background: linear-gradient(0deg, rgba(11, 12, 16, 0.92) 0%, rgba(11, 12, 16, 0.25) 55%, transparent 100%);
+      background: linear-gradient(0deg, rgba(6, 7, 10, 0.88) 0%, rgba(6, 7, 10, 0.12) 48%, rgba(6, 7, 10, 0.25) 100%);
     }
-    .col-cap { position: absolute; left: 16px; right: 16px; bottom: 16px; z-index: 2; }
-    .col-cap h3 { font-size: 18px; font-weight: 800; color: #FFFFFF; }
-    .col-cap p { font-size: 13.5px; color: var(--body); margin-top: 3px; }
+    .reel-play-center {
+      position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); z-index: 2;
+      width: 58px; height: 58px; border-radius: 50%; background: rgba(229, 9, 20, 0.92); color: #FFFFFF;
+      display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 8px rgba(229, 9, 20, 0.25);
+    }
+    .reel-caption { position: absolute; left: 14px; right: 14px; bottom: 16px; z-index: 2; text-align: left; }
+    .reel-caption strong { display: block; font-size: 13.5px; color: #FFFFFF; line-height: 1.3; }
+    .reel-controls { display: flex; align-items: center; gap: 12px; }
+    .reel-dots { display: flex; gap: 6px; }
+    .reel-dot { width: 8px; height: 8px; border-radius: 999px; background: rgba(255,255,255,0.28); transition: width 0.2s ease, background 0.2s ease; }
+    .reel-dot.active { width: 22px; background: var(--red); }
 
-    .muni-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-    .muni-pill {
-      padding: 6px 13px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--line);
-      font-size: 13px; font-weight: 600; color: var(--body);
-    }
-
-    /* TikTok & Channels Strip */
-    .extras-grid { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 14px; }
-    .tt-feature {
-      background: linear-gradient(135deg, #171B26 0%, #10131C 100%);
-      border: 1px solid var(--line); border-radius: 10px; padding: 22px;
-      display: flex; flex-direction: column; gap: 14px; justify-content: space-between;
-    }
-    .tt-top { display: flex; align-items: center; gap: 14px; }
-    .tt-top img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); }
-    .net-cards { display: grid; grid-template-columns: 1fr; gap: 10px; }
-    .net-card {
-      min-height: 52px; padding: 12px 16px; border-radius: 8px;
-      background: var(--bg-card); border: 1px solid var(--line);
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      font-size: 14px; font-weight: 600; transition: background-color 0.18s ease, border-color 0.18s ease;
-    }
-    .net-card:hover { background: var(--bg-hover); border-color: rgba(255, 255, 255, 0.3); }
-    .net-l { display: inline-flex; align-items: center; gap: 10px; }
-    .net-l svg { width: 18px; height: 18px; flex-shrink: 0; }
-
-    /* ============================================================
-       ANÚNCIATE + NETFLIX-STYLE FAQ ACCORDION
-       ============================================================ */
-    .ad-split { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: start; }
+    /* ===== ANÚNCIATE + REAL PARTNER LOGOS GRID (EQUAL HEIGHT) ===== */
+    .ad-split { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: stretch; }
+    .ad-left-col { display: flex; flex-direction: column; gap: 16px; }
     .ad-box { background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 24px; }
-    .brand-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    .brand-pill {
-      padding: 7px 14px; border-radius: 6px; background: rgba(255, 255, 255, 0.06);
-      border: 1px solid var(--line); font-size: 13.5px; font-weight: 700; color: #FFFFFF;
+    .ad-box-grow { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+
+    /* Partner Brand Logos Grid (4 real logos!) */
+    .partner-logos-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+    .brand-logo-card {
+      background: #0F121A; border: 1px solid var(--line); border-radius: 10px; padding: 14px;
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
     }
-    .f-stack { display: flex; flex-direction: column; gap: 14px; margin-top: 16px; }
+    .brand-logo-card:hover { transform: translateY(-2px); border-color: rgba(255, 255, 255, 0.38); background: #181D2A; }
+    .logo-frame {
+      width: 100%; height: 74px; border-radius: 8px; overflow: hidden;
+      display: flex; align-items: center; justify-content: center; padding: 6px;
+    }
+    .logo-frame.dark { background: #12151E; }
+    .logo-frame.light { background: #FFFFFF; }
+    .logo-frame.full { padding: 0; background: #0C3A64; }
+    .logo-frame img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .logo-frame.full img { width: 100%; height: 100%; object-fit: cover; }
+    .brand-logo-card strong { font-size: 14px; color: #FFFFFF; line-height: 1.2; }
+    .brand-logo-card span { font-size: 12.5px; color: var(--muted); }
+
+    .f-stack { display: flex; flex-direction: column; gap: 14px; margin-top: 16px; flex: 1; justify-content: space-between; }
     .f-row2 { display: grid; grid-template-columns: 1fr; gap: 14px; }
-    .f-lbl { display: block; font-size: 13px; font-weight: 700; color: var(--body); margin-bottom: 5px; }
+    .f-lbl { display: block; font-size: 13.5px; font-weight: 700; color: var(--body); margin-bottom: 5px; }
     .f-inp {
       width: 100%; min-height: 46px; padding: 10px 14px; border-radius: 6px;
       background: #0D1017; border: 1px solid rgba(255, 255, 255, 0.25); color: #FFFFFF; font-size: 15px;
     }
     .f-inp:focus { border-color: var(--red); outline: none; }
     .f-inp::placeholder { color: #8B95A5; }
-    textarea.f-inp { min-height: 82px; resize: vertical; }
+    textarea.f-inp { min-height: 92px; resize: vertical; }
     .chk-row { display: flex; align-items: flex-start; gap: 10px; font-size: 13.5px; color: var(--muted); cursor: pointer; }
     .chk-row input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--red); flex-shrink: 0; }
     .form-msg { display: none; padding: 12px 14px; border-radius: 6px; font-size: 14px; font-weight: 600; }
     .form-msg.err { display: block; background: rgba(229, 9, 20, 0.18); color: #FCA5A5; border: 1px solid var(--red); }
     .form-msg.ok { display: block; background: rgba(34, 197, 94, 0.18); color: #86EFAC; border: 1px solid #22C55E; }
 
-    /* Netflix-style Bold Block FAQ */
-    .nf-faq { display: flex; flex-direction: column; gap: 8px; max-width: 920px; }
-    .nf-item { background: #232734; border-radius: 4px; overflow: hidden; }
+    /* ===== CENTERED FAQ ===== */
+    .nf-faq { display: flex; flex-direction: column; gap: 10px; max-width: 820px; margin: 0 auto; }
+    .nf-item { background: #1B1F2C; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
     .nf-item summary {
-      min-height: 64px; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
-      font-size: clamp(1rem, 2.3vw, 1.2rem); font-weight: 600; color: #FFFFFF; cursor: pointer; list-style: none;
-      transition: background-color 0.18s ease;
+      min-height: 64px; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      font-size: clamp(1rem, 2.2vw, 1.15rem); font-weight: 700; color: #FFFFFF; cursor: pointer; list-style: none;
     }
-    .nf-item summary:hover { background: #2E3344; }
+    .nf-item summary:hover { background: #232838; }
     .nf-item summary::-webkit-details-marker { display: none; }
-    .nf-item summary::after { content: "+"; font-size: 28px; font-weight: 400; line-height: 1; }
+    .nf-item summary::after { content: "+"; font-size: 26px; font-weight: 400; line-height: 1; }
     .nf-item[open] summary::after { content: "×"; }
-    .nf-item p { padding: 18px 22px; border-top: 1px solid #0B0C10; font-size: 15px; color: var(--body); line-height: 1.6; }
+    .nf-item p { padding: 18px 24px; border-top: 1px solid var(--line); font-size: 15px; color: var(--body); line-height: 1.6; }
 
-    /* Footer */
-    .ott-footer { background: #07080B; border-top: 1px solid var(--line); padding: 48px 0 36px; margin-top: 40px; }
+    /* ===== ALL SOCIAL NETWORKS AT THE BOTTOM (CENTERED) ===== */
+    .socials-bottom { border-top: 1px solid var(--line); background: #0E1017; padding: 48px 0; }
+    .socials-wrap { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; }
+    .socials-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .social-pill {
+      display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 20px;
+      border-radius: 999px; background: var(--bg-card); border: 1px solid var(--line);
+      font-size: 14.5px; font-weight: 700; color: #FFFFFF; transition: all 0.16s ease;
+    }
+    .social-pill:hover { background: var(--bg-hover); border-color: rgba(255,255,255,0.35); transform: translateY(-1px); }
+    .social-pill svg { width: 19px; height: 19px; flex-shrink: 0; }
+
+    /* ===== FOOTER ===== */
+    .ott-footer { background: #07080B; border-top: 1px solid var(--line); padding: 48px 0 36px; }
     .f-grid { display: grid; grid-template-columns: 1fr; gap: 26px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
-    .f-h { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .f-h { font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
     .f-ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--body); }
     .f-ul a, .f-ul button { min-height: 34px; display: inline-flex; align-items: center; text-align: left; }
     .f-ul a:hover, .f-ul button:hover { color: #FFFFFF; text-decoration: underline; }
-    .f-bot { margin-top: 22px; font-size: 13px; color: var(--muted); display: flex; flex-direction: column; gap: 6px; }
+    .f-bot { margin-top: 22px; font-size: 13.5px; color: var(--muted); display: flex; flex-direction: column; gap: 6px; }
 
-    /* Modals */
+    /* ===== MODALS & COOKIE TOAST ===== */
     .modal-bg {
       position: fixed; inset: 0; z-index: 340; background: rgba(5, 6, 8, 0.88); backdrop-filter: blur(8px);
       display: none; align-items: center; justify-content: center; padding: 16px;
     }
     .modal-bg.open { display: flex; }
     .modal-box {
-      width: 100%; max-width: 840px; max-height: 90vh; overflow-y: auto;
+      width: 100%; max-width: 840px; max-height: 92vh; overflow-y: auto;
       background: #141720; border: 1px solid var(--line); border-radius: 10px; padding: 20px;
     }
+    .modal-box.vertical { max-width: 420px; }
     .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
     .modal-close { width: 42px; height: 42px; border-radius: 6px; background: var(--bg-hover); color: #FFFFFF; font-size: 18px; font-weight: 700; }
     .yt-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; overflow: hidden; }
+    .yt-wrap.vertical { aspect-ratio: 9 / 16; max-height: 70vh; margin: 0 auto; }
     .yt-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-    #nav-live-btn { display: none; }
 
     .cookie-bar {
       position: fixed; right: 18px; bottom: 18px; z-index: 220;
@@ -442,29 +405,20 @@
       border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 12px;
       padding: 10px 14px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      backdrop-filter: blur(10px);
     }
     .cookie-bar.hidden { display: none; }
     .cookie-bar p { margin: 0; font-size: 13.5px; color: #D4D8E5; line-height: 1.35; }
     .cookie-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
-    .cookie-link {
-      min-height: 34px; padding: 0 10px; border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.25); font-size: 13px; font-weight: 600; color: #FFF;
-    }
-    .cookie-ok {
-      min-height: 34px; padding: 0 12px; border-radius: 999px;
-      background: var(--red); color: #FFF; font-size: 13px; font-weight: 700;
-    }
+    .cookie-link { min-height: 34px; padding: 0 10px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); font-size: 13px; font-weight: 600; color: #FFF; }
+    .cookie-ok { min-height: 34px; padding: 0 12px; border-radius: 999px; background: var(--red); color: #FFF; font-size: 13px; font-weight: 700; }
+
     @media (max-width: 639px) {
       .cookie-bar { left: 10px; right: 10px; bottom: 8px; max-width: none; padding: 8px 10px; }
     }
-
     @media (min-width: 640px) {
       #nav-live-btn { display: inline-flex; }
       .vet-pill { display: inline-flex; }
       .bb-switcher { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-      .collection-grid { grid-template-columns: repeat(3, 1fr); }
-      .net-cards { grid-template-columns: repeat(2, 1fr); }
       .f-row2 { grid-template-columns: 1fr 1fr; }
       .f-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -472,14 +426,13 @@
       .ott-links { display: flex; }
       .ott-burger { display: none; }
       .theatre-grid { grid-template-columns: 1.45fr 0.75fr; }
-      .extras-grid { grid-template-columns: 0.85fr 1.15fr; }
-      .ad-split { grid-template-columns: 0.92fr 1.08fr; }
+      .tt-swiper-grid { grid-template-columns: 1.12fr 0.88fr; }
+      .ad-split { grid-template-columns: 0.96fr 1.04fr; }
       .f-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; }
       .f-bot { flex-direction: row; justify-content: space-between; }
     }
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition: none !important; animation: none !important; }
+      .reel-track, .reel-phone { transition: none !important; }
     }
   </style>
 </head>
@@ -490,7 +443,7 @@
   <header id="ott-header" class="ott-header">
     <div class="wrap ott-nav">
       <div class="ott-left">
-        <a href="#inicio" class="ott-brand" aria-label="Barinas TV Inicio">
+        <a href="./index.html" class="ott-brand" aria-label="Barinas TV Inicio">
           <span class="ott-brand-logo">
             <img src="./assets/btv_logo.webp" width="20" height="15" alt="Emblema Barinas TV" />
             CH 09
@@ -504,9 +457,9 @@
         <nav class="ott-links" aria-label="Navegación principal">
           <a href="#en-vivo">En Vivo</a>
           <a href="#programas">Programas</a>
-          <a href="#estado-barinas">Estado Barinas</a>
-          <a href="#redes">TikTok y Redes</a>
-          <a href="#anunciate">Anúnciate</a>
+          <a href="#tiktok-clips">Clips TikTok</a>
+          <a href="./historia.html">Historia</a>
+          <a href="./anunciate.html">Anúnciate</a>
         </nav>
       </div>
 
@@ -530,16 +483,16 @@
       <nav class="drawer-links" aria-label="Menú móvil">
         <a href="#en-vivo">Señal En Vivo 24/7</a>
         <a href="#programas">Programas</a>
-        <a href="#estado-barinas">Estado Barinas</a>
-        <a href="#redes">TikTok y Redes</a>
-        <a href="#anunciate">Anúnciate</a>
+        <a href="#tiktok-clips">Clips TikTok</a>
+        <a href="./historia.html">Historia y Estado Barinas</a>
+        <a href="./anunciate.html">Anúnciate</a>
       </nav>
     </div>
     <button type="button" id="drawer-live-btn" class="btn-ott-red" style="min-height:48px;width:100%">▶ Ver Señal En Vivo 24/7</button>
   </div>
 
   <main>
-    <!-- FULL-BLEED CINEMATIC BILLBOARD (NETFLIX / PRIME VIDEO / CRUNCHYROLL) -->
+    <!-- FULL-BLEED CINEMATIC BILLBOARD -->
     <section id="inicio" class="billboard">
       <div class="billboard-bg">
         <img id="bb-img" src="./assets/btv_live_poster.webp" width="960" height="540" fetchpriority="high" alt="Estudio principal de Barinas TV transmitiendo en vivo" />
@@ -567,7 +520,6 @@
           </div>
         </div>
 
-        <!-- Featured Billboard Switcher (Crunchyroll / Prime style) -->
         <div class="bb-switcher" role="tablist" aria-label="Destacados en portada">
           <button type="button" class="bb-slide-btn active" data-slide="0">
             <span class="bb-slide-k">● Señal 24/7</span>
@@ -582,14 +534,14 @@
             <span class="bb-slide-t">Barinas Conecta</span>
           </button>
           <button type="button" class="bb-slide-btn" data-slide="3">
-            <span class="bb-slide-k">Especial</span>
-            <span class="bb-slide-t">Estado Barinas</span>
+            <span class="bb-slide-k">Nuestra Historia</span>
+            <span class="bb-slide-t">Historia de BTV</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- INLINE LIVE STREAMING THEATRE + UP NEXT RAIL -->
+    <!-- INLINE LIVE STREAMING THEATRE -->
     <section id="en-vivo" class="live-theatre">
       <div class="wrap">
         <div class="rail-head">
@@ -606,7 +558,7 @@
                   <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
                 </span>
                 <strong style="font-size:18px;color:#FFFFFF">Activar Señal Web 24/7 (Lorini)</strong>
-                <span style="font-size:13px;color:var(--body)">Transmisión abierta sin registro · Con audio</span>
+                <span style="font-size:13.5px;color:var(--body)">Transmisión abierta sin registro · Con audio</span>
               </span>
             </button>
             <div id="live-mount" class="player-mount" aria-live="polite"></div>
@@ -615,7 +567,7 @@
           <aside class="channel-rail-box" aria-label="Episodios recientes bajo demanda">
             <div style="display:flex;align-items:center;justify-content:space-between">
               <strong style="font-size:15px">Episodios bajo demanda</strong>
-              <span style="font-size:12px;color:var(--gold);font-weight:700">+1.200 videos</span>
+              <span style="font-size:12.5px;color:var(--gold);font-weight:700">+1.200 videos</span>
             </div>
 
             <button type="button" class="upnext-item" data-vid="PznvXG-OjyY" data-title="Panorama Informativo — William Dávila">
@@ -623,7 +575,7 @@
               <div>
                 <div style="font-size:11px;color:var(--gold);font-weight:700;text-transform:uppercase">Noticiero</div>
                 <strong style="font-size:14px;display:block">Panorama Informativo</strong>
-                <span style="font-size:12px;color:var(--muted)">William Dávila</span>
+                <span style="font-size:12.5px;color:var(--muted)">William Dávila</span>
               </div>
             </button>
 
@@ -632,7 +584,7 @@
               <div>
                 <div style="font-size:11px;color:var(--gold);font-weight:700;text-transform:uppercase">Podcast</div>
                 <strong style="font-size:14px;display:block">Barinas Conecta</strong>
-                <span style="font-size:12px;color:var(--muted)">José Antonio Meza</span>
+                <span style="font-size:12.5px;color:var(--muted)">José Antonio Meza</span>
               </div>
             </button>
 
@@ -641,11 +593,11 @@
               <div>
                 <div style="font-size:11px;color:var(--gold);font-weight:700;text-transform:uppercase">Periodismo</div>
                 <strong style="font-size:14px;display:block">Reporte Especial</strong>
-                <span style="font-size:12px;color:var(--muted)">Heribert Gómez · José Meza</span>
+                <span style="font-size:12.5px;color:var(--muted)">Heribert Gómez · José Meza</span>
               </div>
             </button>
 
-            <a href="https://lorini.net/barinastv/" target="_blank" rel="noopener noreferrer" style="font-size:13px;color:var(--body);text-decoration:underline;margin-top:2px">Abrir señal directa en lorini.net/barinastv</a>
+            <a href="https://lorini.net/barinastv/" target="_blank" rel="noopener noreferrer" style="font-size:13.5px;color:var(--body);text-decoration:underline;margin-top:2px">Abrir señal directa en lorini.net/barinastv</a>
           </aside>
         </div>
       </div>
@@ -655,9 +607,7 @@
     <section id="programas" class="rail-sec">
       <div class="wrap">
         <div class="rail-head">
-          <div>
-            <h2 class="rail-title">Tendencias y Programas de Barinas TV</h2>
-          </div>
+          <h2 class="rail-title">Tendencias y Programas de Barinas TV</h2>
           <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">
             <div class="genre-bar" role="tablist" aria-label="Filtrar programas">
               <button type="button" class="genre-chip active" data-g="all">Todos</button>
@@ -676,180 +626,138 @@
       </div>
     </section>
 
-    <!-- COLECCIÓN ESPECIAL: ESTADO BARINAS -->
-    <section id="estado-barinas" class="rail-sec">
+    <!-- MINI-SWIPER: 5 CLIPS VERTICALES DE ANTONIO MEZA / TIKTOK -->
+    <section id="tiktok-clips" class="tiktok-sec">
       <div class="wrap">
-        <div class="rail-head">
-          <h2 class="rail-title">
-            <img src="./assets/bandera_barinas.svg" width="38" height="25" loading="lazy" alt="Bandera oficial del Estado Barinas" style="border-radius:3px;border:1px solid rgba(255,255,255,0.25)" />
-            Colección Especial: Estado Barinas
-          </h2>
-          <span style="font-size:13px;color:var(--muted)">Desde 2008 proyectando la Ciudad Marquesa</span>
-        </div>
-
-        <div class="collection-grid">
-          <article class="col-card">
-            <img src="./assets/barinas_palacio.webp" width="560" height="315" loading="lazy" alt="Casco histórico de Barinas" />
-            <div class="col-cap">
-              <h3>Ciudad Marquesa</h3>
-              <p>Patrimonio histórico, actividad comercial y vida universitaria en la capital llanera.</p>
-            </div>
-          </article>
-          <article class="col-card">
-            <img src="./assets/barinas_llanos.webp" width="560" height="315" loading="lazy" alt="Llanos y piedemonte del Estado Barinas" />
-            <div class="col-cap">
-              <h3>Llano y Piedemonte</h3>
-              <p>Producción agropecuaria y paisajes entre la cordillera andina y el llano.</p>
-            </div>
-          </article>
-          <article class="col-card">
-            <img src="./assets/barinas_cultura.webp" width="560" height="315" loading="lazy" alt="Arpa, cuatro y maracas de Barinas" />
-            <div class="col-cap">
-              <h3>Folklore y Deporte</h3>
-              <p>Joropo, ferias regionales y cobertura deportiva de nuestras comunidades.</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="muni-pills" aria-label="12 municipios del Estado Barinas">
-          <span class="muni-pill" style="background:rgba(245,197,24,0.12);border-color:rgba(245,197,24,0.35);color:var(--gold)">12 Municipios</span>
-          <span class="muni-pill">Barinas</span>
-          <span class="muni-pill">Alberto Arvelo Torrealba</span>
-          <span class="muni-pill">Andrés Eloy Blanco</span>
-          <span class="muni-pill">Antonio José de Sucre</span>
-          <span class="muni-pill">Arismendi</span>
-          <span class="muni-pill">Bolívar</span>
-          <span class="muni-pill">Cruz Paredes</span>
-          <span class="muni-pill">Ezequiel Zamora</span>
-          <span class="muni-pill">Obispos</span>
-          <span class="muni-pill">Pedraza</span>
-          <span class="muni-pill">Rojas</span>
-          <span class="muni-pill">Sosa</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXTRAS: TIKTOK & CANALES OFICIALES -->
-    <section id="redes" class="rail-sec">
-      <div class="wrap">
-        <div class="rail-head">
-          <h2 class="rail-title">Clips en TikTok y Canales Oficiales</h2>
-        </div>
-
-        <div class="extras-grid">
-          <div class="tt-feature">
-            <div class="tt-top">
-              <img src="./assets/tt_avatar.webp" width="64" height="64" loading="lazy" alt="Antonio Meza de Barinas TV" />
-              <div>
-                <strong style="font-size:17px;display:block">@antoniomezabarinastv</strong>
-                <span style="font-size:13px;color:var(--muted)">TikTok · 46.5K seguidores · Clips y Barinas Conecta</span>
+        <div class="tt-swiper-grid">
+          <div class="tt-profile-panel">
+            <div>
+              <h2 class="rail-title" style="margin-bottom:14px">Clips Verticales y TikTok</h2>
+              <div class="tt-author-row">
+                <img src="./assets/tt_avatar.webp" width="68" height="68" loading="lazy" alt="Antonio Meza de Barinas TV" />
+                <div>
+                  <strong style="font-size:19px;display:block">@antoniomezabarinastv</strong>
+                  <span style="font-size:14px;color:var(--muted)">TikTok · 46.5K seguidores · Clips y Barinas Conecta</span>
+                </div>
               </div>
             </div>
-            <p style="font-size:14px;color:var(--body)">
-              Entrevistas cortas, reportajes de calle y momentos destacados de la programación regional de Barinas TV.
-            </p>
-            <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="btn-ott-red" style="width:fit-content">Ver perfil en TikTok</a>
+
+            <div class="tt-clip-list" id="tt-clip-list" role="tablist" aria-label="Últimos 5 clips verticales"></div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+              <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="btn-ott-red">Ver perfil en TikTok ↗</a>
+              <a href="./historia.html" style="font-size:14px;font-weight:700;color:var(--gold);text-decoration:underline;padding:8px 6px">Conoce la historia de Barinas TV →</a>
+            </div>
           </div>
 
-          <div class="net-cards">
-            <a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" class="net-card">
-              <span class="net-l"><svg viewBox="0 0 24 24" fill="#FF3D47" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>YouTube Oficial (+1.200 videos)</span>
-              <span style="color:var(--muted)">Abrir</span>
-            </a>
-            <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="net-card">
-              <span class="net-l"><svg viewBox="0 0 24 24" fill="none" stroke="#F472B6" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#F472B6"/></svg>Instagram @barinastvoficial</span>
-              <span style="color:var(--muted)">Abrir</span>
-            </a>
-            <a href="https://www.facebook.com/barinastv.tutelevisoraregional/" target="_blank" rel="noopener noreferrer" class="net-card">
-              <span class="net-l"><svg viewBox="0 0 24 24" fill="#60A5FA" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.33-.04-1.56-.14-2.86-.14C11.93 2 10 3.66 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>Facebook Barinas TV</span>
-              <span style="color:var(--muted)">Abrir</span>
-            </a>
-            <a href="https://x.com/barinastv_09" target="_blank" rel="noopener noreferrer" class="net-card">
-              <span class="net-l"><svg viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>X @barinastv_09</span>
-              <span style="color:var(--muted)">Abrir</span>
-            </a>
-            <a href="https://lorini.net/barinastv/" target="_blank" rel="noopener noreferrer" class="net-card">
-              <span class="net-l"><svg viewBox="0 0 24 24" fill="none" stroke="#F5C518" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M17 2l-5 5-5-5"/></svg>Señal Web 24/7 (Lorini)</span>
-              <span style="color:var(--muted)">Abrir</span>
-            </a>
-            <a href="https://barinastvoficial.com.free/" target="_blank" rel="noopener noreferrer" class="net-card">
-              <span class="net-l"><svg viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>Portal barinastvoficial.com.free</span>
-              <span style="color:var(--muted)">Abrir</span>
-            </a>
+          <div class="reel-stage">
+            <div class="reel-phone" id="reel-phone">
+              <div class="reel-viewport">
+                <div class="reel-track" id="reel-track"></div>
+              </div>
+            </div>
+            <div class="reel-controls">
+              <button type="button" id="reel-prev" class="rail-arrow" aria-label="Clip anterior">‹</button>
+              <div class="reel-dots" id="reel-dots" aria-hidden="true"></div>
+              <button type="button" id="reel-next" class="rail-arrow" aria-label="Siguiente clip">›</button>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ANÚNCIATE EN BARINAS TV -->
+    <!-- ANÚNCIATE EN BARINAS TV (WITH REAL PARTNER LOGOS + EQUAL HEIGHT) -->
     <section id="anunciate" class="rail-sec">
       <div class="wrap">
         <div class="rail-head">
           <h2 class="rail-title">Anúnciate en Barinas TV</h2>
+          <a href="./anunciate.html" style="font-size:14px;font-weight:700;color:var(--gold);text-decoration:underline">Abrir página comercial dedicada →</a>
         </div>
 
         <div class="ad-split">
-          <div style="display:flex;flex-direction:column;gap:14px">
+          <div class="ad-left-col">
             <div class="ad-box">
-              <strong style="font-size:16px;color:var(--gold);display:block">Formatos de pauta disponibles</strong>
-              <p style="font-size:14px;color:var(--body);margin-top:8px">
-                Cuñas rotativas y cintillos en Canal 09 (Red Inter), patrocinio en <em>Barinas Conecta</em>, <em>Gerencia 360</em>, <em>Emprendiendo</em> y transmisiones deportivas locales.
+              <strong style="font-size:17px;color:var(--gold);display:block">Formatos de pauta disponibles</strong>
+              <p style="font-size:14.5px;color:var(--body);margin-top:8px">
+                Cuñas rotativas y cintillos en Canal 09 (Red Inter), menciones en <em>Barinas Conecta</em>, <em>Gerencia 360</em>, <em>Emprendiendo</em> y transmisiones deportivas regionales.
               </p>
             </div>
-            <div class="ad-box">
-              <strong style="font-size:16px;color:#FFFFFF;display:block">Empresas destacadas en nuestra pantalla</strong>
-              <p style="font-size:13.5px;color:var(--muted);margin-top:4px">Marcas y comercios de Barinas que han participado en espacios de Barinas TV:</p>
-              <div class="brand-pills">
-                <span class="brand-pill">Acualba</span>
-                <span class="brand-pill">Multiservicios RT</span>
-                <span class="brand-pill">Motos Toro Barinas</span>
-                <span class="brand-pill">Padel Sport Barinas</span>
+
+            <div class="ad-box ad-box-grow">
+              <strong style="font-size:17px;color:#FFFFFF;display:block">Comercios y marcas en nuestra pantalla</strong>
+              <p style="font-size:13.5px;color:var(--muted);margin-top:4px">Empresas de Barinas que participan en los espacios de Barinas TV:</p>
+
+              <div class="partner-logos-grid">
+                <a href="https://www.instagram.com/acualbaoficial/" target="_blank" rel="noopener noreferrer" class="brand-logo-card">
+                  <div class="logo-frame full"><img src="./assets/logo_acualba.webp" width="240" height="126" loading="lazy" alt="Logo oficial de Acualba 2000" /></div>
+                  <strong>Acualba</strong>
+                  <span>@acualbaoficial</span>
+                </a>
+                <a href="https://www.instagram.com/multiserviciosrt110/" target="_blank" rel="noopener noreferrer" class="brand-logo-card">
+                  <div class="logo-frame light"><img src="./assets/logo_rt110.webp" width="240" height="240" loading="lazy" alt="Logo oficial de Multiservicios RT 110" /></div>
+                  <strong>Multiservicios RT 110</strong>
+                  <span>@multiserviciosrt110</span>
+                </a>
+                <a href="https://www.instagram.com/motostorobarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="brand-logo-card">
+                  <div class="logo-frame dark"><img src="./assets/logo_toro.webp" width="240" height="180" loading="lazy" alt="Logo oficial de Motos Toro Barinas" /></div>
+                  <strong>Motos Toro Barinas</strong>
+                  <span>@motostorobarinas</span>
+                </a>
+                <a href="https://www.instagram.com/padelsportbarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="brand-logo-card">
+                  <div class="logo-frame light"><img src="./assets/logo_padel.webp" width="240" height="240" loading="lazy" alt="Logo oficial de Pádel Sport Barinas" /></div>
+                  <strong>Pádel Sport Barinas</strong>
+                  <span>@padelsportbarinas</span>
+                </a>
               </div>
             </div>
           </div>
 
-          <div class="ad-box">
-            <strong style="font-size:19px;display:block">Solicita información comercial</strong>
-            <p style="font-size:13.5px;color:var(--muted);margin-top:4px">Completa tus datos para cotizar tu campaña con el equipo comercial.</p>
+          <div class="ad-box" style="display:flex;flex-direction:column;">
+            <strong style="font-size:20px;display:block">Solicita información comercial</strong>
+            <p style="font-size:14px;color:var(--muted);margin-top:4px">Completa tus datos para cotizar tu campaña con el equipo comercial.</p>
             <form id="btv-ad-form" class="f-stack" novalidate>
-              <div class="f-row2">
-                <div>
-                  <label class="f-lbl" for="ad-name">Nombre y empresa *</label>
-                  <input id="ad-name" type="text" class="f-inp" placeholder="Tu nombre o marca" required />
+              <div style="display:flex;flex-direction:column;gap:14px">
+                <div class="f-row2">
+                  <div>
+                    <label class="f-lbl" for="ad-name">Nombre y empresa *</label>
+                    <input id="ad-name" type="text" class="f-inp" placeholder="Tu nombre o marca" required />
+                  </div>
+                  <div>
+                    <label class="f-lbl" for="ad-phone">Teléfono WhatsApp *</label>
+                    <input id="ad-phone" type="tel" class="f-inp" placeholder="Ej. 0414-1234567" required />
+                  </div>
                 </div>
                 <div>
-                  <label class="f-lbl" for="ad-phone">Teléfono WhatsApp *</label>
-                  <input id="ad-phone" type="tel" class="f-inp" placeholder="Ej. 0414-1234567" required />
+                  <label class="f-lbl" for="ad-format">Formato de interés *</label>
+                  <select id="ad-format" class="f-inp">
+                    <option value="Cuña en TV (Canal 09)">Cuña en TV (Canal 09)</option>
+                    <option value="Mención / Podcast Barinas Conecta">Mención / Podcast Barinas Conecta</option>
+                    <option value="Paquete TV + Redes Sociales">Paquete TV + Redes Sociales</option>
+                  </select>
                 </div>
+                <div>
+                  <label class="f-lbl" for="ad-msg">Objetivo de tu campaña *</label>
+                  <textarea id="ad-msg" class="f-inp" placeholder="Cuéntanos qué deseas promocionar y en qué fechas..." required></textarea>
+                </div>
+                <label class="chk-row">
+                  <input id="ad-consent" type="checkbox" required />
+                  <span>Acepto la <button type="button" data-legal="privacidad" style="color:#FFFFFF;text-decoration:underline;font-weight:700">Política de Privacidad</button> para enviar esta consulta comercial.</span>
+                </label>
               </div>
               <div>
-                <label class="f-lbl" for="ad-format">Formato de interés *</label>
-                <select id="ad-format" class="f-inp">
-                  <option value="Cuña en TV (Canal 09)">Cuña en TV (Canal 09)</option>
-                  <option value="Mención / Podcast Barinas Conecta">Mención / Podcast Barinas Conecta</option>
-                  <option value="Paquete TV + Redes Sociales">Paquete TV + Redes Sociales</option>
-                </select>
+                <div id="btv-ad-status" class="form-msg" role="status" aria-live="polite" style="margin-bottom:10px"></div>
+                <button type="submit" class="btn-ott-red" style="min-height:50px;width:100%">Enviar consulta comercial</button>
               </div>
-              <div>
-                <label class="f-lbl" for="ad-msg">Objetivo de tu campaña *</label>
-                <textarea id="ad-msg" class="f-inp" placeholder="Cuéntanos qué deseas promocionar y en qué fechas..." required></textarea>
-              </div>
-              <label class="chk-row">
-                <input id="ad-consent" type="checkbox" required />
-                <span>Acepto la <button type="button" data-legal="privacidad" style="color:#FFFFFF;text-decoration:underline;font-weight:700">Política de Privacidad</button> para enviar esta consulta comercial.</span>
-              </label>
-              <div id="btv-ad-status" class="form-msg" role="status" aria-live="polite"></div>
-              <button type="submit" class="btn-ott-red" style="min-height:48px;width:100%">Enviar consulta comercial</button>
             </form>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- NETFLIX-STYLE FAQ ACCORDION -->
+    <!-- CENTERED FAQ ACCORDION -->
     <section id="faq" class="rail-sec">
       <div class="wrap">
-        <div class="rail-head">
+        <div class="rail-head rail-head-center">
           <h2 class="rail-title">Preguntas frecuentes</h2>
         </div>
 
@@ -869,6 +777,43 @@
         </div>
       </div>
     </section>
+
+    <!-- ALL SOCIAL NETWORKS AT THE BOTTOM (CENTERED) -->
+    <section id="redes" class="socials-bottom" aria-label="Redes sociales oficiales de Barinas TV">
+      <div class="wrap socials-wrap">
+        <div>
+          <h2 class="rail-title" style="justify-content:center">Redes y Canales Oficiales</h2>
+          <p style="font-size:15px;color:var(--muted);margin-top:6px">Sigue nuestra señal y publicaciones oficiales en todas las plataformas.</p>
+        </div>
+
+        <div class="socials-row">
+          <a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="#FF3D47" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+            YouTube (+1.200 videos)
+          </a>
+          <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F472B6" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#F472B6"/></svg>
+            Instagram @barinastvoficial
+          </a>
+          <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-2-2.75V9.4a6.33 6.33 0 1 0 5.45 6.27V8.76a8.24 8.24 0 0 0 4.77 1.52V6.83a4.9 4.9 0 0 1-1-.14Z"/></svg>
+            TikTok @antoniomezabarinastv
+          </a>
+          <a href="https://www.facebook.com/barinastv.tutelevisoraregional/" target="_blank" rel="noopener noreferrer" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="#60A5FA" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.33-.04-1.56-.14-2.86-.14C11.93 2 10 3.66 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            Facebook Barinas TV
+          </a>
+          <a href="https://x.com/barinastv_09" target="_blank" rel="noopener noreferrer" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            X @barinastv_09
+          </a>
+          <a href="https://lorini.net/barinastv/" target="_blank" rel="noopener noreferrer" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F5C518" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M17 2l-5 5-5-5"/></svg>
+            Señal Web 24/7 (Lorini)
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- FOOTER -->
@@ -880,18 +825,16 @@
           <p style="font-size:13.5px;color:var(--muted);margin-top:8px;max-width:300px">
             Sede: Urb. Terrazas de Alto Barinas, Calle 8, Casa 18 PP, Barinas 5201, Venezuela.
           </p>
-          <p style="margin-top:8px">
-            <a href="https://www.google.com/maps/search/?api=1&query=Urbanizacion+Terrazas+de+Alto+Barinas+Calle+8+Barinas+Venezuela" target="_blank" rel="noopener noreferrer" style="color:var(--gold);font-size:13.5px;text-decoration:underline;font-weight:600">Ver ubicación en Google Maps</a>
-          </p>
+          <a href="https://maps.google.com/?q=Terrazas+de+Alto+Barinas+Calle+8+Barinas+Venezuela" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:10px;font-size:13.5px;color:var(--gold);text-decoration:underline">Ver ubicación en Google Maps</a>
         </div>
 
         <div>
-          <p class="f-h">Explorar</p>
+          <p class="f-h">Secciones</p>
           <ul class="f-ul">
             <li><a href="#en-vivo">Señal En Vivo 24/7</a></li>
             <li><a href="#programas">Programas</a></li>
-            <li><a href="#estado-barinas">Estado Barinas</a></li>
-            <li><a href="#anunciate">Anúnciate</a></li>
+            <li><a href="./historia.html">Historia y Estado Barinas</a></li>
+            <li><a href="./anunciate.html">Pauta Publicitaria</a></li>
           </ul>
         </div>
 
@@ -901,7 +844,7 @@
             <li><button type="button" data-legal="privacidad">Política de Privacidad</button></li>
             <li><button type="button" data-legal="terminos">Términos de Uso</button></li>
             <li><button type="button" data-legal="cookies">Política de Cookies</button></li>
-            <li><button type="button" data-legal="datos">Eliminación de Datos</button></li>
+            <li><button type="button" data-legal="eliminacion">Eliminación de Datos</button></li>
             <li><button type="button" data-legal="derechos">Derechos y Créditos</button></li>
           </ul>
         </div>
@@ -924,7 +867,7 @@
     </div>
   </footer>
 
-  <!-- COOKIE NOTICE -->
+  <!-- COMPACT COOKIE NOTICE -->
   <aside class="cookie-bar" id="cookieBar" aria-label="Aviso de cookies">
     <p><strong>0 cookies de rastreo.</strong> Lorini/YouTube solo cargan al reproducir.</p>
     <div class="cookie-actions">
@@ -933,16 +876,16 @@
     </div>
   </aside>
 
-  <!-- VIDEO MODAL -->
+  <!-- VIDEO MODAL (Supports both 16:9 Episodes & 9:16 Vertical Clips / TikToks) -->
   <div id="yt-modal" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="yt-title" aria-hidden="true">
-    <div class="modal-box">
+    <div class="modal-box" id="yt-modal-box">
       <div class="modal-head">
         <strong id="yt-title" style="font-size:17px">Barinas TV</strong>
         <button type="button" id="yt-close" class="modal-close" aria-label="Cerrar video">✕</button>
       </div>
       <div id="yt-wrap" class="yt-wrap"></div>
       <div style="margin-top:12px;text-align:right">
-        <a id="yt-ext" href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" style="color:var(--gold);font-size:13.5px;font-weight:700;text-decoration:underline">Ver en YouTube</a>
+        <a id="yt-ext" href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" style="color:var(--gold);font-size:13.5px;font-weight:700;text-decoration:underline">Abrir en plataforma original</a>
       </div>
     </div>
   </div>
@@ -960,99 +903,82 @@
 
   <script>
     const WHATSAPP_BTV = "";
+    // Cambia esta constante cuando tengas el embed oficial directo de YouTube Live o HLS:
+    const OFFICIAL_LIVE_EMBED = "https://lorini.net/barinastv/";
 
-    /* Scroll Header Solidify */
+    /* Header Solidify */
     const header = document.getElementById("ott-header");
     window.addEventListener("scroll", () => header.classList.toggle("solid", window.scrollY > 36), { passive: true });
 
     /* VET Clock */
-    function tickVet() {
+    const clockEl = document.getElementById("vet-clock");
+    function tickClock() {
       try {
-        document.getElementById("vet-clock").textContent = new Intl.DateTimeFormat("es-VE", {
+        clockEl.textContent = new Intl.DateTimeFormat("es-VE", {
           timeZone: "America/Caracas", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
         }).format(new Date());
-      } catch (_) {}
+      } catch { clockEl.textContent = "En Vivo"; }
     }
-    tickVet();
-    setInterval(tickVet, 1000);
+    tickClock();
+    setInterval(tickClock, 1000);
 
     /* Drawer */
     const drawer = document.getElementById("ott-drawer");
-    function setDrawer(open) {
-      drawer.classList.toggle("open", open);
-      drawer.setAttribute("aria-hidden", String(!open));
-      document.body.classList.toggle("modal-open", open);
+    function setDrawer(o) {
+      drawer.classList.toggle("open", o);
+      drawer.setAttribute("aria-hidden", o ? "false" : "true");
+      document.body.classList.toggle("modal-open", o);
     }
     document.getElementById("menu-open").addEventListener("click", () => setDrawer(true));
     document.getElementById("menu-close").addEventListener("click", () => setDrawer(false));
     drawer.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setDrawer(false)));
 
-    /* Lazy-Loaded Lorini Live Stream */
-    const livePoster = document.getElementById("live-poster");
-    const liveMount = document.getElementById("live-mount");
-    function startLive() {
-      livePoster.style.display = "none";
-      if (!liveMount.innerHTML) {
-        liveMount.innerHTML = `<iframe src="https://lorini.net/barinastv/" title="Transmisión en vivo 24/7 Barinas TV" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+    /* Live Player Mount */
+    let liveLoaded = false;
+    function activateLive() {
+      const mount = document.getElementById("live-mount");
+      const poster = document.getElementById("live-poster");
+      if (!liveLoaded) {
+        liveLoaded = true;
+        poster.style.display = "none";
+        mount.innerHTML = `<iframe src="${OFFICIAL_LIVE_EMBED}" title="Barinas TV Señal En Vivo 24/7" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>`;
       }
       document.getElementById("en-vivo").scrollIntoView({ behavior: "smooth" });
     }
-    livePoster.addEventListener("click", startLive);
-    document.getElementById("nav-live-btn").addEventListener("click", startLive);
-    document.getElementById("drawer-live-btn").addEventListener("click", () => { setDrawer(false); startLive(); });
+    document.getElementById("live-poster").addEventListener("click", activateLive);
+    document.getElementById("nav-live-btn").addEventListener("click", activateLive);
+    document.getElementById("drawer-live-btn").addEventListener("click", () => { setDrawer(false); activateLive(); });
 
-    /* Hero Billboard Featured Switcher (Prime Video / Crunchyroll style) */
+    /* Billboard Switcher */
     const SLIDES = [
-      {
-        pill: "En Vivo 24/7", meta: "Canal 09 Red Inter · Desde 2008 · Barinas",
-        title: "Barinas TV en Vivo",
-        desc: "Tu Televisora Regional en señal abierta las 24 horas. Noticias de Barinas, entrevistas en estudio, opinión, gerencia, cultura llanera y deportes.",
-        img: "./assets/btv_live_poster.webp", cta: "Reproducir Señal En Vivo", action: "live"
-      },
-      {
-        pill: "Noticiero", meta: "William Dávila · Noticias Regionales",
-        title: "Panorama Informativo",
-        desc: "Resumen diario de las noticias regionales, entrevistas en estudio y el pulso informativo del estado Barinas.",
-        img: "./assets/show_panorama.webp", cta: "Ver Episodio", action: "vid", vid: "PznvXG-OjyY"
-      },
-      {
-        pill: "Podcast Oficial", meta: "José Antonio Meza · Marcas & Emprendimiento",
-        title: "Barinas Conecta",
-        desc: "Conversaciones cercanas con empresarios, comercios, talentos y emprendedores que impulsan a Barinas.",
-        img: "./assets/show_conecta.webp", cta: "Ver Episodio", action: "vid", vid: "W0_hFCiNKkU"
-      },
-      {
-        pill: "Colección Regional", meta: "12 Municipios · Cultura, Llano y Piedemonte",
-        title: "Así es el Estado Barinas",
-        desc: "Recorre la Ciudad Marquesa, los llanos occidentales, el folklore llanero y la identidad de los 12 municipios barineses.",
-        img: "./assets/barinas_llanos.webp", cta: "Explorar Estado Barinas", action: "scroll", target: "#estado-barinas"
-      }
+      { img: "./assets/btv_live_poster.webp", pill: "En Vivo 24/7", meta: "Canal 09 Red Inter · Desde 2008 · Barinas", title: "Barinas TV en Vivo", desc: "Tu Televisora Regional en señal abierta las 24 horas. Noticias de Barinas, entrevistas en estudio, opinión, gerencia, cultura llanera y deportes.", btn: "Reproducir Señal En Vivo", action: "live" },
+      { img: "./assets/show_panorama.webp", pill: "Noticiero", meta: "Conducción: William Dávila · Cobertura en los 12 municipios", title: "Panorama Informativo", desc: "El resumen noticioso del Estado Barinas: información comunitaria, servicios públicos, economía local y actualidad regional.", btn: "Ver Episodio Reciente", action: "vid", vid: "PznvXG-OjyY" },
+      { img: "./assets/show_conecta.webp", pill: "Podcast y Entrevistas", meta: "Conducción: José Antonio Meza · @antoniomezabarinastv", title: "Barinas Conecta", desc: "Conversaciones directas con emprendedores, comerciantes, atletas y figuras que impulsan la vida económica y cultural de Barinas.", btn: "Reproducir Barinas Conecta", action: "vid", vid: "W0_hFCiNKkU" },
+      { img: "./assets/barinas_palacio.webp", pill: "Nuestra Historia", meta: "Desde 2008 · Los 12 municipios del Estado Barinas", title: "Historia de Barinas TV", desc: "Conoce el recorrido de Tu Televisora Regional y la Colección Especial dedicada a la Ciudad Marquesa, los llanos y el piedemonte.", btn: "Explorar Historia de BTV", action: "link", href: "./historia.html" }
     ];
-    let currentSlide = 0;
-    const bbImg = document.getElementById("bb-img");
-    const bbPill = document.getElementById("bb-pill");
-    const bbMeta = document.getElementById("bb-meta");
-    const bbTitle = document.getElementById("bb-title");
-    const bbDesc = document.getElementById("bb-desc");
-    const bbPrimaryTxt = document.getElementById("bb-primary-txt");
-
-    function setSlide(idx) {
-      currentSlide = idx;
-      const s = SLIDES[idx];
-      bbImg.src = s.img;
-      bbPill.innerHTML = `<span class="live-dot" aria-hidden="true"></span> ${s.pill}`;
-      bbMeta.textContent = s.meta;
-      bbTitle.textContent = s.title;
-      bbDesc.textContent = s.desc;
-      bbPrimaryTxt.textContent = s.cta;
-      document.querySelectorAll(".bb-slide-btn").forEach((b, i) => b.classList.toggle("active", i === idx));
-    }
-    document.querySelectorAll(".bb-slide-btn").forEach(b => b.addEventListener("click", () => setSlide(Number(b.dataset.slide))));
+    let curSlide = 0;
+    const bbImg = document.getElementById("bb-img"), bbPill = document.getElementById("bb-pill"),
+          bbMeta = document.getElementById("bb-meta"), bbTitle = document.getElementById("bb-title"),
+          bbDesc = document.getElementById("bb-desc"), bbBtnTxt = document.getElementById("bb-primary-txt");
+    document.querySelectorAll(".bb-slide-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        curSlide = Number(btn.dataset.slide);
+        const s = SLIDES[curSlide];
+        document.querySelectorAll(".bb-slide-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        bbImg.src = s.img;
+        bbPill.innerHTML = `<span class="live-dot" aria-hidden="true"></span> ${s.pill}`;
+        bbMeta.textContent = s.meta;
+        bbTitle.textContent = s.title;
+        bbDesc.textContent = s.desc;
+        bbBtnTxt.textContent = s.btn;
+      });
+    });
     document.getElementById("bb-primary-btn").addEventListener("click", () => {
-      const s = SLIDES[currentSlide];
-      if (s.action === "live") startLive();
-      else if (s.action === "vid") openYT(s.vid, s.title);
-      else if (s.action === "scroll") document.querySelector(s.target).scrollIntoView({ behavior: "smooth" });
+      const s = SLIDES[curSlide];
+      if (s.action === "live") activateLive();
+      else if (s.action === "vid") openVideo(s.vid, s.title, false);
+      else if (s.action === "link") window.location.href = s.href;
     });
 
     /* Netflix-style Ranked Horizontal Shows Rail */
@@ -1091,96 +1017,144 @@
           </article>
         </div>
       `).join("");
-      rail.querySelectorAll("[data-vid]").forEach(b => b.addEventListener("click", () => openYT(b.dataset.vid, b.dataset.title)));
+      rail.querySelectorAll("[data-vid]").forEach(b => b.addEventListener("click", () => openVideo(b.dataset.vid, b.dataset.title, false)));
     }
     renderRail("all");
-
-    document.querySelectorAll(".genre-chip").forEach(c => c.addEventListener("click", () => {
-      document.querySelectorAll(".genre-chip").forEach(x => x.classList.remove("active"));
-      c.classList.add("active");
-      renderRail(c.dataset.g);
-    }));
+    document.querySelectorAll(".genre-chip").forEach(ch => {
+      ch.addEventListener("click", () => {
+        document.querySelectorAll(".genre-chip").forEach(c => c.classList.remove("active"));
+        ch.classList.add("active");
+        renderRail(ch.dataset.g);
+        rail.scrollTo({ left: 0, behavior: "smooth" });
+      });
+    });
     document.getElementById("rail-prev").addEventListener("click", () => rail.scrollBy({ left: -340, behavior: "smooth" }));
     document.getElementById("rail-next").addEventListener("click", () => rail.scrollBy({ left: 340, behavior: "smooth" }));
 
-    document.querySelectorAll(".upnext-item").forEach(b => b.addEventListener("click", () => openYT(b.dataset.vid, b.dataset.title)));
+    /* ===== MINI-SWIPER: 5 ÚLTIMOS CLIPS VERTICALES (Soporta YouTube Shorts y TikTok Video IDs) ===== */
+    // Si deseas reemplazar alguno por un TikTok puntual, cambia type: "tiktok" y pon el ID numérico del video de TikTok.
+    const ANTONIO_CLIPS = [
+      { title: "Barinas Conecta en Multiservicios RT con Luis Sánchez", meta: "José Antonio Meza · Clip vertical", thumb: "./assets/clip_4.webp", type: "yt", id: "x4GZEnQ42mg" },
+      { title: "Actualidad Regional — Barinas TV al día", meta: "Cobertura vertical · Barinas", thumb: "./assets/clip_1.webp", type: "yt", id: "0Z5Z8annXok" },
+      { title: "Información verificada tras eventos sísmicos en Barinas", meta: "Reporte informativo · Barinas TV", thumb: "./assets/clip_2.webp", type: "yt", id: "cUtoE1wRdcI" },
+      { title: "Jornada de apoyo comunitario en Barinas", meta: "Servicio público · Barinas TV", thumb: "./assets/clip_3.webp", type: "yt", id: "7qTbMNs4kGA" },
+      { title: "Despliegue de suministro de combustible en Barinas", meta: "Reporte regional · Barinas TV", thumb: "./assets/clip_5.webp", type: "yt", id: "W9d7C5GSKoc" }
+    ];
 
-    /* YouTube Modal */
-    const ytModal = document.getElementById("yt-modal");
-    const ytWrap = document.getElementById("yt-wrap");
-    function openYT(vid, title) {
-      document.getElementById("yt-title").textContent = title;
-      document.getElementById("yt-ext").href = `https://www.youtube.com/watch?v=${vid}`;
-      ytWrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="${title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+    const clipListEl = document.getElementById("tt-clip-list");
+    const reelTrack = document.getElementById("reel-track");
+    const reelPhone = document.getElementById("reel-phone");
+    const reelDots = document.getElementById("reel-dots");
+    let curReel = 0;
+    let reelTimer = null;
+
+    clipListEl.innerHTML = ANTONIO_CLIPS.map((c, i) => `
+      <button type="button" class="tt-clip-btn ${i === 0 ? 'active' : ''}" data-reel="${i}" role="tab" aria-selected="${i === 0}">
+        <span class="tt-clip-idx">${i + 1}</span>
+        <span class="tt-clip-meta"><strong>${c.title}</strong><span>${c.meta}</span></span>
+        <span style="color:var(--gold);font-size:13px;font-weight:700">Ver ▶</span>
+      </button>
+    `).join("");
+
+    reelTrack.innerHTML = ANTONIO_CLIPS.map((c, i) => `
+      <div class="reel-slide" data-play-reel="${i}" role="button" tabindex="0" aria-label="Reproducir ${c.title}">
+        <img src="${c.thumb}" width="270" height="480" loading="eager" alt="${c.title}" />
+        <span class="reel-play-center" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 19 12 7 19 7 5"/></svg>
+        </span>
+        <div class="reel-caption"><strong>${c.title}</strong></div>
+      </div>
+    `).join("");
+
+    reelDots.innerHTML = ANTONIO_CLIPS.map((_, i) => `<span class="reel-dot ${i === 0 ? 'active' : ''}"></span>`).join("");
+
+    function goReel(idx, autoPlay) {
+      const next = (idx + ANTONIO_CLIPS.length) % ANTONIO_CLIPS.length;
+      if (next !== curReel) {
+        const cls = next > curReel ? "swap-left" : "swap-right";
+        curReel = next;
+        reelPhone.classList.remove("swap-left", "swap-right");
+        void reelPhone.offsetWidth;
+        reelPhone.classList.add(cls);
+        reelTrack.style.transform = `translateX(-${next * 20}%)`;
+        clearTimeout(reelTimer);
+        reelTimer = setTimeout(() => reelPhone.classList.remove("swap-left", "swap-right"), 260);
+      }
+      clipListEl.querySelectorAll(".tt-clip-btn").forEach((b, i) => {
+        b.classList.toggle("active", i === next);
+        b.setAttribute("aria-selected", String(i === next));
+      });
+      reelDots.querySelectorAll(".reel-dot").forEach((d, i) => d.classList.toggle("active", i === next));
+      if (autoPlay) {
+        const c = ANTONIO_CLIPS[next];
+        openVideo(c.id, c.title, true, c.type);
+      }
+    }
+    clipListEl.querySelectorAll(".tt-clip-btn").forEach(b => b.addEventListener("click", () => goReel(Number(b.dataset.reel), false)));
+    reelTrack.querySelectorAll(".reel-slide").forEach(s => {
+      s.addEventListener("click", () => goReel(Number(s.dataset.playReel), true));
+      s.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goReel(Number(s.dataset.playReel), true); } });
+    });
+    document.getElementById("reel-prev").addEventListener("click", () => goReel(curReel - 1, false));
+    document.getElementById("reel-next").addEventListener("click", () => goReel(curReel + 1, false));
+
+    /* Video Modal (16:9 & 9:16 Vertical / TikTok) */
+    const ytModal = document.getElementById("yt-modal"), ytBox = document.getElementById("yt-modal-box"),
+          ytWrap = document.getElementById("yt-wrap"), ytTitle = document.getElementById("yt-title"),
+          ytExt = document.getElementById("yt-ext");
+    function openVideo(vid, title, isVertical, type = "yt") {
+      ytTitle.textContent = title;
+      ytBox.classList.toggle("vertical", !!isVertical);
+      ytWrap.classList.toggle("vertical", !!isVertical);
+      if (type === "tiktok") {
+        ytExt.href = `https://www.tiktok.com/@antoniomezabarinastv/video/${vid}`;
+        ytExt.textContent = "Ver en TikTok ↗";
+        ytWrap.innerHTML = `<iframe src="https://www.tiktok.com/player/v1/${vid}?autoplay=1" title="${title}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+      } else {
+        ytExt.href = isVertical ? `https://www.youtube.com/shorts/${vid}` : `https://www.youtube.com/watch?v=${vid}`;
+        ytExt.textContent = "Ver en YouTube ↗";
+        ytWrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="${title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+      }
       ytModal.classList.add("open"); ytModal.setAttribute("aria-hidden", "false");
       document.body.classList.add("modal-open");
     }
     function closeYT() {
-      ytWrap.innerHTML = ""; ytModal.classList.remove("open"); ytModal.setAttribute("aria-hidden", "true");
+      ytModal.classList.remove("open"); ytModal.setAttribute("aria-hidden", "true");
+      ytWrap.innerHTML = "";
       document.body.classList.remove("modal-open");
     }
+    document.querySelectorAll(".upnext-item").forEach(b => b.addEventListener("click", () => openVideo(b.dataset.vid, b.dataset.title, false)));
     document.getElementById("yt-close").addEventListener("click", closeYT);
     ytModal.addEventListener("click", e => { if (e.target === ytModal) closeYT(); });
 
-    /* Advertising Form */
-    const adStatus = document.getElementById("btv-ad-status");
+    /* Ad Form */
     document.getElementById("btv-ad-form").addEventListener("submit", e => {
       e.preventDefault();
+      const st = document.getElementById("btv-ad-status");
       const name = document.getElementById("ad-name").value.trim();
       const phone = document.getElementById("ad-phone").value.trim();
-      const fmt = document.getElementById("ad-format").value;
+      const format = document.getElementById("ad-format").value;
       const msg = document.getElementById("ad-msg").value.trim();
-      const consent = document.getElementById("ad-consent").checked;
-      if (!name || !phone || !msg || !consent) {
-        adStatus.className = "form-msg err";
-        adStatus.textContent = "Completa todos los campos obligatorios y acepta la Política de Privacidad.";
-        return;
-      }
-      const text = `Hola Barinas TV, solicito información para pautar:\n• Empresa/Marca: ${name}\n• WhatsApp: ${phone}\n• Formato: ${fmt}\n• Campaña: ${msg}`;
-      adStatus.className = "form-msg ok";
+      if (!name || !phone || !msg) { st.className = "form-msg err"; st.textContent = "Completa nombre, teléfono y objetivo de tu campaña."; return; }
+      if (!document.getElementById("ad-consent").checked) { st.className = "form-msg err"; st.textContent = "Marca la casilla de Política de Privacidad para continuar."; return; }
+      const text = `Hola Barinas TV, solicito cotización comercial:\n• Empresa: ${name}\n• Teléfono: ${phone}\n• Formato: ${format}\n• Objetivo: ${msg}`;
       if (WHATSAPP_BTV) {
-        adStatus.textContent = "Abriendo WhatsApp comercial de Barinas TV...";
         window.open(`https://wa.me/${WHATSAPP_BTV}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+        st.className = "form-msg ok"; st.textContent = "Abriendo WhatsApp con tu solicitud comercial.";
       } else {
-        adStatus.textContent = "Datos validados. Abriendo el canal oficial @barinastvoficial en Instagram.";
-        window.open("https://www.instagram.com/barinastvoficial/", "_blank", "noopener,noreferrer");
+        if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+        st.className = "form-msg ok";
+        st.innerHTML = `Solicitud copiada al portapapeles. Envíala por mensaje directo a <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" style="color:#FFFFFF;text-decoration:underline">@barinastvoficial</a>.`;
       }
     });
 
     /* Legal Modals */
     const LEGAL = {
-      privacidad: {
-        title: "Política de Privacidad — Barinas TV",
-        body: [
-          "Este portal estático no almacena bases de datos personales ni crea perfiles de usuario. Los datos ingresados en la consulta comercial se usan únicamente para atender solicitudes de pauta.",
-          "Los reproductores externos (Lorini y YouTube) se cargan solo al hacer clic en reproducir."
-        ]
-      },
-      terminos: {
-        title: "Términos de Uso",
-        body: [
-          "Este sitio brinda acceso gratuito a la señal abierta web de Barinas TV (Canal 09 Red Inter) y a emisiones alojadas en su canal oficial de YouTube."
-        ]
-      },
-      cookies: {
-        title: "Política de Cookies — Barinas TV",
-        body: [
-          "Este sitio web NO instala cookies propias de rastreo, analítica ni publicidad al navegar.",
-          "Al reproducir la señal en vivo (Lorini) o episodios (YouTube en modo youtube-nocookie.com), dichos proveedores externos aplican sus propias cookies técnicas."
-        ]
-      },
-      datos: {
-        title: "Eliminación de Datos",
-        body: [
-          "Este sitio estático no almacena datos de usuarios. Si enviaste una consulta comercial por nuestros canales oficiales y deseas eliminar tus datos de contacto, escríbenos a @barinastvoficial en Instagram."
-        ]
-      },
-      derechos: {
-        title: "Derechos y Créditos del Contenido",
-        body: [
-          "Las emisiones, programas y logotipos pertenecen a Barinas TV y a sus productores asociados. La Bandera del Estado Barinas se muestra como símbolo regional oficial."
-        ]
-      }
+      privacidad: { title: "Política de Privacidad", body: ["Barinas TV (Tu Televisora Regional, Canal 09) usa los datos ingresados en el formulario comercial exclusivamente para responder cotizaciones publicitarias.", "Este portal no almacena bases de datos personales ni comercializa datos con terceros."] },
+      terminos: { title: "Términos de Uso", body: ["El acceso a la señal abierta web 24/7 y al catálogo de programas es público y gratuito.", "Las marcas y logotipos pertenecen a Barinas TV y a sus respectivos titulares."] },
+      cookies: { title: "Política de Cookies", body: ["Este sitio web NO instala cookies propias de rastreo, analítica ni publicidad al navegar.", "Al reproducir la señal en vivo (Lorini) o videos (YouTube en modo youtube-nocookie.com / TikTok), dichos proveedores externos aplican sus propias políticas."] },
+      eliminacion: { title: "Eliminación de Datos", body: ["Para solicitar la eliminación de una consulta comercial enviada, escribe por mensaje directo a @barinastvoficial en Instagram indicando el nombre de tu empresa y teléfono."] },
+      derechos: { title: "Derechos y Créditos del Contenido", body: ["Las emisiones, programas y logotipos pertenecen a Barinas TV y a sus productores asociados. Los logotipos de comercios mostrados pertenecen a sus respectivos propietarios."] }
     };
     const lModal = document.getElementById("legal-modal");
     function openLegal(k) {

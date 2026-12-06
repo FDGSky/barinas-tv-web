@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B0C10" />
+  <title>Historia de Barinas TV y Estado Barinas — Canal 09</title>
+  <meta name="description" content="Conoce la historia de Barinas TV (Tu Televisora Regional desde 2008) y la Colección Especial dedicada a los 12 municipios del Estado Barinas." />
+  <link rel="icon" href="./assets/btv_logo.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B0C10; --bg-card: #151821; --red: #E50914; --red-hover: #F6121D;
+      --gold: #F5C518; --ink: #FFFFFF; --body: #D1D5DB; --muted: #9CA3AF;
+      --line: rgba(255, 255, 255, 0.12);
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-sans); background: var(--bg); color: var(--ink); line-height: 1.55; overflow-x: clip; }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 3.6vw, 44px); }
+
+    .ott-header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(11, 12, 16, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
+    }
+    .ott-nav { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 68px; }
+    .ott-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
+    .ott-brand-logo { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 5px; background: var(--red); font-size: 13px; }
+    .ott-brand-logo img { width: 20px; height: 15px; object-fit: contain; }
+    .ott-links { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.82); }
+    .ott-links a:hover, .ott-links a.active { color: #FFFFFF; }
+    .btn-red { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 18px; border-radius: 6px; background: var(--red); color: #FFF; font-size: 14px; font-weight: 700; }
+    .btn-red:hover { background: var(--red-hover); }
+
+    .hist-hero { padding: 112px 0 56px; border-bottom: 1px solid var(--line); }
+    .hist-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 38px; align-items: center; }
+    .hist-hero h1 { font-size: clamp(2.1rem, 4.5vw, 3.4rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 14px; }
+    .hist-hero p { font-size: 16.5px; color: var(--body); margin-bottom: 14px; }
+    .hist-media { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 9; }
+    .hist-media img { width: 100%; height: 100%; object-fit: cover; }
+    .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 22px; }
+    .fact { background: var(--bg-card); border: 1px solid var(--line); border-radius: 8px; padding: 14px; }
+    .fact strong { display: block; font-size: 19px; color: var(--gold); }
+    .fact span { font-size: 13px; color: var(--muted); }
+
+    /* Colección Especial Estado Barinas */
+    .col-sec { padding: 56px 0; }
+    .col-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 22px; }
+    .col-title { font-size: clamp(1.5rem, 3.2vw, 2.15rem); font-weight: 800; display: inline-flex; align-items: center; gap: 12px; }
+    .col-title img { width: 42px; height: 28px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.28); }
+    .collection-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .col-card { position: relative; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 10; background: #10131C; }
+    .col-card img { width: 100%; height: 100%; object-fit: cover; }
+    .col-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(11,12,16,0.92) 0%, rgba(11,12,16,0.2) 55%, transparent 100%); }
+    .col-cap { position: absolute; left: 16px; right: 16px; bottom: 16px; z-index: 2; }
+    .col-cap h3 { font-size: 19px; font-weight: 800; }
+    .col-cap p { font-size: 14px; color: var(--body); margin-top: 4px; }
+
+    .muni-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .muni-pill { padding: 7px 14px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--line); font-size: 13.5px; font-weight: 600; color: var(--body); }
+
+    .ott-footer { background: #07080B; border-top: 1px solid var(--line); padding: 32px 0; font-size: 14px; color: var(--muted); }
+    .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a:hover { color: #FFF; text-decoration: underline; }
+
+    @media (max-width: 900px) {
+      .ott-links { display: none; }
+      .hist-grid, .collection-grid { grid-template-columns: 1fr; }
+      .facts { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="ott-header">
+    <div class="wrap ott-nav">
+      <a href="./index.html" class="ott-brand">
+        <span class="ott-brand-logo"><img src="./assets/btv_logo.webp" width="20" height="15" alt="" /> CH 09</span>
+        <span>Barinas TV</span>
+      </a>
+      <nav class="ott-links" aria-label="Navegación">
+        <a href="./index.html">Inicio</a>
+        <a href="./index.html#en-vivo">En Vivo</a>
+        <a href="./historia.html" class="active">Historia</a>
+        <a href="./anunciate.html">Anúnciate</a>
+      </nav>
+      <a href="./index.html#en-vivo" class="btn-red">▶ Ver En Vivo</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hist-hero">
+      <div class="wrap hist-grid">
+        <div>
+          <h1>Historia de Barinas TV</h1>
+          <p>Desde 2008, <strong>Barinas TV (Canal 09 Red Inter)</strong> nace con la misión de <em>Educar, Informar y Entretener</em>, acompañando a la Ciudad Marquesa con periodismo regional, entrevistas, cultura llanera y cobertura deportiva.</p>
+          <p>Desde nuestra sede en Terrazas de Alto Barinas producimos espacios propios y llevamos la señal abierta 24/7 por televisión regional, streaming web y más de 1.200 videos publicados en YouTube.</p>
+          <div class="facts">
+            <div class="fact"><strong>Desde 2008</strong><span>Televisora regional barinesa</span></div>
+            <div class="fact"><strong>Canal 09</strong><span>Señal Red Inter y Web 24/7</span></div>
+            <div class="fact"><strong>12 Municipios</strong><span>Identidad del Estado Barinas</span></div>
+          </div>
+        </div>
+        <div class="hist-media">
+          <img src="./assets/btv_studio.webp" width="800" height="450" alt="Estudio de producción de Barinas TV en Alto Barinas" />
+        </div>
+      </div>
+    </section>
+
+    <section class="col-sec" id="estado-barinas">
+      <div class="wrap">
+        <div class="col-head">
+          <h2 class="col-title">
+            <img src="./assets/bandera_barinas.svg" width="42" height="28" alt="Bandera oficial del Estado Barinas" />
+            Colección Especial: Estado Barinas
+          </h2>
+          <span style="font-size:14px;color:var(--muted)">Proyectando la Ciudad Marquesa, los llanos y el piedemonte</span>
+        </div>
+
+        <div class="collection-grid">
+          <article class="col-card">
+            <img src="./assets/barinas_palacio.webp" width="560" height="315" loading="lazy" alt="Casco histórico de Barinas" />
+            <div class="col-cap">
+              <h3>Ciudad Marquesa</h3>
+              <p>Patrimonio histórico, actividad comercial y vida universitaria en la capital llanera.</p>
+            </div>
+          </article>
+          <article class="col-card">
+            <img src="./assets/barinas_llanos.webp" width="560" height="315" loading="lazy" alt="Llanos y piedemonte del Estado Barinas" />
+            <div class="col-cap">
+              <h3>Llano y Piedemonte</h3>
+              <p>Producción agropecuaria y paisajes entre la cordillera andina y el llano.</p>
+            </div>
+          </article>
+          <article class="col-card">
+            <img src="./assets/barinas_cultura.webp" width="560" height="315" loading="lazy" alt="Arpa, cuatro y maracas de Barinas" />
+            <div class="col-cap">
+              <h3>Folklore y Deporte</h3>
+              <p>Joropo, ferias regionales y cobertura deportiva de nuestras comunidades.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="muni-pills" aria-label="12 municipios del Estado Barinas">
+          <span class="muni-pill" style="background:rgba(245,197,24,0.12);border-color:rgba(245,197,24,0.35);color:var(--gold)">12 Municipios</span>
+          <span class="muni-pill">Barinas</span>
+          <span class="muni-pill">Alberto Arvelo Torrealba</span>
+          <span class="muni-pill">Andrés Eloy Blanco</span>
+          <span class="muni-pill">Antonio José de Sucre</span>
+          <span class="muni-pill">Arismendi</span>
+          <span class="muni-pill">Bolívar</span>
+          <span class="muni-pill">Cruz Paredes</span>
+          <span class="muni-pill">Ezequiel Zamora</span>
+          <span class="muni-pill">Obispos</span>
+          <span class="muni-pill">Pedraza</span>
+          <span class="muni-pill">Rojas</span>
+          <span class="muni-pill">Sosa</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ott-footer">
+    <div class="wrap foot-row">
+      <span>© 2026 Barinas TV — Tu Televisora Regional (Canal 09 Red Inter).</span>
+      <div class="foot-links">
+        <a href="./index.html">Inicio</a>
+        <a href="./index.html#en-vivo">Señal En Vivo</a>
+        <a href="./anunciate.html">Anúnciate</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
