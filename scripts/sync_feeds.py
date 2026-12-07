@@ -397,23 +397,103 @@ def sync_sports() -> None:
     except Exception as err:
         print("Aviso SPB:", err)
 
-    # 4. LA VINOTINTO · SELECCIÓN ABSOLUTA DE VENEZUELA (FIFA / CONMEBOL — CERO JUVENILES)
+    # 4. SELECCIONES NACIONALES DE VENEZUELA (FÚTBOL + BALONCESTO FIBA + BÉISBOL CLÁSICO MUNDIAL — SOLO MAYORES)
     try:
         v_friendly = fetch_json("https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/teams/213/schedule")
         v_conmebol = fetch_json("https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.worldq.conmebol/teams/213/schedule")
         v_st = fetch_json("https://site.api.espn.com/apis/v2/sports/soccer/fifa.worldq.conmebol/standings")
 
+        def logo_365(comp: dict) -> str:
+            cid = comp.get("id")
+            ver = comp.get("imageVersion") or 1
+            if not cid:
+                return ""
+            return f"https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v{ver}/Competitors/{cid}"
+
+        def parse_365_nat(g: dict, sport_key: str, sport_label: str, ven_id: str) -> dict:
+            h = g.get("homeCompetitor") or {}
+            a = g.get("awayCompetitor") or {}
+            st_grp = g.get("statusGroup")
+            state = "in" if st_grp == 3 else ("pre" if st_grp == 2 else "post")
+            comp_disp = g.get("competitionDisplayName") or sport_label
+            stage = g.get("stageName")
+            lbl = f"{sport_label} · {stage}" if stage and stage not in comp_disp else f"{sport_label} · {comp_disp}"
+            if len(lbl) > 36:
+                lbl = f"{sport_label} · {stage or comp_disp.split(' - ')[0]}"
+            h_sc = "—" if state == "pre" or h.get("score", -1) < 0 else str(int(round(float(h.get("score", 0)))))
+            a_sc = "—" if state == "pre" or a.get("score", -1) < 0 else str(int(round(float(a.get("score", 0)))))
+            return {
+                "id": f"{sport_key}-{g.get('id', '')}",
+                "sport": sport_key,
+                "date": g.get("startTime", ""),
+                "label": lbl,
+                "state": state,
+                "detail": g.get("shortStatusText") or ("Final" if state == "post" else "En Vivo"),
+                "isBarinas": True,
+                "home": {
+                    "id": str(h.get("id", "")),
+                    "name": translate_name(h.get("name", ""), COUNTRY_ES),
+                    "abbr": (h.get("symbolicName") or h.get("name", "VEN"))[:3].upper(),
+                    "logo": logo_365(h),
+                    "score": h_sc,
+                },
+                "away": {
+                    "id": str(a.get("id", "")),
+                    "name": translate_name(a.get("name", ""), COUNTRY_ES),
+                    "abbr": (a.get("symbolicName") or a.get("name", "VEN"))[:3].upper(),
+                    "logo": logo_365(a),
+                    "score": a_sc,
+                },
+            }
+
+        # 4a. Fútbol · La Vinotinto Absoluta
         v_by_id = {}
         for ev in (v_friendly.get("events") or []):
-            parsed = parse_espn_event(ev, "Selección Mayor · FIFA", "213", COUNTRY_ES)
+            parsed = parse_espn_event(ev, "Fútbol · Selección Mayor", "213", COUNTRY_ES)
             if parsed:
+                parsed["sport"] = "futbol"
                 v_by_id[parsed["id"]] = parsed
         for ev in (v_conmebol.get("events") or []):
-            parsed = parse_espn_event(ev, "Eliminatorias CONMEBOL", "213", COUNTRY_ES)
+            parsed = parse_espn_event(ev, "Fútbol · CONMEBOL", "213", COUNTRY_ES)
             if parsed and parsed["id"] not in v_by_id:
+                parsed["sport"] = "futbol"
                 v_by_id[parsed["id"]] = parsed
+        futbol_matches = sorted(v_by_id.values(), key=lambda x: x["date"], reverse=True)[:6]
 
-        v_matches = sorted(v_by_id.values(), key=lambda x: x["date"], reverse=True)[:6]
+        # 4b. Baloncesto · Vinotinto de las Alturas (FIBA)
+        baloncesto_matches = []
+        try:
+            bk_cur = fetch_json("https://webws.365scores.com/web/games/current/?appTypeId=5&langId=29&timezoneName=America/Caracas&competitors=26371")
+            bk_res = fetch_json("https://webws.365scores.com/web/games/results/?appTypeId=5&langId=29&timezoneName=America/Caracas&competitors=26371")
+            seen_bk = set()
+            for g in (bk_cur.get("games") or []) + (bk_res.get("games") or []):
+                gid = str(g.get("id", ""))
+                if gid and gid not in seen_bk:
+                    seen_bk.add(gid)
+                    baloncesto_matches.append(parse_365_nat(g, "baloncesto", "Baloncesto", "26371"))
+                if len(baloncesto_matches) >= 5:
+                    break
+        except Exception as bk_err:
+            print("Aviso Baloncesto Selección:", bk_err)
+
+        # 4c. Béisbol · Selección Nacional de Venezuela (Clásico Mundial / Internacional)
+        beisbol_matches = []
+        try:
+            bb_cur = fetch_json("https://webws.365scores.com/web/games/current/?appTypeId=5&langId=29&timezoneName=America/Caracas&competitors=10514")
+            bb_res = fetch_json("https://webws.365scores.com/web/games/results/?appTypeId=5&langId=29&timezoneName=America/Caracas&competitors=10514")
+            seen_bb = set()
+            for g in (bb_cur.get("games") or []) + (bb_res.get("games") or []):
+                gid = str(g.get("id", ""))
+                if gid and gid not in seen_bb:
+                    seen_bb.add(gid)
+                    beisbol_matches.append(parse_365_nat(g, "beisbol", "Béisbol", "10514"))
+                if len(beisbol_matches) >= 5:
+                    break
+        except Exception as bb_err:
+            print("Aviso Béisbol Selección:", bb_err)
+
+        # Balanced default overview across all 3 senior national teams (3 Fútbol + 3 Baloncesto + 2 Béisbol = 8)
+        featured_nat = futbol_matches[:3] + baloncesto_matches[:3] + beisbol_matches[:2]
 
         v_stand = []
         for ch in (v_st.get("children") or [])[:1]:
@@ -434,13 +514,18 @@ def sync_sports() -> None:
 
         out["vinotinto"] = {
             "spotlight": {
-                "name": "La Vinotinto · Selección Absoluta",
-                "subtitle": "Selección mayor de fútbol de Venezuela en competencias oficiales FIFA y Eliminatorias CONMEBOL",
+                "name": "Selecciones Nacionales de Venezuela",
+                "subtitle": "Selecciones mayores en acción: La Vinotinto (Fútbol FIFA/CONMEBOL), Vinotinto de las Alturas (FIBA) y Béisbol (Clásico Mundial)",
                 "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
-                "category": "Selección Mayor FIFA",
-                "confed": "CONMEBOL",
+                "category": "Fútbol · Baloncesto · Béisbol",
+                "confed": "Solo Categoría Absoluta",
             },
-            "matches": v_matches,
+            "matches": featured_nat,
+            "bySport": {
+                "futbol": futbol_matches,
+                "baloncesto": baloncesto_matches,
+                "beisbol": beisbol_matches,
+            },
             "standings": v_stand,
         }
     except Exception as err:
@@ -452,7 +537,7 @@ def sync_sports() -> None:
     print(
         f"Synced sports -> {out_path} | FUTVE:{len(out.get('futve',{}).get('matches',[]))} "
         f"LVBP:{len(out.get('lvbp',{}).get('games',[]))} SPB:{len(out.get('spb',{}).get('matches',[]))} "
-        f"Vinotinto:{len(out.get('vinotinto',{}).get('matches',[]))}"
+        f"Selecciones:{len(out.get('vinotinto',{}).get('matches',[]))}"
     )
 
 

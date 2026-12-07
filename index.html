@@ -288,7 +288,7 @@
             <button type="button" class="filter-pill league-tab" data-league="futve" role="tab" aria-selected="true">Fútbol · Liga FUTVE</button>
             <button type="button" class="filter-pill league-tab" data-league="lvbp" role="tab" aria-selected="false">Béisbol · LVBP</button>
             <button type="button" class="filter-pill league-tab" data-league="spb" role="tab" aria-selected="false">Baloncesto · SPB</button>
-            <button type="button" class="filter-pill league-tab" data-league="vinotinto" role="tab" aria-selected="false">La Vinotinto · Absoluta</button>
+            <button type="button" class="filter-pill league-tab" data-league="vinotinto" role="tab" aria-selected="false">Selecciones Nacionales</button>
           </div>
           <span class="sports-sync-meta" id="sports-sync-meta">
             <span class="sync-dot" aria-hidden="true"></span>
@@ -1269,10 +1269,20 @@
         `;
       }
 
-      function buildVinotintoHtml(vt) {
-        if (!vt) return '<div class="sports-loading">Resultados de La Vinotinto en actualización.</div>';
+      let activeNatSport = "all";
+
+      function buildVinotintoHtml(vt, natSport) {
+        if (!vt) return '<div class="sports-loading">Resultados de Selecciones Nacionales en actualización.</div>';
         const sp = vt.spotlight || {};
-        const cards = (vt.matches || []).map(renderStoredMatchCard).join("");
+        const bySport = vt.bySport || {};
+        const list = natSport === "futbol"
+          ? (bySport.futbol || [])
+          : natSport === "baloncesto"
+            ? (bySport.baloncesto || [])
+            : natSport === "beisbol"
+              ? (bySport.beisbol || [])
+              : (vt.matches || []);
+        const cards = list.map(renderStoredMatchCard).join("");
         const rows = vt.standings || [];
         const standHtml = rows.length ? `
           <table class="standings-table">
@@ -1297,14 +1307,20 @@
             <div class="club-spot-id">
               <img class="club-spot-crest" src="${esc(sp.logo || "https://a.espncdn.com/i/teamlogos/countries/500/ven.png")}" width="48" height="48" alt="Bandera oficial de Venezuela" onerror="this.style.display='none'" />
               <div>
-                <h3>${esc(sp.name || "La Vinotinto · Selección Absoluta")}</h3>
-                <p>${esc(sp.subtitle || "Selección mayor de fútbol de Venezuela en competencias oficiales FIFA y Eliminatorias CONMEBOL")}</p>
+                <h3>${esc(sp.name || "Selecciones Nacionales de Venezuela")}</h3>
+                <p>${esc(sp.subtitle || "Selecciones mayores: La Vinotinto (Fútbol), Vinotinto de las Alturas (FIBA) y Béisbol (Clásico Mundial)")}</p>
               </div>
             </div>
             <div class="club-spot-stats">
-              <span class="spot-chip"><strong>Categoría:</strong> ${esc(sp.category || "Selección Mayor FIFA")}</span>
-              <span class="spot-chip"><strong>Confederación:</strong> ${esc(sp.confed || "CONMEBOL")}</span>
+              <span class="spot-chip"><strong>Disciplinas:</strong> ${esc(sp.category || "Fútbol · Baloncesto · Béisbol")}</span>
+              <span class="spot-chip"><strong>Nivel:</strong> ${esc(sp.confed || "Solo Categoría Absoluta")}</span>
             </div>
+          </div>
+          <div class="nat-subpills" role="tablist" aria-label="Filtrar selección nacional por deporte">
+            <button type="button" class="nat-subpill" data-nat-sport="all" role="tab" aria-selected="${natSport === "all"}">Todas las Selecciones</button>
+            <button type="button" class="nat-subpill" data-nat-sport="futbol" role="tab" aria-selected="${natSport === "futbol"}">Fútbol · La Vinotinto</button>
+            <button type="button" class="nat-subpill" data-nat-sport="baloncesto" role="tab" aria-selected="${natSport === "baloncesto"}">Baloncesto · FIBA</button>
+            <button type="button" class="nat-subpill" data-nat-sport="beisbol" role="tab" aria-selected="${natSport === "beisbol"}">Béisbol · Clásico Mundial</button>
           </div>
           <div class="sports-split">
             <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos recientes disponibles.</div>'}</div>
@@ -1314,6 +1330,16 @@
             </aside>
           </div>
         `;
+      }
+
+      function bindNatSubpills(vtData) {
+        sportsBoardEl.querySelectorAll(".nat-subpill").forEach(btn => {
+          btn.addEventListener("click", () => {
+            activeNatSport = btn.dataset.natSport || "all";
+            sportsBoardEl.innerHTML = buildVinotintoHtml(vtData, activeNatSport);
+            bindNatSubpills(vtData);
+          });
+        });
       }
 
       async function ensureSportsFeed(forceRefresh) {
@@ -1353,8 +1379,9 @@
             sportsBoardEl.innerHTML = buildSpbHtml(feed.spb);
             sportsSyncTxt.textContent = `SPB Venezuela · Sincronizado ${syncStamp}`;
           } else {
-            sportsBoardEl.innerHTML = buildVinotintoHtml(feed.vinotinto);
-            sportsSyncTxt.textContent = `La Vinotinto · Sincronizado ${syncStamp}`;
+            sportsBoardEl.innerHTML = buildVinotintoHtml(feed.vinotinto, activeNatSport);
+            bindNatSubpills(feed.vinotinto);
+            sportsSyncTxt.textContent = `Selecciones Nacionales · Sincronizado ${syncStamp}`;
           }
         } catch (_) {
           if (activeLeague === leagueKey) {
