@@ -58,8 +58,9 @@
       <nav class="nav-pill" aria-label="Navegación principal">
         <a href="#en-vivo" aria-current="page">Señal</a>
         <a href="#programas">Programas</a>
+        <a href="#deportes">Deportes</a>
         <a href="#parrilla">Parrilla</a>
-        <a href="#tiktok-clips">Clips</a>
+        <a href="#tiktok-clips">TikTok</a>
         <a href="./anunciate.html">Anúnciate</a>
       </nav>
 
@@ -87,8 +88,9 @@
     <nav class="drawer-nav" aria-label="Menú móvil">
       <a href="#en-vivo" aria-current="page">Señal y Monitor</a>
       <a href="#programas">Programas y Emisiones</a>
+      <a href="#deportes">Equipos Barineses (Deportes)</a>
       <a href="#parrilla">Parrilla de Canal 09</a>
-      <a href="#tiktok-clips">Clips de Antonio Meza</a>
+      <a href="#tiktok-clips">TikTok en Pantalla</a>
       <a href="./historia.html">Historia y Estado Barinas</a>
       <a href="./anunciate.html">Anúnciate en Barinas TV</a>
     </nav>
@@ -258,6 +260,45 @@
 
         <!-- ALL 5 REMAINING PROGRAMS UNDER 'TODOS' (ZERO HIDDEN SHOWS) OR FILTERED RESULTS -->
         <div id="shows-subgrid" class="shows-subgrid" aria-live="polite"></div>
+
+        <!-- CONTEXTUAL BRIDGE SHOWN WHEN FILTERING BY 'DEPORTES' -->
+        <div id="deportes-cta-strip" class="deportes-cta-strip" hidden>
+          <p><strong>Deporte Barinés en todo el estado:</strong> Explora los clubes profesionales, selecciones y disciplinas barinesas en nuestro directorio deportivo.</p>
+          <a href="#deportes" class="btn btn-white" style="min-height:38px;padding:0 16px;font-size:13px">Ver Equipos Barineses ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPORTE BARINÉS · EQUIPOS DEL ESTADO EN DISTINTOS DEPORTES -->
+    <section class="sec" id="deportes">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Equipos Barineses · Deporte del Estado</h2>
+            <p class="sec-sub">Clubes profesionales, selecciones estadales y disciplinas locales que siguen las cámaras de Deporte Barinés.</p>
+          </div>
+          <button type="button" id="deportes-show-btn" class="btn btn-glass">▶ Ver Deporte Barinés</button>
+        </div>
+
+        <div class="teams-toolbar">
+          <div class="filter-pills" role="tablist" aria-label="Filtrar equipos barineses por disciplina deportiva">
+            <button type="button" class="filter-pill team-filter" data-sport="all" role="tab" aria-selected="true">Todos</button>
+            <button type="button" class="filter-pill team-filter" data-sport="futbol" role="tab" aria-selected="false">Fútbol</button>
+            <button type="button" class="filter-pill team-filter" data-sport="beisbol" role="tab" aria-selected="false">Béisbol</button>
+            <button type="button" class="filter-pill team-filter" data-sport="voleibol" role="tab" aria-selected="false">Voleibol</button>
+            <button type="button" class="filter-pill team-filter" data-sport="futsal" role="tab" aria-selected="false">Futsal</button>
+            <button type="button" class="filter-pill team-filter" data-sport="baloncesto" role="tab" aria-selected="false">Baloncesto</button>
+            <button type="button" class="filter-pill team-filter" data-sport="polideportivo" role="tab" aria-selected="false">Polideportivo</button>
+          </div>
+          <span class="teams-count" id="teams-count">8 equipos y disciplinas</span>
+        </div>
+
+        <div id="teams-grid" class="teams-grid" aria-live="polite"></div>
+
+        <div class="teams-foot">
+          <span><strong>¿Tu club o academia deportiva compite en Barinas?</strong> Envíanos tus torneos, resultados y convocatorias para cobertura en Deporte Barinés.</span>
+          <a href="./anunciate.html" class="inline-link" style="font-size:13.5px">Contactar a Barinas TV →</a>
+        </div>
       </div>
     </section>
 
@@ -282,41 +323,72 @@
       </div>
     </section>
 
-    <!-- CLIPS VERTICALES DE ANTONIO MEZA -->
+    <!-- TIKTOK EN PANTALLA DE ANTONIO MEZA (REPRODUCTOR OFICIAL DE TIKTOK — CERO YOUTUBE SHORTS) -->
     <section class="sec" id="tiktok-clips">
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <h2 class="sec-title">Últimos Clips de Antonio Meza</h2>
-            <p class="sec-sub">Recorre los 5 clips verticales recientes o pulsa el reproductor para verlos en pantalla.</p>
+            <h2 class="sec-title">TikTok en Pantalla · Antonio Meza</h2>
+            <p class="sec-sub">Reproduce los últimos TikToks de @antoniomezabarinastv directamente en la pantalla oficial de TikTok o explora el muro completo en vivo.</p>
           </div>
-          <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Abrir TikTok ↗</a>
+          <div class="tt-head-actions">
+            <div class="tt-mode-bar" role="tablist" aria-label="Modo de pantalla de TikTok">
+              <button type="button" class="tt-mode-tab" data-tt-mode="player" role="tab" aria-selected="true">Pantalla 9:16</button>
+              <button type="button" class="tt-mode-tab" data-tt-mode="profile" role="tab" aria-selected="false">Muro Oficial TikTok</button>
+            </div>
+            <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="btn btn-glass" style="min-height:40px;padding:0 16px;font-size:13px">Abrir TikTok ↗</a>
+          </div>
         </div>
 
-        <div class="clips-grid">
-          <div>
-            <div class="creator-card">
-              <div class="creator-id">
-                <img src="./assets/tt_avatar.webp" width="48" height="48" loading="lazy" alt="José Antonio Meza — Barinas TV" />
-                <div>
-                  <strong>José Antonio Meza</strong>
-                  <span>@antoniomezabarinastv · Barinas Conecta</span>
+        <!-- MODO 1: PANTALLA VERTICAL 9:16 CON REPRODUCTOR OFICIAL TIKTOK PLAYER V1 -->
+        <div id="tt-panel-player" class="tt-panel">
+          <div class="clips-grid">
+            <div>
+              <div class="creator-card">
+                <div class="creator-id">
+                  <img src="./assets/tt_avatar.webp" width="48" height="48" loading="lazy" alt="José Antonio Meza — Barinas TV" />
+                  <div>
+                    <strong>José Antonio Meza</strong>
+                    <span>@antoniomezabarinastv · 46.9K seguidores en TikTok</span>
+                  </div>
                 </div>
+                <span class="tt-badge-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                  TikTok Oficial
+                </span>
               </div>
-              <a href="./historia.html" class="inline-link" style="font-size:13.5px">Historia de BTV →</a>
+              <div id="tt-clip-list" class="clip-list" role="tablist" aria-label="Últimos 5 TikToks de Antonio Meza"></div>
             </div>
-            <div id="tt-clip-list" class="clip-list" role="tablist" aria-label="Últimos 5 clips de Antonio Meza"></div>
-          </div>
 
-          <div class="reel-stage">
-            <div class="reel-phone" id="reel-phone">
-              <div class="reel-track" id="reel-track"></div>
+            <div class="reel-stage">
+              <div class="reel-phone" id="reel-phone">
+                <div class="reel-track" id="reel-track"></div>
+                <div class="reel-player-layer" id="reel-player-layer" aria-live="polite"></div>
+              </div>
+              <div class="reel-nav">
+                <button type="button" id="reel-prev" class="rail-arrow" aria-label="TikTok anterior">‹</button>
+                <span class="reel-counter" id="reel-counter">01 / 05</span>
+                <button type="button" id="reel-next" class="rail-arrow" aria-label="Siguiente TikTok">›</button>
+              </div>
+              <div class="reel-ext-bar">
+                <a id="reel-direct-link" href="https://www.tiktok.com/@antoniomezabarinastv/video/7715967224606887188" target="_blank" rel="noopener noreferrer" class="inline-link">Ver este video en TikTok ↗</a>
+                <button type="button" id="reel-stop-btn" class="inline-link" hidden>✕ Ver portada</button>
+              </div>
             </div>
-            <div class="reel-nav">
-              <button type="button" id="reel-prev" class="rail-arrow" aria-label="Clip anterior">‹</button>
-              <span class="reel-counter" id="reel-counter">01 / 05</span>
-              <button type="button" id="reel-next" class="rail-arrow" aria-label="Siguiente clip">›</button>
+          </div>
+        </div>
+
+        <!-- MODO 2: MURO OFICIAL DE CREADOR EN VIVO DIRECTAMENTE DESDE TIKTOK -->
+        <div id="tt-panel-profile" class="tt-panel" hidden>
+          <div class="tt-creator-screen">
+            <div class="tt-creator-bar">
+              <div>
+                <strong>@antoniomezabarinastv</strong>
+                <span> · Pantalla oficial del perfil de TikTok (se actualiza automáticamente)</span>
+              </div>
+              <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="inline-link" style="font-size:13px">Ir al perfil completo ↗</a>
             </div>
+            <div class="tt-creator-frame" id="tt-creator-mount"></div>
           </div>
         </div>
       </div>
@@ -516,7 +588,9 @@
           <ul class="f-ul">
             <li><a href="./index.html#en-vivo">Señal y Monitor</a></li>
             <li><a href="./index.html#programas">Programas y Emisiones</a></li>
+            <li><a href="./index.html#deportes">Equipos Barineses</a></li>
             <li><a href="./index.html#parrilla">Parrilla de Canal 09</a></li>
+            <li><a href="./index.html#tiktok-clips">TikTok en Pantalla</a></li>
             <li><a href="./historia.html">Historia y Estado Barinas</a></li>
             <li><a href="./anunciate.html">Anúnciate</a></li>
           </ul>
@@ -825,6 +899,7 @@
 
       const bentoFeatured = document.getElementById("bento-featured");
       const subgrid = document.getElementById("shows-subgrid");
+      const deportesCtaStrip = document.getElementById("deportes-cta-strip");
 
       bentoFeatured.querySelectorAll(".bento-card").forEach(card => {
         card.addEventListener("click", () => openVideo(card.dataset.vid, card.dataset.title, false, card));
@@ -834,6 +909,7 @@
         const isAll = genre === "all";
         bentoFeatured.style.display = isAll ? "" : "none";
         subgrid.classList.toggle("filtered-grid", !isAll);
+        if (deportesCtaStrip) deportesCtaStrip.hidden = genre !== "deportes";
         // Show ALL 5 remaining non-bento programs under "Todos" so every single one of the 8 programs is visible
         const list = isAll ? ALL_SHOWS.filter(s => !s.inBento) : ALL_SHOWS.filter(s => s.genre === genre);
 
@@ -860,12 +936,133 @@
       }
       renderShows("all");
 
-      document.querySelectorAll(".filter-pill").forEach(tab => {
+      document.querySelectorAll("#programas .filter-pill").forEach(tab => {
         tab.addEventListener("click", () => {
-          document.querySelectorAll(".filter-pill").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
+          document.querySelectorAll("#programas .filter-pill").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
           renderShows(tab.dataset.g);
         });
       });
+
+      // ===== DEPORTE BARINÉS · EQUIPOS DEL ESTADO POR DISCIPLINA =====
+      const BARINAS_TEAMS = [
+        {
+          name: "Zamora Fútbol Club",
+          sigla: "ZFC",
+          crest: "crest-futbol",
+          sport: "futbol",
+          discipline: "Fútbol",
+          league: "Liga FUTVE (Primera División) · 4× Campeón",
+          desc: "La Furia Llanera, emblema histórico del fútbol barinés junto a su filial Zamora FC B (Liga FUTVE 2) y Zamora FC Femenino.",
+          venue: "Estadio Agustín Tovar «La Carolina» · Barinas"
+        },
+        {
+          name: "Club Atlético Barinas",
+          sigla: "CAB",
+          crest: "crest-futbol-alt",
+          sport: "futbol",
+          discipline: "Fútbol",
+          league: "Liga FUTVE 2 · Copa Venezuela",
+          desc: "Heredero de la plaza de Inter de Barinas / Hermanos Colmenárez, protagonista del duelo regional barinés en torneos FVF.",
+          venue: "Estadio Agustín Tovar «La Carolina» · Barinas"
+        },
+        {
+          name: "Petroleros de Barinas",
+          sigla: "PB",
+          crest: "crest-beisbol",
+          sport: "beisbol",
+          discipline: "Béisbol",
+          league: "Liga Nacional Bolivariana · 2 Títulos y FEVEBEISBOL",
+          desc: "Referente del béisbol barinés junto a las selecciones menores, juveniles y femeninas de la Asociación de Béisbol de Barinas.",
+          venue: "Estadio Cuatricentenario · Av. Rómulo Gallegos"
+        },
+        {
+          name: "Varyná Voleibol Club",
+          sigla: "VVC",
+          crest: "crest-voleibol",
+          sport: "voleibol",
+          discipline: "Voleibol",
+          league: "Liga Venezolana de Voleibol · Miembro Fundador",
+          desc: "Club profesional nacido en 2011 en Barinas —televisado en pantalla regional por Barinas TV— y base del voleibol de sala y playa.",
+          venue: "Domo Bolivariano 5 de Julio · Ciudad Deportiva"
+        },
+        {
+          name: "Real Barinas FSC",
+          sigla: "RB",
+          crest: "crest-futsal",
+          sport: "futsal",
+          discipline: "Futsal",
+          league: "Liga Venezolana de Fútbol Sala · Selecciones Barinas",
+          desc: "Representante barinés del fútbol sala nacional junto a las selecciones estadales menores y juveniles del estado.",
+          venue: "Gimnasio Futsal IRDEB · Domo 5 de Julio"
+        },
+        {
+          name: "Baloncesto de Barinas",
+          sigla: "FVB",
+          crest: "crest-baloncesto",
+          sport: "baloncesto",
+          discipline: "Baloncesto",
+          league: "Campeonatos Nacionales FVB · Categorías U16 y Juvenil",
+          desc: "Selecciones masculina y femenina del estado respaldadas por escuelas formativas barinesas como Team O'Leary y clubes locales.",
+          venue: "Domo Bolivariano 5 de Julio · IRDEB Barinas"
+        },
+        {
+          name: "Delegación Estadal IRDEB",
+          sigla: "IRDEB",
+          crest: "crest-poli",
+          sport: "polideportivo",
+          discipline: "Polideportivo",
+          league: "Juegos Deportivos Nacionales · Acuáticos y Atletismo",
+          desc: "Atletas barineses de polo acuático, natación, atletismo, lucha, ciclismo y pesas que representan al estado a nivel nacional.",
+          venue: "Ciudad Deportiva Gran Mariscal de Ayacucho"
+        },
+        {
+          name: "Circuito Pádel Barinas",
+          sigla: "PADEL",
+          crest: "crest-padel",
+          sport: "polideportivo",
+          discipline: "Polideportivo",
+          league: "Torneos Regionales y Ligas Locales de Raqueta",
+          desc: "Disciplina en pleno crecimiento en la capital llanera con torneos por categorías, escuelas activas y cobertura en Deporte Barinés.",
+          venue: "Alto Barinas · Pádel Sport Barinas y clubes locales"
+        }
+      ];
+
+      const teamsGridEl = document.getElementById("teams-grid");
+      const teamsCountEl = document.getElementById("teams-count");
+      const pinIcon = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>';
+
+      function renderTeams(sport) {
+        const list = sport === "all" ? BARINAS_TEAMS : BARINAS_TEAMS.filter(t => t.sport === sport);
+        teamsCountEl.textContent = list.length === 1
+          ? "1 equipo / disciplina"
+          : `${list.length} equipos y disciplinas`;
+
+        teamsGridEl.innerHTML = list.map(t => `
+          <article class="team-card">
+            <div class="team-top">
+              <span class="team-crest ${t.crest}" aria-hidden="true">${t.sigla}</span>
+              <span class="team-discipline">${t.discipline}</span>
+            </div>
+            <h3 class="team-name">${t.name}</h3>
+            <span class="team-league">${t.league}</span>
+            <p class="team-desc">${t.desc}</p>
+            <div class="team-venue">${pinIcon}<span>${t.venue}</span></div>
+          </article>
+        `).join("");
+      }
+      renderTeams("all");
+
+      document.querySelectorAll("#deportes .team-filter").forEach(tab => {
+        tab.addEventListener("click", () => {
+          document.querySelectorAll("#deportes .team-filter").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
+          renderTeams(tab.dataset.sport);
+        });
+      });
+
+      const depShowBtn = document.getElementById("deportes-show-btn");
+      if (depShowBtn) {
+        depShowBtn.addEventListener("click", () => openVideo("p5JcFMVvhnQ", "Deporte Barinés", false, depShowBtn));
+      }
 
       // ===== REAL-TIME VET PARRILLA (DYNAMIC DAY TITLE + NO FAKE 'EN VIVO' AT 2 AM OR FUTURE DAYS) =====
       const DAY_TITLES = {
@@ -960,61 +1157,143 @@
         });
       });
 
-      // ===== CLIPS VERTICALES DE ANTONIO MEZA (STRICTLY SINGLE ARIA-SELECTED="TRUE") =====
-      const ANTONIO_CLIPS = [
-        { title: "Barinas Conecta en Multiservicios RT con Luis Sánchez", meta: "José Antonio Meza · Clip vertical", thumb: "./assets/clip_4.webp", id: "x4GZEnQ42mg" },
-        { title: "Actualidad Regional — Barinas TV al día", meta: "Cobertura vertical · Barinas", thumb: "./assets/clip_1.webp", id: "0Z5Z8annXok" },
-        { title: "Información verificada tras eventos sísmicos en Barinas", meta: "Reporte informativo · Barinas TV", thumb: "./assets/clip_2.webp", id: "cUtoE1wRdcI" },
-        { title: "Jornada de apoyo comunitario en Barinas", meta: "Servicio público · Barinas TV", thumb: "./assets/clip_3.webp", id: "7qTbMNs4kGA" },
-        { title: "Despliegue de suministro de combustible en Barinas", meta: "Reporte regional · Barinas TV", thumb: "./assets/clip_5.webp", id: "W9d7C5GSKoc" }
+      // ===== TIKTOK DIRECTO EN PANTALLA · @antoniomezabarinastv (ZERO YOUTUBE SHORTS) =====
+      const ANTONIO_TIKTOKS = [
+        {
+          title: "El Barco Restobar en Barinas · Recorrido gastronómico",
+          meta: "TikTok · @antoniomezabarinastv · 10.6K vistas",
+          thumb: "./assets/tt_clip_1.webp",
+          id: "7715967224606887188"
+        },
+        {
+          title: "DriftZero Studio frente al C.C. Cima en Barinas",
+          meta: "TikTok · @antoniomezabarinastv · Comercio local",
+          thumb: "./assets/tt_clip_2.webp",
+          id: "7715894752406703381"
+        },
+        {
+          title: "Kamilos Grill · Promoción gastronómica en Barinas",
+          meta: "TikTok · @antoniomezabarinastv · 9.5K vistas",
+          thumb: "./assets/tt_clip_3.webp",
+          id: "7715562274160676116"
+        },
+        {
+          title: "Jornada solidaria con transportista barinés",
+          meta: "TikTok · @antoniomezabarinastv · Apoyo comunitario",
+          thumb: "./assets/tt_clip_4.webp",
+          id: "7715115809604963590"
+        },
+        {
+          title: "De aprendiz a líder: Gerente de BancaAmiga Barinas",
+          meta: "TikTok Destacado · @antoniomezabarinastv · 354.8K vistas",
+          thumb: "./assets/tt_clip_5.webp",
+          id: "7585211066825608504"
+        }
       ];
 
       const clipListEl = document.getElementById("tt-clip-list");
       const reelTrack = document.getElementById("reel-track");
       const reelCounter = document.getElementById("reel-counter");
+      const reelPlayerLayer = document.getElementById("reel-player-layer");
+      const reelDirectLink = document.getElementById("reel-direct-link");
+      const reelStopBtn = document.getElementById("reel-stop-btn");
+      const ttPanelPlayer = document.getElementById("tt-panel-player");
+      const ttPanelProfile = document.getElementById("tt-panel-profile");
+      const ttCreatorMount = document.getElementById("tt-creator-mount");
       let curReel = 0;
+      let isTikTokPlaying = false;
+      let creatorEmbedLoaded = false;
 
-      clipListEl.innerHTML = ANTONIO_CLIPS.map((c, i) => `
+      clipListEl.innerHTML = ANTONIO_TIKTOKS.map((c, i) => `
         <button type="button" class="clip-row" data-reel="${i}" role="tab" aria-selected="${i === 0 ? "true" : "false"}">
           <span class="clip-n">0${i + 1}</span>
           <span class="clip-info"><strong>${c.title}</strong><span>${c.meta}</span></span>
-          <span class="clip-cta">Ver ▶</span>
+          <span class="clip-cta">TikTok ▶</span>
         </button>
       `).join("");
 
-      reelTrack.innerHTML = ANTONIO_CLIPS.map((c, i) => `
-        <div class="reel-slide" data-play-reel="${i}" role="button" tabindex="0" aria-label="Reproducir clip: ${c.title}">
-          <img src="${c.thumb}" width="270" height="480" loading="lazy" alt="${c.title}" />
-          <span class="reel-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 19 12 7 19 7 5"/></svg></span>
-          <div class="reel-cap"><strong>${c.title}</strong></div>
+      reelTrack.innerHTML = ANTONIO_TIKTOKS.map((c, i) => `
+        <div class="reel-slide" data-play-reel="${i}" role="button" tabindex="0" aria-label="Reproducir TikTok en pantalla: ${c.title}">
+          <img src="${c.thumb}" width="450" height="800" loading="lazy" alt="${c.title}" />
+          <div class="reel-top-badge">
+            <span class="reel-tt-chip">♪ TikTok · @antoniomezabarinastv</span>
+          </div>
+          <span class="reel-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 19 12 7 19 7 5"/></svg></span>
+          <div class="reel-cap">
+            <strong>${c.title}</strong>
+            <small>Pulsa para reproducir TikTok aquí</small>
+          </div>
         </div>
       `).join("");
 
-      function goReel(idx, autoPlay, trigger) {
-        const next = (idx + ANTONIO_CLIPS.length) % ANTONIO_CLIPS.length;
+      function stopTikTokPlayer() {
+        isTikTokPlaying = false;
+        reelPlayerLayer.classList.remove("active");
+        reelPlayerLayer.innerHTML = "";
+        reelStopBtn.hidden = true;
+      }
+
+      function mountTikTokInScreen(idx) {
+        const c = ANTONIO_TIKTOKS[idx];
+        isTikTokPlaying = true;
+        reelPlayerLayer.innerHTML = `<iframe src="https://www.tiktok.com/player/v1/${c.id}?embed_from=oembed&music_info=1&description=1&autoplay=1&rel=0" title="TikTok de @antoniomezabarinastv: ${c.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+        reelPlayerLayer.classList.add("active");
+        reelStopBtn.hidden = false;
+      }
+
+      function goReel(idx, playNow) {
+        const next = (idx + ANTONIO_TIKTOKS.length) % ANTONIO_TIKTOKS.length;
         curReel = next;
+        const c = ANTONIO_TIKTOKS[next];
         reelTrack.style.transform = `translateX(-${next * 20}%)`;
-        reelCounter.textContent = `0${next + 1} / 0${ANTONIO_CLIPS.length}`;
+        reelCounter.textContent = `0${next + 1} / 0${ANTONIO_TIKTOKS.length}`;
+        reelDirectLink.href = `https://www.tiktok.com/@antoniomezabarinastv/video/${c.id}`;
         clipListEl.querySelectorAll(".clip-row").forEach((btn, i) => {
           btn.setAttribute("aria-selected", i === next ? "true" : "false");
         });
-        if (autoPlay) {
-          const c = ANTONIO_CLIPS[next];
-          openVideo(c.id, c.title, true, trigger);
+        if (playNow || isTikTokPlaying) {
+          mountTikTokInScreen(next);
         }
       }
 
-      clipListEl.querySelectorAll(".clip-row").forEach(btn => btn.addEventListener("click", () => goReel(Number(btn.dataset.reel), false, btn)));
+      clipListEl.querySelectorAll(".clip-row").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const targetIdx = Number(btn.dataset.reel);
+          const alreadySelected = targetIdx === curReel;
+          goReel(targetIdx, alreadySelected || isTikTokPlaying);
+        });
+      });
       reelTrack.querySelectorAll(".reel-slide").forEach(slide => {
-        slide.addEventListener("click", () => goReel(Number(slide.dataset.playReel), true, slide));
+        slide.addEventListener("click", () => goReel(Number(slide.dataset.playReel), true));
         slide.addEventListener("keydown", e => {
-          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goReel(Number(slide.dataset.playReel), true, slide); }
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goReel(Number(slide.dataset.playReel), true); }
         });
       });
       document.getElementById("reel-prev").addEventListener("click", () => goReel(curReel - 1, false));
       document.getElementById("reel-next").addEventListener("click", () => goReel(curReel + 1, false));
+      reelStopBtn.addEventListener("click", stopTikTokPlayer);
 
-      // ===== VIDEO MODAL (FOCUS TRAP + ESCAPE + VIEWPORT-SAFE VERTICAL FIT) =====
+      // Mode switcher: Pantalla 9:16 vs Muro Oficial TikTok
+      document.querySelectorAll(".tt-mode-tab").forEach(tab => {
+        tab.addEventListener("click", () => {
+          const mode = tab.dataset.ttMode;
+          document.querySelectorAll(".tt-mode-tab").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
+          if (mode === "profile") {
+            stopTikTokPlayer();
+            ttPanelPlayer.hidden = true;
+            ttPanelProfile.hidden = false;
+            if (!creatorEmbedLoaded) {
+              ttCreatorMount.innerHTML = '<iframe src="https://www.tiktok.com/embed/@antoniomezabarinastv" title="Muro oficial de TikTok de @antoniomezabarinastv" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>';
+              creatorEmbedLoaded = true;
+            }
+          } else {
+            ttPanelProfile.hidden = true;
+            ttPanelPlayer.hidden = false;
+          }
+        });
+      });
+
+      // ===== VIDEO MODAL (BROADCAST EPISODES — FOCUS TRAP + ESCAPE) =====
       const ytModal = document.getElementById("yt-modal");
       const ytBox = document.getElementById("yt-modal-box");
       const ytWrap = document.getElementById("yt-wrap");
@@ -1028,7 +1307,7 @@
         ytTitle.textContent = title;
         ytBox.classList.toggle("vertical", !!isVertical);
         ytWrap.classList.toggle("vertical", !!isVertical);
-        ytExt.href = isVertical ? `https://www.youtube.com/shorts/${vid}` : `https://www.youtube.com/watch?v=${vid}`;
+        ytExt.href = `https://www.youtube.com/watch?v=${vid}`;
         ytWrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="${title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
         ytModal.classList.add("open");
         ytModal.setAttribute("aria-hidden", "false");

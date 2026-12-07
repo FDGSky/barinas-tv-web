@@ -1016,10 +1016,212 @@ button, input, select, textarea { font: inherit; color: inherit; }
   color: var(--muted);
 }
 
-/* ===== CLIPS VERTICALES ANTONIO MEZA (OBSIDIAN GLASS) ===== */
+/* ===== DEPORTE BARINÉS · EQUIPOS DEL ESTADO (OBSIDIAN GLASS) ===== */
+.deportes-cta-strip {
+  margin-top: 16px;
+  padding: 16px 20px;
+  border-radius: var(--r-md);
+  background: linear-gradient(135deg, rgba(229, 25, 37, 0.16), rgba(255, 255, 255, 0.04));
+  border: 1px solid rgba(255, 82, 92, 0.36);
+  box-shadow: var(--specular);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.deportes-cta-strip p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+.deportes-cta-strip strong { color: var(--white); }
+
+.teams-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+.teams-count {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.teams-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.team-card {
+  position: relative;
+  border-radius: var(--r-lg);
+  padding: 20px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.38), var(--specular);
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+.team-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--glass-border-strong);
+  background: var(--glass-hover);
+}
+.team-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.team-crest {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  flex-shrink: 0;
+}
+.crest-futbol {
+  background: radial-gradient(circle at 28% 22%, rgba(255, 255, 255, 0.24), rgba(20, 22, 28, 0.94) 74%);
+}
+.crest-futbol-alt {
+  background: radial-gradient(circle at 28% 22%, rgba(56, 189, 248, 0.36), rgba(16, 22, 34, 0.94) 74%);
+}
+.crest-beisbol {
+  background: radial-gradient(circle at 28% 22%, rgba(245, 158, 11, 0.38), rgba(28, 20, 14, 0.94) 74%);
+}
+.crest-voleibol {
+  background: radial-gradient(circle at 28% 22%, rgba(229, 25, 37, 0.42), rgba(28, 14, 18, 0.94) 74%);
+}
+.crest-futsal {
+  background: radial-gradient(circle at 28% 22%, rgba(34, 197, 94, 0.36), rgba(14, 26, 20, 0.94) 74%);
+}
+.crest-baloncesto {
+  background: radial-gradient(circle at 28% 22%, rgba(249, 115, 22, 0.40), rgba(30, 18, 12, 0.94) 74%);
+}
+.crest-poli {
+  background: radial-gradient(circle at 28% 22%, rgba(234, 179, 8, 0.34), rgba(16, 28, 22, 0.94) 74%);
+}
+.crest-padel {
+  background: radial-gradient(circle at 28% 22%, rgba(20, 184, 166, 0.38), rgba(14, 24, 28, 0.94) 74%);
+}
+.team-discipline {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #E5E7EB;
+}
+.team-name {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+  color: var(--white);
+}
+.team-league {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #FF8E95;
+  line-height: 1.35;
+}
+.team-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #C3C8D4;
+}
+.team-venue {
+  margin-top: auto;
+  padding-top: 11px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.38;
+}
+.team-venue svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #FF6B73;
+}
+.teams-foot {
+  margin-top: 18px;
+  padding: 15px 18px;
+  border-radius: var(--r-md);
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.teams-foot strong { color: var(--white); }
+
+/* ===== TIKTOK EN PANTALLA · ANTONIO MEZA (REAL TIKTOK PLAYER, ZERO YOUTUBE SHORTS) ===== */
+.tt-head-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.tt-mode-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--specular);
+}
+.tt-mode-tab {
+  min-height: 34px;
+  padding: 0 14px;
+  border-radius: var(--r-pill);
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.tt-mode-tab[aria-selected="true"] {
+  background: var(--white);
+  color: var(--bg);
+  font-weight: 700;
+}
+.tt-panel[hidden] { display: none !important; }
+
 .clips-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 310px);
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 340px);
   gap: 34px;
   align-items: center;
 }
@@ -1050,6 +1252,18 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .creator-id strong { display: block; font-size: 15.5px; color: var(--white); }
 .creator-id span { display: block; font-size: 13px; color: var(--muted); }
+.tt-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--white);
+}
 .clip-list { display: flex; flex-direction: column; gap: 9px; }
 .clip-row {
   width: 100%;
@@ -1088,18 +1302,21 @@ button, input, select, textarea { font: inherit; color: inherit; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
 }
 .reel-phone {
-  width: 270px;
+  width: 312px;
   max-width: 100%;
   aspect-ratio: 9 / 16;
   border-radius: 26px;
   border: 2px solid var(--glass-border-strong);
-  background: #0F1015;
+  background: #0A0B0F;
   overflow: hidden;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), var(--specular);
   position: relative;
+  z-index: 0;
+  isolation: isolate;
+  contain: layout paint;
 }
 .reel-track {
   display: flex;
@@ -1115,31 +1332,92 @@ button, input, select, textarea { font: inherit; color: inherit; }
   overflow: hidden;
 }
 .reel-slide img { width: 100%; height: 100%; object-fit: cover; }
+.reel-top-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+.reel-tt-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: var(--r-pill);
+  background: rgba(8, 8, 10, 0.76);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--white);
+}
 .reel-play {
   position: absolute;
   inset: 0;
   margin: auto;
-  width: 56px;
-  height: 56px;
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
   background: rgba(229, 25, 37, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.3);
   color: var(--white);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   box-shadow: var(--red-glow);
+  transition: transform 0.16s ease;
 }
+.reel-slide:hover .reel-play { transform: scale(1.07); }
 .reel-cap {
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
-  padding: 32px 14px 14px;
-  background: linear-gradient(180deg, transparent 0%, rgba(8, 8, 10, 0.92) 72%);
+  padding: 36px 14px 14px;
+  background: linear-gradient(180deg, transparent 0%, rgba(8, 8, 10, 0.94) 72%);
   font-size: 13.5px;
   line-height: 1.32;
 }
-.reel-nav { display: flex; align-items: center; gap: 12px; }
+.reel-cap small {
+  display: block;
+  margin-top: 4px;
+  font-size: 11.5px;
+  color: #CBD5E1;
+}
+.reel-player-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: #08080A;
+  display: none;
+}
+.reel-player-layer.active { display: block; }
+.reel-player-layer iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  background: #08080A;
+}
+.reel-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.reel-ext-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
 .rail-arrow {
   width: 40px;
   height: 40px;
@@ -1156,6 +1434,46 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .rail-arrow:hover { background: var(--white); color: var(--bg); }
 .reel-counter { font-size: 14px; font-weight: 700; color: #E5E7EB; min-width: 58px; text-align: center; }
+
+/* OFFICIAL TIKTOK CREATOR FEED SCREEN (TAB 2) */
+.tt-creator-screen {
+  max-width: 820px;
+  margin: 0 auto;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: rgba(16, 17, 22, 0.94);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), var(--specular);
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
+  contain: layout paint;
+}
+.tt-creator-bar {
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid var(--glass-border);
+  font-size: 13.5px;
+}
+.tt-creator-bar strong { color: var(--white); }
+.tt-creator-bar span { color: var(--muted); }
+.tt-creator-frame {
+  padding: 14px;
+  background: #0C0D12;
+}
+.tt-creator-frame iframe {
+  width: 100%;
+  height: 462px;
+  border: 0;
+  border-radius: 14px;
+  display: block;
+  background: #FFFFFF;
+}
 
 /* ===== ANÚNCIATE + 4 COMERCIOS ALIADOS (ZERO WHITE BRICKS ON #08080A) ===== */
 .ad-grid {
@@ -1690,12 +2008,13 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .live-capsule { padding: 4px; }
   .parrilla-track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .shows-subgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .teams-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .socials-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .clips-grid, .ad-grid, .hist-grid { grid-template-columns: 1fr; }
   .reel-stage { order: -1; }
   .collection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 920px) {
+@media (max-width: 960px) {
   .nav-pill { display: none; }
   .menu-btn { display: inline-flex; }
   .bento-grid { grid-template-columns: 1fr; grid-template-rows: 270px 190px 190px; }
@@ -1724,10 +2043,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .slot-card { min-height: 76px; padding: 11px 12px; }
   .shows-subgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .shows-subgrid.filtered-grid { grid-template-columns: 1fr; }
+  .teams-grid { grid-template-columns: 1fr; gap: 11px; }
+  .team-card { padding: 15px 16px; gap: 8px; }
   .mini-body { padding: 10px 11px 12px; }
   .mini-title { font-size: 14px; }
   .mini-foot { font-size: 12px; }
-  .reel-phone { width: 220px; }
+  .reel-phone { width: 268px; }
+  .tt-mode-bar { width: 100%; justify-content: space-between; }
+  .tt-mode-tab { flex: 1; padding: 0 10px; font-size: 12.5px; }
+  .tt-creator-frame { padding: 8px; }
+  .tt-creator-frame iframe { height: 460px; }
   .field-row, .facts-grid, .collection-grid, .footer-grid { grid-template-columns: 1fr; }
   .clip-row { grid-template-columns: 28px minmax(0, 1fr); padding: 10px 12px; }
   .clip-cta { display: none; }

@@ -106,7 +106,7 @@
       title: "Política de Cookies",
       body: [
         "Este sitio web NO instala cookies propias de rastreo, analítica ni publicidad al navegar.",
-        "Al reproducir episodios del archivo oficial de YouTube (modo youtube-nocookie.com) o abrir redes externas (Instagram, TikTok, Facebook), dichas plataformas aplican sus propias políticas."
+        "Los reproductores externos (YouTube en modo youtube-nocookie.com y el reproductor/muro oficial de TikTok) solo se cargan bajo demanda cuando pulsas reproducir o cambias al muro oficial; en ese momento dichas plataformas aplican sus propias políticas."
       ]
     },
     eliminacion: {
