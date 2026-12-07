@@ -5,24 +5,31 @@
   window.BTV_NOTIFY_EMAIL = window.BTV_NOTIFY_EMAIL || "";
   window.BTV_WHATSAPP = window.BTV_WHATSAPP || "";
 
-  // Live VET Clock (Venezuela)
+  // Live VET Clock (Venezuela — 24h format matching 19:15 VET capsule)
   function tickClock() {
     const els = document.querySelectorAll("[data-vet-clock]");
     if (!els.length) return;
-    let txt = "BARINAS · VET";
+    let txt = "BARINAS VET";
     try {
-      txt = "VET · " + new Intl.DateTimeFormat("es-VE", {
+      const hm = new Intl.DateTimeFormat("es-VE", {
         timeZone: "America/Caracas",
         hour: "2-digit",
         minute: "2-digit",
-        second: "2-digit",
-        hour12: true
+        hour12: false
       }).format(new Date());
+      txt = `${hm} VET`;
     } catch (_) {}
     els.forEach(el => { el.textContent = txt; });
   }
   tickClock();
-  setInterval(tickClock, 1000);
+  setInterval(tickClock, 15000);
+
+  const hdr = document.getElementById("btv-header");
+  if (hdr) {
+    const onScroll = () => hdr.classList.toggle("scrolled", window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
 
   // Focus trap helper for dialogs
   function getFocusable(root) {
@@ -272,10 +279,10 @@
       st.innerHTML = `
         <strong>Resumen listo y copiado al portapapeles:</strong>
         <div class="ad-summary-pre">${escapeHtml(summary)}</div>
-        <div class="ad-summary-actions">
-          <button type="button" id="copy-ad-again" class="btn btn-outline" style="min-height:38px;padding:0 14px;font-size:13px">Copiar de nuevo</button>
-          <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="btn btn-red" style="min-height:38px;padding:0 14px;font-size:13px">Abrir @barinastvoficial ↗</a>
-        </div>
+          <div class="ad-summary-actions">
+            <button type="button" id="copy-ad-again" class="btn btn-glass" style="min-height:38px;padding:0 14px;font-size:13px">Copiar de nuevo</button>
+            <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="btn btn-red" style="min-height:38px;padding:0 14px;font-size:13px">Abrir @barinastvoficial ↗</a>
+          </div>
       `;
       const copyBtn = document.getElementById("copy-ad-again");
       if (copyBtn) {

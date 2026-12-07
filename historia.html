@@ -17,40 +17,39 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/btv.css" />
 </head>
 <body>
   <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
 
-  <!-- SHARED BROADCAST HEADER -->
+  <!-- SHARED FLOATING FROSTED-GLASS NAVBAR -->
   <header class="btv-header" id="btv-header">
     <div class="wrap nav-row">
       <a href="./index.html" class="brand-link" aria-label="Barinas TV — Inicio">
-        <span class="brand-mark">
-          <img src="./assets/btv_logo.webp" width="28" height="20" alt="" />
-          CH 09
-        </span>
+        <span class="emblem-09" aria-hidden="true">09</span>
         <span class="brand-name">Barinas TV</span>
-        <img src="./assets/bandera_barinas.svg" width="24" height="16" class="brand-flag" alt="Bandera del Estado Barinas" />
+        <img src="./assets/bandera_barinas.svg" width="22" height="15" class="brand-flag" alt="Bandera del Estado Barinas" />
       </a>
 
-      <nav class="nav-links" aria-label="Navegación principal">
+      <nav class="nav-pill" aria-label="Navegación principal">
         <a href="./index.html#en-vivo">En Vivo</a>
         <a href="./index.html#programas">Programas</a>
+        <a href="./index.html#parrilla">Noticias</a>
         <a href="./index.html#tiktok-clips">Clips</a>
-        <a href="./historia.html" aria-current="page">Historia</a>
         <a href="./anunciate.html">Anúnciate</a>
       </nav>
 
       <div class="nav-right">
-        <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
-        <a href="./index.html#en-vivo" class="btn-live-nav">
-          <span class="live-dot" aria-hidden="true"></span>
-          En Vivo
-        </a>
+        <div class="live-capsule">
+          <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
+          <a href="./index.html#en-vivo" class="btn-live-nav">
+            <span class="live-dot" aria-hidden="true"></span>
+            En Vivo
+          </a>
+        </div>
         <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
     </div>
@@ -59,47 +58,34 @@
   <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
   <aside id="btv-drawer" class="btv-drawer" role="dialog" aria-modal="true" aria-label="Menú principal" aria-hidden="true">
     <div class="drawer-head">
-      <strong>Barinas TV · Canal 09</strong>
+      <span class="brand-link"><span class="emblem-09" aria-hidden="true">09</span><strong class="brand-name">Barinas TV</strong></span>
       <button type="button" id="menu-close" class="modal-close" aria-label="Cerrar menú">✕</button>
     </div>
     <nav class="drawer-nav" aria-label="Menú móvil">
       <a href="./index.html#en-vivo">Señal En Vivo</a>
-      <a href="./index.html#programas">Programas y Episodios</a>
+      <a href="./index.html#programas">Programas y Emisiones</a>
+      <a href="./index.html#parrilla">Parrilla de Hoy</a>
       <a href="./index.html#tiktok-clips">Clips de Antonio Meza</a>
       <a href="./historia.html" aria-current="page">Historia y Estado Barinas</a>
       <a href="./anunciate.html">Anúnciate en Barinas TV</a>
     </nav>
-    <a href="./index.html#en-vivo" class="btn btn-red" style="width:100%">● Ir a Señal En Vivo</a>
-    <div class="drawer-clock">
-      <span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas
-    </div>
+    <a href="./index.html#en-vivo" class="btn btn-red" style="width:100%">● Ver Señal en Vivo</a>
+    <div class="drawer-clock"><span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas</div>
   </aside>
 
   <main id="contenido">
-    <section class="page-banner">
+    <section class="subpage-hero">
       <div class="wrap hist-grid">
         <div>
-          <div class="stage-meta">
-            <span class="tag-pill tag-navy">Trayectoria Regional</span>
-            <span class="tag-pill tag-soft">Alto Barinas · Desde 2008</span>
-          </div>
-          <h1 class="stage-h1">Historia de Barinas TV</h1>
-          <p class="stage-lead">Desde 2008, <strong>Barinas TV (Canal 09 Red Inter)</strong> nace con la misión de <em>Educar, Informar y Entretener</em>, acompañando a la Ciudad Marquesa con periodismo local, entrevistas en estudio, folklore llanero y cobertura deportiva.</p>
-          <p style="margin:12px 0 0;font-size:15.5px;color:var(--body)">Desde nuestra sede en Terrazas de Alto Barinas producimos espacios propios y llevamos la identidad regional a todo el Estado Barinas a través de nuestra señal televisiva y archivo digital oficial.</p>
+          <div class="hero-badge"><span class="red-dot" aria-hidden="true"></span> ALTO BARINAS · DESDE 2008</div>
+          <h1 class="hero-h1" style="font-size:clamp(2.3rem,4.5vw,3.6rem)">Historia de<br />Barinas TV</h1>
+          <p class="hero-desc" style="max-width:560px">Desde 2008, <strong>Barinas TV (Canal 09 Red Inter)</strong> nace con la misión de <em>Educar, Informar y Entretener</em>, acompañando a la Ciudad Marquesa con periodismo local, entrevistas en estudio, cultura llanera y cobertura deportiva.</p>
+          <p style="margin:-14px 0 0;font-size:15px;color:var(--muted)">Desde nuestra sede en Terrazas de Alto Barinas producimos espacios propios y proyectamos la identidad regional a los 12 municipios del Estado Barinas.</p>
 
           <div class="facts-grid">
-            <div class="fact-box">
-              <strong>Desde 2008</strong>
-              <span>Televisora regional barinesa</span>
-            </div>
-            <div class="fact-box">
-              <strong>Canal 09</strong>
-              <span>Señal regional Red Inter</span>
-            </div>
-            <div class="fact-box">
-              <strong>12 Municipios</strong>
-              <span>Identidad del Estado Barinas</span>
-            </div>
+            <div class="fact-box"><strong>Desde 2008</strong><span>Televisora regional barinesa</span></div>
+            <div class="fact-box"><strong>Canal 09</strong><span>Señal regional Red Inter</span></div>
+            <div class="fact-box"><strong>12 Municipios</strong><span>Identidad del Estado Barinas</span></div>
           </div>
         </div>
 
@@ -109,18 +95,17 @@
       </div>
     </section>
 
-    <section class="band-alt" id="estado-barinas">
+    <section class="sec" id="estado-barinas">
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <span class="sec-kicker">Colección Especial</span>
             <h2 class="sec-title" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
-              <img src="./assets/bandera_barinas.svg" width="38" height="25" style="border-radius:3px;border:1px solid var(--border-strong)" alt="Bandera oficial del Estado Barinas" />
-              Estado Barinas
+              <img src="./assets/bandera_barinas.svg" width="36" height="24" style="border-radius:4px;border:1px solid var(--glass-border)" alt="Bandera oficial del Estado Barinas" />
+              Colección Especial: Estado Barinas
             </h2>
             <p class="sec-sub">Proyectando la Ciudad Marquesa, los llanos, el piedemonte andino y el talento de nuestras comunidades.</p>
           </div>
-          <a href="./index.html#programas" class="btn btn-navy">Explorar Programas →</a>
+          <a href="./index.html#programas" class="btn btn-white">Ver Programas →</a>
         </div>
 
         <div class="collection-grid">
@@ -168,15 +153,15 @@
     </section>
   </main>
 
-  <!-- SHARED FOOTER -->
+  <!-- SHARED OBSIDIAN FOOTER -->
   <footer class="btv-footer">
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand">
-            <span class="brand-mark"><img src="./assets/btv_logo.webp" width="28" height="20" alt="" /> CH 09</span>
-            <span class="brand-name" style="font-size:22px">Barinas TV</span>
-          </div>
+          <a href="./index.html" class="brand-link">
+            <span class="emblem-09" aria-hidden="true">09</span>
+            <span class="brand-name">Barinas TV</span>
+          </a>
           <p class="footer-desc">Tu Televisora Regional desde 2008. Educar, Informar y Entretener para los 12 municipios del Estado Barinas.</p>
           <p class="footer-address">Urb. Terrazas de Alto Barinas, Calle 8, Casa 18 PP · Barinas, Venezuela.</p>
         </div>
@@ -185,10 +170,10 @@
           <p class="f-h">Secciones</p>
           <ul class="f-ul">
             <li><a href="./index.html#en-vivo">Señal En Vivo</a></li>
-            <li><a href="./index.html#programas">Programas y Episodios</a></li>
-            <li><a href="./index.html#tiktok-clips">Clips de Antonio Meza</a></li>
+            <li><a href="./index.html#programas">Programas y Emisiones</a></li>
+            <li><a href="./index.html#parrilla">Parrilla de Hoy</a></li>
             <li><a href="./historia.html">Historia y Estado Barinas</a></li>
-            <li><a href="./anunciate.html">Pauta Publicitaria</a></li>
+            <li><a href="./anunciate.html">Anúnciate</a></li>
           </ul>
         </div>
 

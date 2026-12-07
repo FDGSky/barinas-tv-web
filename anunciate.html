@@ -17,40 +17,39 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/btv.css" />
 </head>
 <body>
   <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
 
-  <!-- SHARED BROADCAST HEADER -->
+  <!-- SHARED FLOATING FROSTED-GLASS NAVBAR -->
   <header class="btv-header" id="btv-header">
     <div class="wrap nav-row">
       <a href="./index.html" class="brand-link" aria-label="Barinas TV — Inicio">
-        <span class="brand-mark">
-          <img src="./assets/btv_logo.webp" width="28" height="20" alt="" />
-          CH 09
-        </span>
+        <span class="emblem-09" aria-hidden="true">09</span>
         <span class="brand-name">Barinas TV</span>
-        <img src="./assets/bandera_barinas.svg" width="24" height="16" class="brand-flag" alt="Bandera del Estado Barinas" />
+        <img src="./assets/bandera_barinas.svg" width="22" height="15" class="brand-flag" alt="Bandera del Estado Barinas" />
       </a>
 
-      <nav class="nav-links" aria-label="Navegación principal">
+      <nav class="nav-pill" aria-label="Navegación principal">
         <a href="./index.html#en-vivo">En Vivo</a>
         <a href="./index.html#programas">Programas</a>
+        <a href="./index.html#parrilla">Noticias</a>
         <a href="./index.html#tiktok-clips">Clips</a>
-        <a href="./historia.html">Historia</a>
         <a href="./anunciate.html" aria-current="page">Anúnciate</a>
       </nav>
 
       <div class="nav-right">
-        <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
-        <a href="./index.html#en-vivo" class="btn-live-nav">
-          <span class="live-dot" aria-hidden="true"></span>
-          En Vivo
-        </a>
+        <div class="live-capsule">
+          <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
+          <a href="./index.html#en-vivo" class="btn-live-nav">
+            <span class="live-dot" aria-hidden="true"></span>
+            En Vivo
+          </a>
+        </div>
         <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
     </div>
@@ -59,40 +58,36 @@
   <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
   <aside id="btv-drawer" class="btv-drawer" role="dialog" aria-modal="true" aria-label="Menú principal" aria-hidden="true">
     <div class="drawer-head">
-      <strong>Barinas TV · Canal 09</strong>
+      <span class="brand-link"><span class="emblem-09" aria-hidden="true">09</span><strong class="brand-name">Barinas TV</strong></span>
       <button type="button" id="menu-close" class="modal-close" aria-label="Cerrar menú">✕</button>
     </div>
     <nav class="drawer-nav" aria-label="Menú móvil">
       <a href="./index.html#en-vivo">Señal En Vivo</a>
-      <a href="./index.html#programas">Programas y Episodios</a>
+      <a href="./index.html#programas">Programas y Emisiones</a>
+      <a href="./index.html#parrilla">Parrilla de Hoy</a>
       <a href="./index.html#tiktok-clips">Clips de Antonio Meza</a>
       <a href="./historia.html">Historia y Estado Barinas</a>
       <a href="./anunciate.html" aria-current="page">Anúnciate en Barinas TV</a>
     </nav>
-    <a href="./index.html#en-vivo" class="btn btn-red" style="width:100%">● Ir a Señal En Vivo</a>
-    <div class="drawer-clock">
-      <span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas
-    </div>
+    <a href="./index.html#en-vivo" class="btn btn-red" style="width:100%">● Ver Señal en Vivo</a>
+    <div class="drawer-clock"><span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas</div>
   </aside>
 
   <main id="contenido">
-    <section class="page-banner">
+    <section class="subpage-hero">
       <div class="wrap">
-        <div class="stage-meta">
-          <span class="tag-pill tag-navy">Pauta Comercial · Canal 09</span>
-          <span class="tag-pill tag-soft">Televisión Regional y Redes</span>
-        </div>
-        <h1 class="stage-h1">Anúnciate en Barinas TV</h1>
-        <p class="stage-lead">Lleva tu marca a los hogares, comercios y audiencias digitales del Estado Barinas con formatos flexibles en pantalla abierta y clips verticales.</p>
+        <div class="hero-badge"><span class="red-dot" aria-hidden="true"></span> PAUTA COMERCIAL · CANAL 09</div>
+        <h1 class="hero-h1" style="font-size:clamp(2.3rem,4.5vw,3.6rem)">Anúnciate en Barinas TV</h1>
+        <p class="hero-desc" style="max-width:640px;margin-bottom:0">Lleva tu marca a los hogares, comercios y audiencias digitales del Estado Barinas con formatos en pantalla abierta, entrevistas en estudio y clips verticales.</p>
       </div>
     </section>
 
-    <section class="band-alt">
+    <section class="sec">
       <div class="wrap">
         <div class="ad-grid">
-          <div class="partners-box">
+          <div class="glass-panel">
             <h3>Comercios que confían en Barinas TV</h3>
-            <p>Algunas de las marcas y comercios barineses presentes en nuestros espacios televisivos y digitales.</p>
+            <p>Marcas barinesas presentes en nuestras emisiones, entrevistas y coberturas regionales.</p>
 
             <div class="partner-grid">
               <a href="https://www.instagram.com/acualbaoficial/" target="_blank" rel="noopener noreferrer" class="partner-card">
@@ -106,8 +101,8 @@
               </a>
 
               <a href="https://www.instagram.com/multiserviciosrt110/" target="_blank" rel="noopener noreferrer" class="partner-card">
-                <div class="logo-bay logo-bay-light">
-                  <img src="./assets/logo_rt110.webp" width="232" height="139" alt="Logo oficial de Multiservicios RT 110" />
+                <div class="logo-bay">
+                  <img src="./assets/logo_rt110_dark.webp" width="232" height="139" alt="Logo oficial de Multiservicios RT 110" />
                 </div>
                 <div class="partner-meta">
                   <strong>Multiservicios RT 110</strong>
@@ -116,7 +111,7 @@
               </a>
 
               <a href="https://www.instagram.com/motostorobarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="partner-card">
-                <div class="logo-bay logo-bay-navy">
+                <div class="logo-bay">
                   <img src="./assets/logo_toro.webp" width="240" height="180" alt="Logo oficial de Motos Toro Barinas" />
                 </div>
                 <div class="partner-meta">
@@ -126,8 +121,8 @@
               </a>
 
               <a href="https://www.instagram.com/padelsportbarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="partner-card">
-                <div class="logo-bay logo-bay-white">
-                  <img src="./assets/logo_padel.webp" width="240" height="240" alt="Logo oficial de Pádel Sport Barinas" />
+                <div class="logo-bay">
+                  <img src="./assets/logo_padel_dark.webp" width="240" height="240" alt="Logo oficial de Pádel Sport Barinas" />
                 </div>
                 <div class="partner-meta">
                   <strong>Pádel Sport Barinas</strong>
@@ -139,14 +134,14 @@
             <ul class="ad-highlights">
               <li>Cuñas comerciales rotativas en Canal 09 (Red Inter).</li>
               <li>Entrevistas patrocinadas en <strong>Barinas Conecta</strong> y <strong>Gerencia 360</strong>.</li>
-              <li>Menciones en estudio y clips verticales en formato 9:16 para redes.</li>
+              <li>Menciones en estudio y clips verticales 9:16 para redes sociales.</li>
               <li>Cobertura especial de inauguraciones, ferias y torneos deportivos.</li>
             </ul>
           </div>
 
-          <div class="form-card">
+          <div class="glass-panel">
             <h3>Solicitar información de pauta</h3>
-            <p id="ad-mode-hint">Completa los datos para preparar tu consulta comercial para el equipo de ventas.</p>
+            <p id="ad-mode-hint">Completa los datos para preparar tu consulta comercial.</p>
 
             <form id="btv-ad-form" class="ad-form" novalidate>
               <div class="field-row">
@@ -166,7 +161,7 @@
                   <option value="Cuña en TV (Canal 09)">Cuña en TV (Canal 09)</option>
                   <option value="Entrevista en Barinas Conecta / Gerencia 360">Entrevista en Barinas Conecta / Gerencia 360</option>
                   <option value="Mención y Clip Vertical (TikTok / Instagram)">Mención y Clip Vertical (TikTok / Instagram)</option>
-                  <option value="Cobertura Especial / Transmisión Deportiva">Cobertura Especial / Transmisión Deportiva</option>
+                  <option value="Cobertura Especial / Deporte Barinés">Cobertura Especial / Deporte Barinés</option>
                 </select>
               </div>
 
@@ -183,7 +178,7 @@
                 </span>
               </div>
 
-              <button type="submit" class="btn btn-red" style="width:100%">Preparar consulta para @barinastvoficial →</button>
+              <button type="submit" class="btn btn-white" style="width:100%">Preparar consulta para @barinastvoficial →</button>
               <div id="btv-ad-status" class="form-status" role="status" aria-live="polite"></div>
             </form>
           </div>
@@ -192,15 +187,15 @@
     </section>
   </main>
 
-  <!-- SHARED FOOTER -->
+  <!-- SHARED OBSIDIAN FOOTER -->
   <footer class="btv-footer">
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand">
-            <span class="brand-mark"><img src="./assets/btv_logo.webp" width="28" height="20" alt="" /> CH 09</span>
-            <span class="brand-name" style="font-size:22px">Barinas TV</span>
-          </div>
+          <a href="./index.html" class="brand-link">
+            <span class="emblem-09" aria-hidden="true">09</span>
+            <span class="brand-name">Barinas TV</span>
+          </a>
           <p class="footer-desc">Tu Televisora Regional desde 2008. Educar, Informar y Entretener para los 12 municipios del Estado Barinas.</p>
           <p class="footer-address">Urb. Terrazas de Alto Barinas, Calle 8, Casa 18 PP · Barinas, Venezuela.</p>
         </div>
@@ -209,10 +204,10 @@
           <p class="f-h">Secciones</p>
           <ul class="f-ul">
             <li><a href="./index.html#en-vivo">Señal En Vivo</a></li>
-            <li><a href="./index.html#programas">Programas y Episodios</a></li>
-            <li><a href="./index.html#tiktok-clips">Clips de Antonio Meza</a></li>
+            <li><a href="./index.html#programas">Programas y Emisiones</a></li>
+            <li><a href="./index.html#parrilla">Parrilla de Hoy</a></li>
             <li><a href="./historia.html">Historia y Estado Barinas</a></li>
-            <li><a href="./anunciate.html">Pauta Publicitaria</a></li>
+            <li><a href="./anunciate.html">Anúnciate</a></li>
           </ul>
         </div>
 

@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Barinas TV — Tu Televisora Regional · Canal 09</title>
-  <meta name="description" content="Barinas TV (Canal 09 Red Inter). Señal regional directa, programas y episodios oficiales, clips de José Antonio Meza, historia del Estado Barinas y pauta comercial." />
+  <title>Barinas TV — Señal Regional, Programas y Parrilla · Canal 09</title>
+  <meta name="description" content="Barinas TV (Canal 09 HD). Noticias de Barinas, entrevistas en estudio, análisis económico, cultura llanera, deportes y señal directa desde Alto Barinas." />
   <link rel="canonical" href="https://fdgsky.github.io/barinas-tv-web/" />
   <link rel="icon" href="./assets/btv_logo.webp" type="image/webp" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_VE" />
   <meta property="og:site_name" content="Barinas TV" />
-  <meta property="og:title" content="Barinas TV — Tu Televisora Regional · Canal 09" />
-  <meta property="og:description" content="Señal directa, periodismo regional, entrevistas en estudio, clips verticales y pauta comercial desde Alto Barinas." />
+  <meta property="og:title" content="Barinas TV — Canal 09 HD · Tu Televisora Regional" />
+  <meta property="og:description" content="Panorama Informativo, Barinas Conecta, Raíz y Folklore Llanero, Deporte Barinés y señal directa en página." />
   <meta property="og:url" content="https://fdgsky.github.io/barinas-tv-web/" />
   <meta property="og:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Barinas TV — Canal 09 · Tu Televisora Regional" />
-  <meta name="twitter:description" content="Señal directa, programas de estudio, archivo oficial y clips desde Alto Barinas." />
+  <meta name="twitter:title" content="Barinas TV — Canal 09 HD" />
+  <meta name="twitter:description" content="Noticias de Barinas, entrevistas en estudio, cultura llanera y deportes en señal abierta." />
   <meta name="twitter:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
   <script type="application/ld+json">
   {
@@ -39,41 +39,40 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/btv.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.5.15/dist/hls.min.js"></script>
 </head>
 <body>
   <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
 
-  <!-- SHARED BROADCAST HEADER -->
+  <!-- FLOATING FROSTED-GLASS NAVBAR -->
   <header class="btv-header" id="btv-header">
     <div class="wrap nav-row">
       <a href="./index.html" class="brand-link" aria-label="Barinas TV — Inicio">
-        <span class="brand-mark">
-          <img src="./assets/btv_logo.webp" width="28" height="20" alt="" />
-          CH 09
-        </span>
+        <span class="emblem-09" aria-hidden="true">09</span>
         <span class="brand-name">Barinas TV</span>
-        <img src="./assets/bandera_barinas.svg" width="24" height="16" class="brand-flag" alt="Bandera del Estado Barinas" />
+        <img src="./assets/bandera_barinas.svg" width="22" height="15" class="brand-flag" alt="Bandera del Estado Barinas" />
       </a>
 
-      <nav class="nav-links" aria-label="Navegación principal">
+      <nav class="nav-pill" aria-label="Navegación principal">
         <a href="#en-vivo" aria-current="page">En Vivo</a>
         <a href="#programas">Programas</a>
+        <a href="#parrilla">Noticias</a>
         <a href="#tiktok-clips">Clips</a>
-        <a href="./historia.html">Historia</a>
         <a href="./anunciate.html">Anúnciate</a>
       </nav>
 
       <div class="nav-right">
-        <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
-        <button type="button" id="nav-live-btn" class="btn-live-nav">
-          <span class="live-dot" aria-hidden="true"></span>
-          En Vivo
-        </button>
+        <div class="live-capsule">
+          <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
+          <button type="button" id="nav-live-btn" class="btn-live-nav">
+            <span class="live-dot" aria-hidden="true"></span>
+            En Vivo
+          </button>
+        </div>
         <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
     </div>
@@ -82,180 +81,227 @@
   <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
   <aside id="btv-drawer" class="btv-drawer" role="dialog" aria-modal="true" aria-label="Menú principal" aria-hidden="true">
     <div class="drawer-head">
-      <strong>Barinas TV · Canal 09</strong>
+      <span class="brand-link"><span class="emblem-09" aria-hidden="true">09</span><strong class="brand-name">Barinas TV</strong></span>
       <button type="button" id="menu-close" class="modal-close" aria-label="Cerrar menú">✕</button>
     </div>
     <nav class="drawer-nav" aria-label="Menú móvil">
       <a href="#en-vivo" aria-current="page">Señal En Vivo</a>
-      <a href="#programas">Programas y Episodios</a>
+      <a href="#programas">Programas y Emisiones</a>
+      <a href="#parrilla">Parrilla de Hoy</a>
       <a href="#tiktok-clips">Clips de Antonio Meza</a>
       <a href="./historia.html">Historia y Estado Barinas</a>
       <a href="./anunciate.html">Anúnciate en Barinas TV</a>
     </nav>
-    <button type="button" id="drawer-live-btn" class="btn btn-red" style="width:100%">● Conectar Señal En Vivo</button>
-    <div class="drawer-clock">
-      <span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas
-    </div>
+    <button type="button" id="drawer-live-btn" class="btn btn-red" style="width:100%">● Ver Señal en Vivo</button>
+    <div class="drawer-clock"><span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas</div>
   </aside>
 
   <main id="contenido">
-    <!-- BROADCAST HERO & NATIVE IN-PAGE LIVE STREAMING (ZERO LORINI REDIRECT) -->
-    <section class="broadcast-stage" id="en-vivo" aria-label="Señal y emisiones de Barinas TV">
-      <div class="wrap">
-        <div class="stage-top">
-          <div>
-            <div class="stage-meta">
-              <span class="tag-pill tag-navy">Canal 09 · Red Inter</span>
-              <span class="tag-pill tag-soft">Alto Barinas · Desde 2008</span>
-            </div>
-            <h1 class="stage-h1">Barinas TV · Señal Regional</h1>
-            <p class="stage-lead">Periodismo barinés, entrevistas en estudio, economía local, folklore llanero y deportes directamente desde nuestra pantalla web.</p>
+    <!-- IMMERSIVE SEAMLESS CARBON HERO -->
+    <section class="cinema-hero" id="en-vivo" aria-label="Emisión destacada y señal directa de Barinas TV">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img id="hero-img" src="./assets/hero_studio_glass.webp" width="1376" height="768" alt="Estudio principal de Panorama Informativo en Barinas TV" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge" id="hero-badge">
+            <span class="red-dot" aria-hidden="true"></span>
+            <span id="hero-badge-txt">EN VIVO · CANAL 09 HD</span>
           </div>
-          <div style="display:flex;gap:10px;flex-wrap:wrap">
-            <a href="#programas" class="btn btn-outline">Ver Programas</a>
-            <a href="./anunciate.html" class="btn btn-navy">Anúnciate con nosotros</a>
+          <h1 class="hero-h1" id="hero-title">Panorama<br />Informativo</h1>
+          <p class="hero-desc" id="hero-desc">Noticias de Barinas, entrevistas en estudio, análisis económico y cultura llanera en señal abierta 24/7.</p>
+          <div class="hero-actions">
+            <button type="button" id="hero-live-btn" class="btn btn-white">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              <span id="hero-primary-txt">Ver Señal en Vivo</span>
+            </button>
+            <a href="#parrilla" class="btn btn-glass">Parrilla de Hoy</a>
           </div>
         </div>
 
-        <div class="stage-grid">
-          <!-- NATIVE STREAM PLAYER -->
-          <div class="player-card">
-            <div class="player-bar">
-              <div class="source-tabs" role="tablist" aria-label="Modo de reproducción">
-                <button type="button" class="source-tab" id="tab-hls-live" role="tab" aria-selected="true">
-                  <span class="live-dot" aria-hidden="true"></span> Señal En Vivo (Directa)
-                </button>
-                <button type="button" class="source-tab" id="tab-archive-hd" role="tab" aria-selected="false">
-                  ▶ Emisión Reciente (Archivo)
-                </button>
-              </div>
-              <span class="signal-status" id="signal-status">Listo para conectar</span>
-            </div>
+        <!-- FLOATING 4-EMISSION FROSTED GLASS DOCK -->
+        <div class="hero-dock" role="tablist" aria-label="Próximas emisiones en pantalla">
+          <button type="button" class="dock-card" data-dock="0" role="tab" aria-selected="true">
+            <img src="./assets/hero_studio_glass.webp" width="1376" height="768" alt="" />
+            <span class="dock-meta">
+              <span class="dock-time is-now">AHORA · 19:00</span>
+              <span class="dock-title">Panorama Informativo</span>
+            </span>
+          </button>
+          <button type="button" class="dock-card" data-dock="1" role="tab" aria-selected="false">
+            <img src="./assets/bento_conecta.webp" width="960" height="720" alt="" />
+            <span class="dock-meta">
+              <span class="dock-time">20:00</span>
+              <span class="dock-title">Barinas Conecta</span>
+            </span>
+          </button>
+          <button type="button" class="dock-card" data-dock="2" role="tab" aria-selected="false">
+            <img src="./assets/btv_studio_real.webp" width="1280" height="720" alt="" />
+            <span class="dock-meta">
+              <span class="dock-time">21:00</span>
+              <span class="dock-title">Gerencia 360</span>
+            </span>
+          </button>
+          <button type="button" class="dock-card" data-dock="3" role="tab" aria-selected="false">
+            <img src="./assets/bento_deportes.webp" width="960" height="540" alt="" />
+            <span class="dock-meta">
+              <span class="dock-time">22:00</span>
+              <span class="dock-title">Deporte Barinés</span>
+            </span>
+          </button>
+        </div>
 
-            <div class="player-viewport">
-              <button type="button" id="player-poster" class="player-poster" aria-label="Conectar señal en vivo directa de Barinas TV">
-                <img id="poster-img" src="./assets/btv_studio_real.webp" width="1280" height="720" alt="Estudio regional de Barinas TV en Alto Barinas listo para emisión" />
-                <span class="poster-overlay">
-                  <span class="play-circle" aria-hidden="true">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 19 12 7 19 7 5"/></svg>
-                  </span>
-                  <span class="poster-title" id="poster-title">Conectar Señal En Vivo Directa</span>
-                  <span class="poster-sub" id="poster-sub">Reproductor directo en página · Sin salir de Barinas TV</span>
-                </span>
+        <!-- NATIVE IN-PAGE LIVE STREAMING THEATER (HLS.JS — ZERO LORINI REDIRECT, ISOLATED Z-INDEX) -->
+        <div id="live-theater" class="live-theater" aria-label="Reproductor integrado de Barinas TV">
+          <div class="theater-bar">
+            <div class="source-tabs" role="tablist" aria-label="Fuente del reproductor">
+              <button type="button" class="source-tab" id="tab-hls-live" role="tab" aria-selected="true">
+                <span class="live-dot" aria-hidden="true"></span> Señal En Vivo (Directa)
               </button>
-
-              <div id="player-mount" class="player-mount" aria-live="polite"></div>
-
-              <div id="player-notice" class="player-notice" role="status" aria-live="polite">
-                <h2 id="notice-title">Señal en vivo fuera de horario</h2>
-                <p id="notice-desc">El servidor de transmisión directa de Barinas TV no está enviando señal en este momento. Puedes reintentar la conexión o ver la emisión más reciente del archivo oficial aquí mismo.</p>
-                <div class="notice-actions">
-                  <button type="button" id="retry-live-btn" class="btn btn-red">Reintentar señal en vivo</button>
-                  <button type="button" id="switch-archive-btn" class="btn btn-ghost-dark">Ver emisión reciente (Archivo HD)</button>
-                </div>
-              </div>
+              <button type="button" class="source-tab" id="tab-archive-hd" role="tab" aria-selected="false">
+                ▶ Emisión Reciente (Archivo HD)
+              </button>
             </div>
-
-            <div class="player-caption">
-              <span id="player-caption-text"><strong>Señal Directa Canal 09</strong> · Reproducción integrada sin redirecciones externas.</span>
-              <span style="font-size:12.5px;color:#CBD5E1">Educar, Informar y Entretener</span>
+            <div class="theater-right">
+              <span class="signal-status" id="signal-status">Listo</span>
+              <button type="button" id="close-theater" class="modal-close" aria-label="Ocultar reproductor">✕</button>
             </div>
           </div>
 
-          <!-- STUDIO ARCHIVE SIDEBAR -->
-          <aside class="cue-panel" aria-label="Emisiones recientes en archivo">
-            <div class="cue-head">
-              <h2>Archivo Reciente</h2>
-              <span>Emisiones grabadas</span>
-            </div>
-            <div class="cue-list">
-              <button type="button" class="cue-item" data-vid="PznvXG-OjyY" data-title="Panorama Informativo (Emisión grabada)">
-                <span class="cue-thumb"><img src="./assets/show_panorama.webp" width="480" height="270" alt="Portada de Panorama Informativo" /></span>
-                <span class="cue-meta">
-                  <span class="cue-tag">Noticiero</span>
-                  <span class="cue-title">Panorama Informativo</span>
-                  <span class="cue-host">William Dávila</span>
-                </span>
-              </button>
-              <button type="button" class="cue-item" data-vid="W0_hFCiNKkU" data-title="Barinas Conecta (Emisión grabada)">
-                <span class="cue-thumb"><img src="./assets/show_conecta.webp" width="480" height="270" alt="Portada de Barinas Conecta" /></span>
-                <span class="cue-meta">
-                  <span class="cue-tag">Entrevistas</span>
-                  <span class="cue-title">Barinas Conecta</span>
-                  <span class="cue-host">José Antonio Meza</span>
-                </span>
-              </button>
-              <button type="button" class="cue-item" data-vid="ktxF9G_d5M4" data-title="Reporte Especial (Emisión grabada)">
-                <span class="cue-thumb"><img src="./assets/show_reporte.webp" width="480" height="270" alt="Portada de Reporte Especial" /></span>
-                <span class="cue-meta">
-                  <span class="cue-tag">Periodismo</span>
-                  <span class="cue-title">Reporte Especial</span>
-                  <span class="cue-host">Heribert Gómez · José Meza</span>
-                </span>
-              </button>
-            </div>
-            <div class="cue-foot">
-              <span>Señal regional por <strong>Canal 09 (Red Inter)</strong>. Horarios sujetos a la programación diaria publicada en <strong>@barinastvoficial</strong>.</span>
-              <div class="cue-foot-links">
-                <a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" class="inline-link">Archivo completo en YouTube ↗</a>
-                <a href="./historia.html" class="inline-link">Historia de Barinas TV →</a>
+          <div class="player-viewport">
+            <div id="player-mount" class="player-mount" aria-live="polite"></div>
+            <div id="player-notice" class="player-notice" role="status" aria-live="polite">
+              <h2>Señal en vivo fuera de horario</h2>
+              <p id="notice-desc">El servidor de transmisión directa de Barinas TV no está enviando señal en este instante. Puedes reintentar o ver la emisión más reciente del archivo oficial aquí mismo.</p>
+              <div class="notice-actions">
+                <button type="button" id="retry-live-btn" class="btn btn-red">Reintentar señal en vivo</button>
+                <button type="button" id="switch-archive-btn" class="btn btn-white">Ver emisión reciente (Archivo HD)</button>
               </div>
             </div>
-          </aside>
+          </div>
+
+          <div class="theater-foot">
+            <span id="player-caption-text"><strong>Señal Directa Canal 09</strong> · Streaming integrado sin salir de Barinas TV.</span>
+            <span>Canal 09 · Red Inter · Alto Barinas</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- PROGRAMAS Y EPISODIOS -->
-    <section class="band-alt" id="programas">
+    <!-- CINEMATIC BENTO GRID: PROGRAMAS Y EMISIONES -->
+    <section class="sec" id="programas">
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <span class="sec-kicker">Producción Regional</span>
-            <h2 class="sec-title">Programas y Episodios</h2>
-            <p class="sec-sub">Selecciona una categoría o navega por los espacios oficiales publicados por Barinas TV.</p>
+            <h2 class="sec-title">Programas y Emisiones</h2>
           </div>
-          <div class="rail-controls">
-            <div class="filter-tabs" role="tablist" aria-label="Filtrar programas por categoría">
-              <button type="button" class="filter-tab" data-g="all" role="tab" aria-selected="true">Todos</button>
-              <button type="button" class="filter-tab" data-g="noticias" role="tab" aria-selected="false">Noticias</button>
-              <button type="button" class="filter-tab" data-g="gerencia" role="tab" aria-selected="false">Entrevistas</button>
-              <button type="button" class="filter-tab" data-g="cultura" role="tab" aria-selected="false">Cultura y Deporte</button>
-            </div>
-            <div class="arrow-group">
-              <button type="button" id="rail-prev" class="rail-arrow" aria-label="Ver programas anteriores" disabled>‹</button>
-              <button type="button" id="rail-next" class="rail-arrow" aria-label="Ver más programas">›</button>
-            </div>
+          <div class="filter-pills" role="tablist" aria-label="Filtrar programas por categoría">
+            <button type="button" class="filter-pill" data-g="all" role="tab" aria-selected="true">Todos</button>
+            <button type="button" class="filter-pill" data-g="noticias" role="tab" aria-selected="false">Noticias</button>
+            <button type="button" class="filter-pill" data-g="entrevistas" role="tab" aria-selected="false">Entrevistas</button>
+            <button type="button" class="filter-pill" data-g="cultura" role="tab" aria-selected="false">Cultura</button>
+            <button type="button" class="filter-pill" data-g="deportes" role="tab" aria-selected="false">Deportes</button>
           </div>
         </div>
 
-        <div id="shows-rail" class="shows-rail" aria-label="Lista de programas de Barinas TV"></div>
+        <!-- FEATURED ASYMMETRIC BENTO GRID (VISIBLE IN 'TODOS') -->
+        <div id="bento-featured" class="bento-grid">
+          <button type="button" class="bento-card featured" data-vid="W0_hFCiNKkU" data-title="Barinas Conecta — Con José Antonio Meza">
+            <img src="./assets/bento_conecta.webp" width="960" height="720" loading="lazy" alt="Estudio de entrevistas Barinas Conecta con José Antonio Meza" />
+            <div class="bento-top">
+              <span class="bento-pill">PODCAST · ENTREVISTAS</span>
+            </div>
+            <div class="bento-bottom">
+              <div>
+                <h3 class="bento-title">Barinas Conecta</h3>
+                <span class="bento-host">Con José Antonio Meza</span>
+              </div>
+              <span class="glass-play" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="bento-card" data-vid="QPxCPQFkX_8" data-title="Raíz y Folklore Llanero">
+            <img src="./assets/bento_folklore.webp" width="960" height="540" loading="lazy" alt="Músicos llaneros con arpa, cuatro y maracas en Raíz y Folklore Llanero" />
+            <div class="bento-top">
+              <span class="bento-pill">CULTURA</span>
+            </div>
+            <div class="bento-bottom">
+              <div>
+                <h3 class="bento-title">Raíz y Folklore Llanero</h3>
+              </div>
+              <span class="glass-play" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="bento-card" data-vid="p5JcFMVvhnQ" data-title="Deporte Barinés">
+            <img src="./assets/bento_deportes.webp" width="960" height="540" loading="lazy" alt="Estadio iluminado de noche para coberturas de Deporte Barinés" />
+            <div class="bento-top">
+              <span class="bento-pill accent-red">DEPORTES</span>
+            </div>
+            <div class="bento-bottom">
+              <div>
+                <h3 class="bento-title">Deporte Barinés</h3>
+              </div>
+              <span class="glass-play" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg>
+              </span>
+            </div>
+          </button>
+        </div>
+
+        <!-- COMPACT GLASS SHOW CARDS (ALL OTHER SHOWS OR FILTERED RESULTS) -->
+        <div id="shows-subgrid" class="shows-subgrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- PARRILLA DE HOY · CANAL 09 (HORIZONTAL TIMELINE + RED CRYSTAL LIVE FOCUS) -->
+    <section class="sec" id="parrilla">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Parrilla de Hoy · Canal 09</h2>
+          </div>
+          <div class="day-pill-bar" role="tablist" aria-label="Seleccionar día de programación">
+            <button type="button" class="day-tab" data-day="hoy" role="tab" aria-selected="true">Hoy</button>
+            <button type="button" class="day-tab" data-day="lun" role="tab" aria-selected="false">Lun</button>
+            <button type="button" class="day-tab" data-day="mar" role="tab" aria-selected="false">Mar</button>
+            <button type="button" class="day-tab" data-day="mie" role="tab" aria-selected="false">Mié</button>
+          </div>
+        </div>
+
+        <div id="parrilla-track" class="parrilla-track"></div>
+        <p class="slot-note">Bloques de referencia de Canal 09 (Red Inter · Hora VET). Cambios o coberturas especiales se anuncian diariamente en <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="inline-link">@barinastvoficial</a>.</p>
       </div>
     </section>
 
     <!-- CLIPS VERTICALES DE ANTONIO MEZA -->
-    <section class="band" id="tiktok-clips">
+    <section class="sec" id="tiktok-clips">
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <span class="sec-kicker">Formato Vertical · Redes Oficiales</span>
             <h2 class="sec-title">Últimos Clips de Antonio Meza</h2>
             <p class="sec-sub">Recorre los 5 clips verticales recientes o pulsa el reproductor para verlos en pantalla.</p>
           </div>
-          <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="btn btn-red">Abrir TikTok ↗</a>
+          <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Abrir TikTok ↗</a>
         </div>
 
         <div class="clips-grid">
           <div>
             <div class="creator-card">
               <div class="creator-id">
-                <img src="./assets/tt_avatar.webp" width="52" height="52" loading="lazy" alt="José Antonio Meza — Barinas TV" />
+                <img src="./assets/tt_avatar.webp" width="48" height="48" loading="lazy" alt="José Antonio Meza — Barinas TV" />
                 <div>
                   <strong>José Antonio Meza</strong>
                   <span>@antoniomezabarinastv · Barinas Conecta</span>
                 </div>
               </div>
-              <a href="./historia.html" class="inline-link" style="font-size:13.5px">Ver Historia de BTV →</a>
+              <a href="./historia.html" class="inline-link" style="font-size:13.5px">Historia de BTV →</a>
             </div>
             <div id="tt-clip-list" class="clip-list" role="tablist" aria-label="Últimos 5 clips de Antonio Meza"></div>
           </div>
@@ -274,22 +320,21 @@
       </div>
     </section>
 
-    <!-- ANÚNCIATE + PATROCINANTES -->
-    <section class="band-alt" id="anunciate">
+    <!-- ANÚNCIATE + 4 COMERCIOS ALIADOS (ZERO WHITE BRICKS) -->
+    <section class="sec" id="anunciate">
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <span class="sec-kicker">Pauta Comercial · Estado Barinas</span>
             <h2 class="sec-title">Anúnciate en Barinas TV</h2>
-            <p class="sec-sub">Conecta tu empresa con la audiencia regional en pantalla abierta, programas en vivo y cápsulas digitales.</p>
+            <p class="sec-sub">Conecta tu marca con la audiencia de Barinas en pantalla abierta y clips digitales.</p>
           </div>
-          <a href="./anunciate.html" class="btn btn-outline">Ver página comercial →</a>
+          <a href="./anunciate.html" class="btn btn-glass">Página comercial →</a>
         </div>
 
         <div class="ad-grid">
-          <div class="partners-box">
+          <div class="glass-panel">
             <h3>Comercios que confían en Barinas TV</h3>
-            <p>Marcas regionales presentes en nuestras transmisiones, entrevistas y coberturas en Barinas.</p>
+            <p>Marcas regionales presentes en nuestras emisiones, entrevistas y coberturas en Barinas.</p>
 
             <div class="partner-grid">
               <a href="https://www.instagram.com/acualbaoficial/" target="_blank" rel="noopener noreferrer" class="partner-card">
@@ -303,8 +348,8 @@
               </a>
 
               <a href="https://www.instagram.com/multiserviciosrt110/" target="_blank" rel="noopener noreferrer" class="partner-card">
-                <div class="logo-bay logo-bay-light">
-                  <img src="./assets/logo_rt110.webp" width="232" height="139" loading="lazy" alt="Logo oficial de Multiservicios RT 110" />
+                <div class="logo-bay">
+                  <img src="./assets/logo_rt110_dark.webp" width="232" height="139" loading="lazy" alt="Logo oficial de Multiservicios RT 110" />
                 </div>
                 <div class="partner-meta">
                   <strong>Multiservicios RT 110</strong>
@@ -313,7 +358,7 @@
               </a>
 
               <a href="https://www.instagram.com/motostorobarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="partner-card">
-                <div class="logo-bay logo-bay-navy">
+                <div class="logo-bay">
                   <img src="./assets/logo_toro.webp" width="240" height="180" loading="lazy" alt="Logo oficial de Motos Toro Barinas" />
                 </div>
                 <div class="partner-meta">
@@ -323,8 +368,8 @@
               </a>
 
               <a href="https://www.instagram.com/padelsportbarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="partner-card">
-                <div class="logo-bay logo-bay-white">
-                  <img src="./assets/logo_padel.webp" width="240" height="240" loading="lazy" alt="Logo oficial de Pádel Sport Barinas" />
+                <div class="logo-bay">
+                  <img src="./assets/logo_padel_dark.webp" width="240" height="240" loading="lazy" alt="Logo oficial de Pádel Sport Barinas" />
                 </div>
                 <div class="partner-meta">
                   <strong>Pádel Sport Barinas</strong>
@@ -334,15 +379,15 @@
             </div>
 
             <ul class="ad-highlights">
-              <li>Cuñas rotativas en Canal 09 (Red Inter) y menciones en vivo en estudio.</li>
+              <li>Cuñas rotativas en Canal 09 (Red Inter) y menciones en estudio.</li>
               <li>Entrevistas patrocinadas en <strong>Barinas Conecta</strong> y <strong>Gerencia 360</strong>.</li>
-              <li>Clips verticales adaptados para redes sociales y cobertura de eventos locales.</li>
+              <li>Clips verticales 9:16 y cobertura especial de eventos locales.</li>
             </ul>
           </div>
 
-          <div class="form-card">
+          <div class="glass-panel">
             <h3>Solicitar información de pauta</h3>
-            <p id="ad-mode-hint">Completa los datos para preparar tu consulta comercial para el equipo de ventas.</p>
+            <p id="ad-mode-hint">Completa los datos para preparar tu consulta comercial.</p>
 
             <form id="btv-ad-form" class="ad-form" novalidate>
               <div class="field-row">
@@ -362,7 +407,7 @@
                   <option value="Cuña en TV (Canal 09)">Cuña en TV (Canal 09)</option>
                   <option value="Entrevista en Barinas Conecta / Gerencia 360">Entrevista en Barinas Conecta / Gerencia 360</option>
                   <option value="Mención y Clip Vertical (TikTok / Instagram)">Mención y Clip Vertical (TikTok / Instagram)</option>
-                  <option value="Cobertura Especial / Transmisión Deportiva">Cobertura Especial / Transmisión Deportiva</option>
+                  <option value="Cobertura Especial / Deporte Barinés">Cobertura Especial / Deporte Barinés</option>
                 </select>
               </div>
 
@@ -379,7 +424,7 @@
                 </span>
               </div>
 
-              <button type="submit" class="btn btn-red" style="width:100%">Preparar consulta para @barinastvoficial →</button>
+              <button type="submit" class="btn btn-white" style="width:100%">Preparar consulta para @barinastvoficial →</button>
               <div id="btv-ad-status" class="form-status" role="status" aria-live="polite"></div>
             </form>
           </div>
@@ -388,44 +433,40 @@
     </section>
 
     <!-- FAQ -->
-    <section class="band" id="faq">
+    <section class="sec" id="faq">
       <div class="wrap faq-wrap">
         <div class="sec-head" style="justify-content:center;text-align:center">
-          <div>
-            <span class="sec-kicker">Ayuda al Televidente</span>
-            <h2 class="sec-title">Preguntas Frecuentes</h2>
-          </div>
+          <h2 class="sec-title">Preguntas Frecuentes</h2>
         </div>
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>¿Cómo veo Barinas TV directamente en esta página? <span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-body">En el reproductor superior puedes pulsar <strong>Señal En Vivo (Directa)</strong> para conectar la transmisión HLS del canal directamente aquí, o cambiar a <strong>Emisión Reciente (Archivo)</strong> para ver los episodios completos cuando el canal esté fuera de horario de streaming.</div>
+            <summary>¿Cómo veo la señal de Barinas TV directamente en esta página? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body">Pulsa <strong>Ver Señal en Vivo</strong> o <strong>● EN VIVO</strong> en la barra superior para abrir el reproductor integrado con conexión HLS directa sin salir de la web. Si la transmisión en vivo está fuera de horario, puedes ver la emisión reciente del archivo HD en el mismo reproductor.</div>
           </details>
           <details class="faq-item">
-            <summary>¿En qué canal de televisión por cable se sintoniza Barinas TV? <span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-body">Barinas TV transmite en señal regional por <strong>Canal 09 de Red Inter</strong> desde nuestra sede en Terrazas de Alto Barinas, Estado Barinas.</div>
+            <summary>¿En qué canal se sintoniza Barinas TV por cable? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body">Barinas TV transmite en señal regional abierta por <strong>Canal 09 de Red Inter</strong> desde nuestra sede en Terrazas de Alto Barinas, Estado Barinas.</div>
           </details>
           <details class="faq-item">
-            <summary>¿Cómo solicito tarifas para anunciar mi negocio? <span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-body">Completa el formulario de <a href="#anunciate" class="inline-link">Anúnciate en Barinas TV</a> o visita la <a href="./anunciate.html" class="inline-link">página comercial</a>. También puedes escribir directamente a <strong>@barinastvoficial</strong> en Instagram.</div>
+            <summary>¿Cómo puedo anunciar mi negocio o marca en el canal? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body">Completa el formulario de <a href="#anunciate" class="inline-link">Anúnciate en Barinas TV</a> o visita la <a href="./anunciate.html" class="inline-link">página comercial</a> para preparar tu solicitud al equipo de ventas.</div>
           </details>
           <details class="faq-item">
-            <summary>¿Dónde veo la historia de Barinas TV y los 12 municipios? <span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-body">Preparamos una sección dedicada en <a href="./historia.html" class="inline-link">Historia de Barinas TV y Estado Barinas</a> con nuestra trayectoria desde 2008 y la Colección Especial regional.</div>
+            <summary>¿Dónde consulto la historia de Barinas TV y sus 12 municipios? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body">Visita <a href="./historia.html" class="inline-link">Historia de Barinas TV y Estado Barinas</a> con nuestra trayectoria desde 2008 y la Colección Especial regional.</div>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- CANALES OFICIALES (4 EQUILIBRADOS, SIN HUÉRFANOS NI LORINI) -->
-    <section class="band-alt" id="redes">
+    <!-- REDES OFICIALES (4 EQUILIBRADAS, SIN LORINI) -->
+    <section class="sec" id="redes">
       <div class="wrap">
         <div class="sec-head" style="justify-content:center;text-align:center">
           <div>
-            <span class="sec-kicker">Comunidad Oficial</span>
-            <h2 class="sec-title">Nuestras Redes Oficiales</h2>
-            <p class="sec-sub" style="margin-inline:auto">Sigue la cobertura diaria, avances de programas y clips desde Barinas.</p>
+            <h2 class="sec-title">Canales Oficiales</h2>
+            <p class="sec-sub" style="margin-inline:auto">Sigue las emisiones diarias, entrevistas y clips oficiales desde Barinas.</p>
           </div>
         </div>
 
@@ -439,15 +480,15 @@
     </section>
   </main>
 
-  <!-- SHARED FOOTER -->
+  <!-- SHARED OBSIDIAN FOOTER -->
   <footer class="btv-footer">
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand">
-            <span class="brand-mark"><img src="./assets/btv_logo.webp" width="28" height="20" alt="" /> CH 09</span>
-            <span class="brand-name" style="font-size:22px">Barinas TV</span>
-          </div>
+          <a href="./index.html" class="brand-link">
+            <span class="emblem-09" aria-hidden="true">09</span>
+            <span class="brand-name">Barinas TV</span>
+          </a>
           <p class="footer-desc">Tu Televisora Regional desde 2008. Educar, Informar y Entretener para los 12 municipios del Estado Barinas.</p>
           <p class="footer-address">Urb. Terrazas de Alto Barinas, Calle 8, Casa 18 PP · Barinas, Venezuela.</p>
         </div>
@@ -456,10 +497,10 @@
           <p class="f-h">Secciones</p>
           <ul class="f-ul">
             <li><a href="./index.html#en-vivo">Señal En Vivo</a></li>
-            <li><a href="./index.html#programas">Programas y Episodios</a></li>
-            <li><a href="./index.html#tiktok-clips">Clips de Antonio Meza</a></li>
+            <li><a href="./index.html#programas">Programas y Emisiones</a></li>
+            <li><a href="./index.html#parrilla">Parrilla de Hoy</a></li>
             <li><a href="./historia.html">Historia y Estado Barinas</a></li>
-            <li><a href="./anunciate.html">Pauta Publicitaria</a></li>
+            <li><a href="./anunciate.html">Anúnciate</a></li>
           </ul>
         </div>
 
@@ -492,7 +533,7 @@
     </div>
   </footer>
 
-  <!-- VIDEO MODAL (KEYBOARD ACCESSIBLE + FOCUS TRAP) -->
+  <!-- VIDEO MODAL (FOCUS TRAP + ESCAPE) -->
   <div id="yt-modal" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="yt-title" aria-hidden="true">
     <div class="modal-box" id="yt-modal-box">
       <div class="modal-head">
@@ -501,7 +542,7 @@
       </div>
       <div id="yt-wrap" class="yt-wrap"></div>
       <div style="margin-top:12px;text-align:right">
-        <a id="yt-ext" href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" class="inline-link" style="font-size:13.5px">Ver en plataforma original ↗</a>
+        <a id="yt-ext" href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" class="inline-link" style="font-size:13.5px">Ver en YouTube ↗</a>
       </div>
     </div>
   </div>
@@ -520,64 +561,118 @@
   <script src="./assets/btv-common.js"></script>
   <script>
     (function () {
-      // ===== CONFIGURACIÓN DIRECTA DE STREAMING (SIN REDIRIGIR A LORINI) =====
-      // 1) Señal HLS directa (.m3u8). Si cambias de servidor o usas Cloudflare Stream / Mux / OwnCast, actualiza solo esta URL.
+      // ===== CONFIGURACIÓN DIRECTA DE STREAMING (SIN LORINI) =====
       const LIVE_HLS_URL = "https://vcp13.myplaytv.com/barinastv/barinastv/playlist.m3u8";
-      // 2) Alternativa gratuita 100% propia con OBS -> YouTube Live: pon USE_YOUTUBE_LIVE = true al emitir en vivo desde YouTube.
       const USE_YOUTUBE_LIVE = false;
       const YOUTUBE_CHANNEL_ID = "UC378ojkzq4J3DLlipVty7-g";
       const ARCHIVE_FEATURED_VID = "PznvXG-OjyY";
 
+      // ===== HERO DOCK SLIDES (DYNAMIC ALT + ZERO LOW-RES UPSCALING) =====
+      const DOCK_SLIDES = [
+        {
+          img: "./assets/hero_studio_glass.webp",
+          alt: "Estudio principal de Panorama Informativo en Barinas TV",
+          badge: "EN VIVO · CANAL 09 HD",
+          title: "Panorama<br />Informativo",
+          desc: "Noticias de Barinas, entrevistas en estudio, análisis económico y cultura llanera en señal abierta 24/7.",
+          cta: "Ver Señal en Vivo",
+          mode: "live",
+          vid: "PznvXG-OjyY"
+        },
+        {
+          img: "./assets/bento_conecta.webp",
+          alt: "Estudio de entrevistas Barinas Conecta con José Antonio Meza",
+          badge: "20:00 VET · ENTREVISTAS",
+          title: "Barinas<br />Conecta",
+          desc: "Conversaciones en estudio con José Antonio Meza junto a emprendedores, comerciantes y protagonistas barineses.",
+          cta: "Ver Episodio",
+          mode: "vid",
+          vid: "W0_hFCiNKkU"
+        },
+        {
+          img: "./assets/btv_studio_real.webp",
+          alt: "Estudio regional de Barinas TV para Gerencia 360",
+          badge: "21:00 VET · ECONOMÍA",
+          title: "Gerencia<br />360",
+          desc: "Análisis gerencial, actividad productiva y perspectivas empresariales para Barinas con William Páez.",
+          cta: "Ver Episodio",
+          mode: "vid",
+          vid: "99SzCBQST8I"
+        },
+        {
+          img: "./assets/bento_deportes.webp",
+          alt: "Estadio iluminado de noche para Deporte Barinés",
+          badge: "22:00 VET · DEPORTES",
+          title: "Deporte<br />Barinés",
+          desc: "Resultados, ligas locales, entrevistas con atletas y coberturas especiales del deporte en el Estado Barinas.",
+          cta: "Ver Cobertura",
+          mode: "vid",
+          vid: "p5JcFMVvhnQ"
+        }
+      ];
+
+      let curDock = 0;
+      const heroImg = document.getElementById("hero-img");
+      const heroBadgeTxt = document.getElementById("hero-badge-txt");
+      const heroTitle = document.getElementById("hero-title");
+      const heroDesc = document.getElementById("hero-desc");
+      const heroPrimaryTxt = document.getElementById("hero-primary-txt");
+
+      document.querySelectorAll(".dock-card").forEach(btn => {
+        btn.addEventListener("click", () => {
+          curDock = Number(btn.dataset.dock);
+          const s = DOCK_SLIDES[curDock];
+          document.querySelectorAll(".dock-card").forEach(b => b.setAttribute("aria-selected", String(b === btn)));
+          heroImg.src = s.img;
+          heroImg.alt = s.alt;
+          heroBadgeTxt.textContent = s.badge;
+          heroTitle.innerHTML = s.title;
+          heroDesc.textContent = s.desc;
+          heroPrimaryTxt.textContent = s.cta;
+        });
+      });
+
+      // ===== NATIVE IN-PAGE LIVE STREAMING THEATER =====
+      const theater = document.getElementById("live-theater");
       const tabHls = document.getElementById("tab-hls-live");
       const tabArchive = document.getElementById("tab-archive-hd");
       const signalStatus = document.getElementById("signal-status");
-      const posterBtn = document.getElementById("player-poster");
-      const posterImg = document.getElementById("poster-img");
-      const posterTitle = document.getElementById("poster-title");
-      const posterSub = document.getElementById("poster-sub");
       const mount = document.getElementById("player-mount");
       const notice = document.getElementById("player-notice");
       const captionEl = document.getElementById("player-caption-text");
-
       let hlsInstance = null;
-      let activeMode = "live";
 
       function destroyPlayer() {
-        if (hlsInstance) {
-          try { hlsInstance.destroy(); } catch (_) {}
-          hlsInstance = null;
-        }
+        if (hlsInstance) { try { hlsInstance.destroy(); } catch (_) {} hlsInstance = null; }
         mount.innerHTML = "";
         notice.classList.remove("show");
       }
 
-      function setModeTabs(mode) {
-        activeMode = mode;
+      function setPlayerTabs(mode) {
         tabHls.setAttribute("aria-selected", String(mode === "live"));
         tabArchive.setAttribute("aria-selected", String(mode === "archive"));
       }
 
-      function showOfflineNotice(reason) {
+      function showOfflineNotice(msg) {
         destroyPlayer();
-        posterBtn.style.display = "none";
         notice.classList.add("show");
         signalStatus.textContent = "Señal fuera de horario";
-        document.getElementById("notice-desc").textContent = reason ||
-          "La señal directa no está transmitiendo en este momento (fuera de horario de emisión o servidor de video temporalmente inactivo). Puedes reintentar o ver la emisión grabada más reciente aquí mismo.";
+        document.getElementById("notice-desc").textContent = msg ||
+          "La señal directa no está transmitiendo en este instante (fuera de horario o enlace temporalmente inactivo). Puedes reintentar o ver la emisión grabada más reciente aquí mismo.";
         captionEl.innerHTML = "<strong>Señal Directa Canal 09</strong> · Sin transmisión activa en este instante.";
       }
 
       function connectLiveStream() {
-        setModeTabs("live");
+        theater.classList.add("open");
+        setPlayerTabs("live");
         destroyPlayer();
-        posterBtn.style.display = "none";
-        document.querySelectorAll(".cue-item").forEach(c => c.classList.remove("playing"));
-        signalStatus.textContent = "Conectando señal...";
+        signalStatus.textContent = "Conectando...";
 
         if (USE_YOUTUBE_LIVE) {
           mount.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel=${YOUTUBE_CHANNEL_ID}&autoplay=1" title="Barinas TV — Señal En Vivo YouTube" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-          signalStatus.textContent = "● En Vivo (YouTube Live)";
+          signalStatus.textContent = "● En Vivo · Directo";
           captionEl.innerHTML = "<strong>Señal En Vivo Directa</strong> · Canal oficial de Barinas TV.";
+          theater.scrollIntoView({ behavior: "smooth", block: "nearest" });
           return;
         }
 
@@ -586,16 +681,17 @@
         video.controls = true;
         video.playsInline = true;
         video.autoplay = true;
-        video.poster = "./assets/btv_studio_real.webp";
+        video.poster = "./assets/hero_studio_glass.webp";
         video.setAttribute("aria-label", "Reproductor directo de señal en vivo de Barinas TV");
         mount.appendChild(video);
+        theater.scrollIntoView({ behavior: "smooth", block: "nearest" });
 
         if (window.Hls && window.Hls.isSupported()) {
-          hlsInstance = new window.Hls({ enableWorker: true, lowLatencyMode: true, manifestLoadingTimeOut: 8000 });
+          hlsInstance = new window.Hls({ enableWorker: true, lowLatencyMode: true, manifestLoadingTimeOut: 7000 });
           hlsInstance.loadSource(LIVE_HLS_URL);
           hlsInstance.attachMedia(video);
           hlsInstance.on(window.Hls.Events.MANIFEST_PARSED, () => {
-            signalStatus.textContent = "● En Vivo · Directo";
+            signalStatus.textContent = "● En Vivo · HLS";
             captionEl.innerHTML = "<strong>Señal En Vivo Directa · Canal 09</strong> · Streaming HLS integrado.";
             video.play().catch(() => {});
           });
@@ -607,122 +703,156 @@
         } else if (video.canPlayType("application/vnd.apple.mpegurl")) {
           video.src = LIVE_HLS_URL;
           video.addEventListener("loadedmetadata", () => {
-            signalStatus.textContent = "● En Vivo · Directo";
-            captionEl.innerHTML = "<strong>Señal En Vivo Directa · Canal 09</strong> · Streaming HLS integrado.";
+            signalStatus.textContent = "● En Vivo · HLS";
             video.play().catch(() => {});
           });
           video.addEventListener("error", () => showOfflineNotice());
         } else {
-          showOfflineNotice("Tu navegador no soporta reproducción HLS directa. Puedes ver las emisiones grabadas oficiales aquí mismo.");
+          showOfflineNotice("Tu navegador no soporta HLS directo. Puedes ver las emisiones grabadas oficiales aquí mismo.");
         }
       }
 
-      function playArchiveInMonitor(vid, title) {
-        setModeTabs("archive");
+      function playArchiveInTheater(vid, title) {
+        theater.classList.add("open");
+        setPlayerTabs("archive");
         destroyPlayer();
-        posterBtn.style.display = "none";
         mount.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="${title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
         signalStatus.textContent = "Archivo Oficial · HD";
         captionEl.innerHTML = `<strong>Emisión Grabada:</strong> ${title} · Archivo oficial en YouTube.`;
-        document.querySelectorAll(".cue-item").forEach(c => c.classList.toggle("playing", c.dataset.vid === vid));
+        theater.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
 
-      posterBtn.addEventListener("click", () => {
-        if (activeMode === "archive") playArchiveInMonitor(ARCHIVE_FEATURED_VID, "Panorama Informativo");
-        else connectLiveStream();
+      document.getElementById("hero-live-btn").addEventListener("click", () => {
+        const s = DOCK_SLIDES[curDock];
+        if (s.mode === "live") connectLiveStream();
+        else openVideo(s.vid, s.title.replace(/<[^>]+>/g, " "), false);
       });
-      tabHls.addEventListener("click", connectLiveStream);
-      tabArchive.addEventListener("click", () => playArchiveInMonitor(ARCHIVE_FEATURED_VID, "Panorama Informativo"));
-      document.getElementById("retry-live-btn").addEventListener("click", connectLiveStream);
-      document.getElementById("switch-archive-btn").addEventListener("click", () => playArchiveInMonitor(ARCHIVE_FEATURED_VID, "Panorama Informativo"));
-
-      function jumpAndConnectLive() {
-        document.getElementById("en-vivo").scrollIntoView({ behavior: "smooth" });
-        connectLiveStream();
-      }
-      document.getElementById("nav-live-btn").addEventListener("click", jumpAndConnectLive);
+      document.getElementById("nav-live-btn").addEventListener("click", connectLiveStream);
       document.getElementById("drawer-live-btn").addEventListener("click", () => {
         if (window.btvSetDrawer) window.btvSetDrawer(false);
-        jumpAndConnectLive();
+        connectLiveStream();
+      });
+      tabHls.addEventListener("click", connectLiveStream);
+      tabArchive.addEventListener("click", () => playArchiveInTheater(ARCHIVE_FEATURED_VID, "Panorama Informativo"));
+      document.getElementById("retry-live-btn").addEventListener("click", connectLiveStream);
+      document.getElementById("switch-archive-btn").addEventListener("click", () => playArchiveInTheater(ARCHIVE_FEATURED_VID, "Panorama Informativo"));
+      document.getElementById("close-theater").addEventListener("click", () => {
+        destroyPlayer();
+        theater.classList.remove("open");
       });
 
-      document.querySelectorAll(".cue-item").forEach(item => {
-        item.addEventListener("click", () => {
-          playArchiveInMonitor(item.dataset.vid, item.dataset.title);
-          document.getElementById("en-vivo").scrollIntoView({ behavior: "smooth" });
-        });
-      });
-
-      // ===== PROGRAMAS & EPISODIOS (WORKING PREV/NEXT + VALID ARIA TABS) =====
-      const SHOWS = [
-        { title: "Panorama Informativo", host: "William Dávila", genre: "noticias", cat: "Noticiero", thumb: "./assets/show_panorama.webp", vid: "PznvXG-OjyY", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKDXu4NWs_c70gyb-VXwui11" },
-        { title: "Barinas Conecta", host: "José Antonio Meza", genre: "gerencia", cat: "Entrevistas", thumb: "./assets/show_conecta.webp", vid: "W0_hFCiNKkU", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKD6JXJW4whLZPg_Y6FeYqiU" },
-        { title: "Reporte Especial", host: "Heribert Gómez · José Meza", genre: "noticias", cat: "Periodismo", thumb: "./assets/show_reporte.webp", vid: "ktxF9G_d5M4", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKA-DhwdIHQyoxql2fnoB8lx" },
-        { title: "Paradigma Comunal", host: "Dr. Eliezer Mujica Chinchilla", genre: "gerencia", cat: "Comunidad", thumb: "./assets/show_paradigma.webp", vid: "KvFojnvB7J4", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKCaa6lxRDpJZzu-y3T7-V6I" },
-        { title: "Gerencia 360", host: "William Páez", genre: "gerencia", cat: "Economía", thumb: "./assets/show_gerencia.webp", vid: "99SzCBQST8I", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKDEq-1fL7c0On8I2YoYuQux" },
-        { title: "Sin Filtro", host: "William Páez", genre: "noticias", cat: "Opinión", thumb: "./assets/show_sinfiltro.webp", vid: "TBv_3pw40W0", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKDYh7L9IhaZLSmzgzA-0o66" },
-        { title: "Raíz y Folklore Llanero", host: "Talento Barinés", genre: "cultura", cat: "Cultura", thumb: "./assets/show_folklore.webp", vid: "QPxCPQFkX_8", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKCnbSKRAmNSKhUG208m7rba" },
-        { title: "Transmisiones Deportivas", host: "Deporte Barinés BTV", genre: "cultura", cat: "Deporte", thumb: "./assets/show_deportes.webp", vid: "p5JcFMVvhnQ", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKCXKI1-QMXMY3ydCn6mpc2k" }
+      // ===== BENTO GRID + FILTERED PROGRAMS =====
+      const ALL_SHOWS = [
+        { title: "Panorama Informativo", host: "William Dávila", genre: "noticias", cat: "Noticiero", thumb: "./assets/show_panorama.webp", vid: "PznvXG-OjyY", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKDXu4NWs_c70gyb-VXwui11", inBento: false },
+        { title: "Reporte Especial", host: "Heribert Gómez · José Meza", genre: "noticias", cat: "Periodismo", thumb: "./assets/show_reporte.webp", vid: "ktxF9G_d5M4", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKA-DhwdIHQyoxql2fnoB8lx", inBento: false },
+        { title: "Gerencia 360", host: "William Páez", genre: "entrevistas", cat: "Economía", thumb: "./assets/show_gerencia.webp", vid: "99SzCBQST8I", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKDEq-1fL7c0On8I2YoYuQux", inBento: false },
+        { title: "Sin Filtro", host: "William Páez", genre: "noticias", cat: "Opinión", thumb: "./assets/show_sinfiltro.webp", vid: "TBv_3pw40W0", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKDYh7L9IhaZLSmzgzA-0o66", inBento: false },
+        { title: "Paradigma Comunal", host: "Dr. Eliezer Mujica Chinchilla", genre: "entrevistas", cat: "Comunidad", thumb: "./assets/show_paradigma.webp", vid: "KvFojnvB7J4", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKCaa6lxRDpJZzu-y3T7-V6I", inBento: false },
+        { title: "Barinas Conecta", host: "José Antonio Meza", genre: "entrevistas", cat: "Entrevistas", thumb: "./assets/bento_conecta.webp", vid: "W0_hFCiNKkU", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKD6JXJW4whLZPg_Y6FeYqiU", inBento: true },
+        { title: "Raíz y Folklore Llanero", host: "Talento Barinés", genre: "cultura", cat: "Cultura", thumb: "./assets/bento_folklore.webp", vid: "QPxCPQFkX_8", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKCnbSKRAmNSKhUG208m7rba", inBento: true },
+        { title: "Deporte Barinés", host: "Deporte Barinés BTV", genre: "deportes", cat: "Deportes", thumb: "./assets/bento_deportes.webp", vid: "p5JcFMVvhnQ", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKCXKI1-QMXMY3ydCn6mpc2k", inBento: true }
       ];
 
-      const rail = document.getElementById("shows-rail");
-      const prevBtn = document.getElementById("rail-prev");
-      const nextBtn = document.getElementById("rail-next");
+      const bentoFeatured = document.getElementById("bento-featured");
+      const subgrid = document.getElementById("shows-subgrid");
 
-      function updateRailArrows() {
-        const maxScroll = Math.max(0, rail.scrollWidth - rail.clientWidth);
-        prevBtn.disabled = rail.scrollLeft <= 2;
-        nextBtn.disabled = rail.scrollLeft >= maxScroll - 2;
-      }
+      bentoFeatured.querySelectorAll(".bento-card").forEach(card => {
+        card.addEventListener("click", () => openVideo(card.dataset.vid, card.dataset.title, false, card));
+      });
 
-      function scrollRail(dir) {
-        const card = rail.querySelector(".show-card");
-        const step = card ? (card.getBoundingClientRect().width + 18) : 314;
-        const maxScroll = Math.max(0, rail.scrollWidth - rail.clientWidth);
-        const target = Math.max(0, Math.min(maxScroll, Math.round(rail.scrollLeft + dir * step)));
-        rail.scrollTo({ left: target, behavior: "smooth" });
-        setTimeout(updateRailArrows, 320);
-      }
+      function renderShows(genre) {
+        const isAll = genre === "all";
+        bentoFeatured.style.display = isAll ? "" : "none";
+        subgrid.classList.toggle("filtered-grid", !isAll);
+        const list = isAll ? ALL_SHOWS.filter(s => !s.inBento).slice(0, 4) : ALL_SHOWS.filter(s => s.genre === genre);
 
-      function renderRail(genre) {
-        const list = genre === "all" ? SHOWS : SHOWS.filter(s => s.genre === genre);
-        rail.innerHTML = list.map((s, i) => `
-          <article class="show-card">
-            <button type="button" class="show-thumb" data-vid="${s.vid}" data-title="${s.title}" aria-label="Reproducir episodio de ${s.title}">
+        subgrid.innerHTML = list.map(s => `
+          <article class="mini-show">
+            <button type="button" class="mini-thumb" data-vid="${s.vid}" data-title="${s.title}" aria-label="Reproducir ${s.title}">
               <img src="${s.thumb}" width="480" height="270" loading="lazy" alt="Portada de ${s.title}" />
-              <span class="show-play-badge" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg></span>
             </button>
-            <div class="show-body">
-              <div class="show-meta">
-                <span>${s.cat}</span>
-                <span class="show-num">0${i + 1}</span>
-              </div>
-              <h3 class="show-title">${s.title}</h3>
-              <span class="show-host">${s.host}</span>
-              <div class="show-foot">
+            <div class="mini-body">
+              <span class="mini-cat">${s.cat}</span>
+              <h3 class="mini-title">${s.title}</h3>
+              <span class="mini-host">${s.host}</span>
+              <div class="mini-foot">
                 <button type="button" data-vid="${s.vid}" data-title="${s.title}">▶ Ver episodio</button>
                 <a href="${s.playlist}" target="_blank" rel="noopener noreferrer">Playlist ↗</a>
               </div>
             </div>
           </article>
         `).join("");
-        rail.querySelectorAll("[data-vid]").forEach(btn => {
+
+        subgrid.querySelectorAll("[data-vid]").forEach(btn => {
           btn.addEventListener("click", () => openVideo(btn.dataset.vid, btn.dataset.title, false, btn));
         });
-        rail.scrollLeft = 0;
-        requestAnimationFrame(updateRailArrows);
       }
-      renderRail("all");
+      renderShows("all");
 
-      rail.addEventListener("scroll", updateRailArrows, { passive: true });
-      window.addEventListener("resize", updateRailArrows);
-      prevBtn.addEventListener("click", () => scrollRail(-1));
-      nextBtn.addEventListener("click", () => scrollRail(1));
-
-      document.querySelectorAll(".filter-tab").forEach(tab => {
+      document.querySelectorAll(".filter-pill").forEach(tab => {
         tab.addEventListener("click", () => {
-          document.querySelectorAll(".filter-tab").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
-          renderRail(tab.dataset.g);
+          document.querySelectorAll(".filter-pill").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
+          renderShows(tab.dataset.g);
+        });
+      });
+
+      // ===== PARRILLA DE HOY · HORIZONTAL TIMELINE =====
+      const SCHEDULES = {
+        hoy: [
+          { time: "18:00", name: "Reporte Especial", vid: "ktxF9G_d5M4", live: false },
+          { time: "19:00", name: "Panorama Informativo", vid: "PznvXG-OjyY", live: true },
+          { time: "20:00", name: "Barinas Conecta", vid: "W0_hFCiNKkU", live: false },
+          { time: "21:00", name: "Raíz y Folklore", vid: "QPxCPQFkX_8", live: false },
+          { time: "22:00", name: "Deporte Barinés", vid: "p5JcFMVvhnQ", live: false }
+        ],
+        lun: [
+          { time: "18:00", name: "Paradigma Comunal", vid: "KvFojnvB7J4", live: false },
+          { time: "19:00", name: "Panorama Informativo", vid: "PznvXG-OjyY", live: true },
+          { time: "20:00", name: "Gerencia 360", vid: "99SzCBQST8I", live: false },
+          { time: "21:00", name: "Sin Filtro", vid: "TBv_3pw40W0", live: false },
+          { time: "22:00", name: "Deporte Barinés", vid: "p5JcFMVvhnQ", live: false }
+        ],
+        mar: [
+          { time: "18:00", name: "Reporte Especial", vid: "ktxF9G_d5M4", live: false },
+          { time: "19:00", name: "Panorama Informativo", vid: "PznvXG-OjyY", live: true },
+          { time: "20:00", name: "Barinas Conecta", vid: "W0_hFCiNKkU", live: false },
+          { time: "21:00", name: "Gerencia 360", vid: "99SzCBQST8I", live: false },
+          { time: "22:00", name: "Raíz y Folklore", vid: "QPxCPQFkX_8", live: false }
+        ],
+        mie: [
+          { time: "18:00", name: "Paradigma Comunal", vid: "KvFojnvB7J4", live: false },
+          { time: "19:00", name: "Panorama Informativo", vid: "PznvXG-OjyY", live: true },
+          { time: "20:00", name: "Sin Filtro", vid: "TBv_3pw40W0", live: false },
+          { time: "21:00", name: "Barinas Conecta", vid: "W0_hFCiNKkU", live: false },
+          { time: "22:00", name: "Deporte Barinés", vid: "p5JcFMVvhnQ", live: false }
+        ]
+      };
+
+      const parrillaTrack = document.getElementById("parrilla-track");
+      function renderParrilla(day) {
+        const slots = SCHEDULES[day] || SCHEDULES.hoy;
+        parrillaTrack.innerHTML = slots.map(s => `
+          <div class="slot-col ${s.live ? "is-live" : ""}">
+            <div class="slot-axis">${s.time}</div>
+            <button type="button" class="slot-card" data-slot-live="${s.live}" data-vid="${s.vid}" data-title="${s.name}">
+              <span class="slot-status">${s.live ? '<span class="red-dot" aria-hidden="true"></span> EN VIVO' : s.time}</span>
+              <span class="slot-name">${s.name}</span>
+            </button>
+          </div>
+        `).join("");
+        parrillaTrack.querySelectorAll(".slot-card").forEach(card => {
+          card.addEventListener("click", () => {
+            if (card.dataset.slotLive === "true") connectLiveStream();
+            else openVideo(card.dataset.vid, card.dataset.title, false, card);
+          });
+        });
+      }
+      renderParrilla("hoy");
+
+      document.querySelectorAll(".day-tab").forEach(tab => {
+        tab.addEventListener("click", () => {
+          document.querySelectorAll(".day-tab").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
+          renderParrilla(tab.dataset.day);
         });
       });
 
@@ -751,7 +881,7 @@
       reelTrack.innerHTML = ANTONIO_CLIPS.map((c, i) => `
         <div class="reel-slide" data-play-reel="${i}" role="button" tabindex="0" aria-label="Reproducir clip: ${c.title}">
           <img src="${c.thumb}" width="270" height="480" loading="lazy" alt="${c.title}" />
-          <span class="reel-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 19 12 7 19 7 5"/></svg></span>
+          <span class="reel-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 19 12 7 19 7 5"/></svg></span>
           <div class="reel-cap"><strong>${c.title}</strong></div>
         </div>
       `).join("");
@@ -770,22 +900,17 @@
         }
       }
 
-      clipListEl.querySelectorAll(".clip-row").forEach(btn => {
-        btn.addEventListener("click", () => goReel(Number(btn.dataset.reel), false, btn));
-      });
+      clipListEl.querySelectorAll(".clip-row").forEach(btn => btn.addEventListener("click", () => goReel(Number(btn.dataset.reel), false, btn)));
       reelTrack.querySelectorAll(".reel-slide").forEach(slide => {
         slide.addEventListener("click", () => goReel(Number(slide.dataset.playReel), true, slide));
         slide.addEventListener("keydown", e => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            goReel(Number(slide.dataset.playReel), true, slide);
-          }
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goReel(Number(slide.dataset.playReel), true, slide); }
         });
       });
       document.getElementById("reel-prev").addEventListener("click", () => goReel(curReel - 1, false));
       document.getElementById("reel-next").addEventListener("click", () => goReel(curReel + 1, false));
 
-      // ===== VIDEO MODAL WITH FULL KEYBOARD FOCUS TRAP =====
+      // ===== VIDEO MODAL (FOCUS TRAP + ESCAPE) =====
       const ytModal = document.getElementById("yt-modal");
       const ytBox = document.getElementById("yt-modal-box");
       const ytWrap = document.getElementById("yt-wrap");
@@ -800,7 +925,6 @@
         ytBox.classList.toggle("vertical", !!isVertical);
         ytWrap.classList.toggle("vertical", !!isVertical);
         ytExt.href = isVertical ? `https://www.youtube.com/shorts/${vid}` : `https://www.youtube.com/watch?v=${vid}`;
-        ytExt.textContent = "Ver en YouTube ↗";
         ytWrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="${title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
         ytModal.classList.add("open");
         ytModal.setAttribute("aria-hidden", "false");
