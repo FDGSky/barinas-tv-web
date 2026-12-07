@@ -2572,6 +2572,18 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @keyframes btvDrawCircle { to { stroke-dashoffset: 0; } }
 @keyframes btvDrawTick { to { stroke-dashoffset: 0; } }
 
+/* 9. Batch 2 Reel 4 mobile precision: zero iOS Safari input auto-zoom (16px) + pointer:coarse 44px touch targets + nowrap scores */
+.match-score, .standings-table td, .vet-clock {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (max-width: 768px) {
+  .field input, .field select, .field textarea { font-size: 16px; }
+}
+@media (pointer: coarse) {
+  .filter-pill, .day-tab, .tt-mode-tab, .nat-subpill, .league-tab, .modal-close { min-height: 44px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .reel-track, .bento-card img, .dock-card img, .btn, .filter-pill, .day-tab, .tt-mode-tab, .nat-subpill { transition: none !important; }
   .match-card, .mini-show, .modal-bg.open .modal-box, .sk-box, .btv-check-circle, .btv-check-tick { animation: none !important; stroke-dashoffset: 0 !important; }
