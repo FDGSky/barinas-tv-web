@@ -88,7 +88,7 @@
     <nav class="drawer-nav" aria-label="Menú móvil">
       <a href="#en-vivo" aria-current="page">Señal y Monitor</a>
       <a href="#programas">Programas y Emisiones</a>
-      <a href="#deportes">Equipos Barineses (Deportes)</a>
+      <a href="#deportes">Resultados Deportivos (En Vivo)</a>
       <a href="#parrilla">Parrilla de Canal 09</a>
       <a href="#tiktok-clips">TikTok en Pantalla</a>
       <a href="./historia.html">Historia y Estado Barinas</a>
@@ -263,41 +263,41 @@
 
         <!-- CONTEXTUAL BRIDGE SHOWN WHEN FILTERING BY 'DEPORTES' -->
         <div id="deportes-cta-strip" class="deportes-cta-strip" hidden>
-          <p><strong>Deporte Barinés en todo el estado:</strong> Explora los clubes profesionales, selecciones y disciplinas barinesas en nuestro directorio deportivo.</p>
-          <a href="#deportes" class="btn btn-white" style="min-height:38px;padding:0 16px;font-size:13px">Ver Equipos Barineses ↓</a>
+          <p><strong>Marcadores en vivo de Primeras Divisiones:</strong> Consulta resultados actuales de Zamora FC (Liga FUTVE), LVBP, NBA y LaLiga con actualización automática.</p>
+          <a href="#deportes" class="btn btn-white" style="min-height:38px;padding:0 16px;font-size:13px">Ver Resultados en Vivo ↓</a>
         </div>
       </div>
     </section>
 
-    <!-- DEPORTE BARINÉS · EQUIPOS DEL ESTADO EN DISTINTOS DEPORTES -->
+    <!-- DEPORTE BARINÉS · RESULTADOS EN VIVO DE PRIMERAS DIVISIONES (ACTUALIZACIÓN AUTOMÁTICA) -->
     <section class="sec" id="deportes">
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <h2 class="sec-title">Equipos Barineses · Deporte del Estado</h2>
-            <p class="sec-sub">Clubes profesionales, selecciones estadales y disciplinas locales que siguen las cámaras de Deporte Barinés.</p>
+            <h2 class="sec-title">Deporte Barinés · Resultados en Vivo</h2>
+            <p class="sec-sub">Marcadores actuales y tablas de posiciones de primeras divisiones en tiempo real — actualización automática.</p>
           </div>
-          <button type="button" id="deportes-show-btn" class="btn btn-glass">▶ Ver Deporte Barinés</button>
+          <div class="sports-head-actions">
+            <button type="button" id="sports-refresh-btn" class="btn btn-glass" style="min-height:40px;padding:0 16px;font-size:13px">↻ Actualizar</button>
+            <button type="button" id="deportes-show-btn" class="btn btn-glass" style="min-height:40px;padding:0 16px;font-size:13px">▶ Ver Deporte Barinés</button>
+          </div>
         </div>
 
-        <div class="teams-toolbar">
-          <div class="filter-pills" role="tablist" aria-label="Filtrar equipos barineses por disciplina deportiva">
-            <button type="button" class="filter-pill team-filter" data-sport="all" role="tab" aria-selected="true">Todos</button>
-            <button type="button" class="filter-pill team-filter" data-sport="futbol" role="tab" aria-selected="false">Fútbol</button>
-            <button type="button" class="filter-pill team-filter" data-sport="beisbol" role="tab" aria-selected="false">Béisbol</button>
-            <button type="button" class="filter-pill team-filter" data-sport="voleibol" role="tab" aria-selected="false">Voleibol</button>
-            <button type="button" class="filter-pill team-filter" data-sport="futsal" role="tab" aria-selected="false">Futsal</button>
-            <button type="button" class="filter-pill team-filter" data-sport="baloncesto" role="tab" aria-selected="false">Baloncesto</button>
-            <button type="button" class="filter-pill team-filter" data-sport="polideportivo" role="tab" aria-selected="false">Polideportivo</button>
+        <div class="sports-toolbar">
+          <div class="filter-pills" role="tablist" aria-label="Seleccionar liga de primera división">
+            <button type="button" class="filter-pill league-tab" data-league="futve" role="tab" aria-selected="true">Zamora FC · Liga FUTVE</button>
+            <button type="button" class="filter-pill league-tab" data-league="lvbp" role="tab" aria-selected="false">Béisbol · LVBP</button>
+            <button type="button" class="filter-pill league-tab" data-league="nba" role="tab" aria-selected="false">Baloncesto · NBA</button>
+            <button type="button" class="filter-pill league-tab" data-league="laliga" role="tab" aria-selected="false">Fútbol · LaLiga</button>
           </div>
-          <span class="teams-count" id="teams-count">8 equipos y disciplinas</span>
+          <span class="sports-sync-meta" id="sports-sync-meta">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span id="sports-sync-txt">Cargando resultados actuales…</span>
+          </span>
         </div>
 
-        <div id="teams-grid" class="teams-grid" aria-live="polite"></div>
-
-        <div class="teams-foot">
-          <span><strong>¿Tu club o academia deportiva compite en Barinas?</strong> Envíanos tus torneos, resultados y convocatorias para cobertura en Deporte Barinés.</span>
-          <a href="./anunciate.html" class="inline-link" style="font-size:13.5px">Contactar a Barinas TV →</a>
+        <div id="sports-board" aria-live="polite">
+          <div class="sports-loading">Consultando resultados oficiales en tiempo real…</div>
         </div>
       </div>
     </section>
@@ -349,7 +349,7 @@
                   <img src="./assets/tt_avatar.webp" width="48" height="48" loading="lazy" alt="José Antonio Meza — Barinas TV" />
                   <div>
                     <strong>José Antonio Meza</strong>
-                    <span>@antoniomezabarinastv · 46.9K seguidores en TikTok</span>
+                    <span id="tt-creator-meta">@antoniomezabarinastv · 46.9K seguidores en TikTok</span>
                   </div>
                 </div>
                 <span class="tt-badge-pill">
@@ -587,7 +587,7 @@
           <ul class="f-ul">
             <li><a href="./index.html#en-vivo">Señal y Monitor</a></li>
             <li><a href="./index.html#programas">Programas y Emisiones</a></li>
-            <li><a href="./index.html#deportes">Equipos Barineses</a></li>
+            <li><a href="./index.html#deportes">Resultados Deportivos</a></li>
             <li><a href="./index.html#parrilla">Parrilla de Canal 09</a></li>
             <li><a href="./index.html#tiktok-clips">TikTok en Pantalla</a></li>
             <li><a href="./historia.html">Historia y Estado Barinas</a></li>
@@ -942,122 +942,392 @@
         });
       });
 
-      // ===== DEPORTE BARINÉS · EQUIPOS DEL ESTADO POR DISCIPLINA =====
-      const BARINAS_TEAMS = [
-        {
-          name: "Zamora Fútbol Club",
-          sigla: "ZFC",
-          crest: "crest-futbol",
-          sport: "futbol",
-          discipline: "Fútbol",
-          league: "Liga FUTVE (Primera División) · 4× Campeón",
-          desc: "La Furia Llanera, emblema histórico del fútbol barinés junto a su filial Zamora FC B (Liga FUTVE 2) y Zamora FC Femenino.",
-          venue: "Estadio Agustín Tovar «La Carolina» · Barinas"
-        },
-        {
-          name: "Club Atlético Barinas",
-          sigla: "CAB",
-          crest: "crest-futbol-alt",
-          sport: "futbol",
-          discipline: "Fútbol",
-          league: "Liga FUTVE 2 · Copa Venezuela",
-          desc: "Heredero de la plaza de Inter de Barinas / Hermanos Colmenárez, protagonista del duelo regional barinés en torneos FVF.",
-          venue: "Estadio Agustín Tovar «La Carolina» · Barinas"
-        },
-        {
-          name: "Petroleros de Barinas",
-          sigla: "PB",
-          crest: "crest-beisbol",
-          sport: "beisbol",
-          discipline: "Béisbol",
-          league: "Liga Nacional Bolivariana · 2 Títulos y FEVEBEISBOL",
-          desc: "Referente del béisbol barinés junto a las selecciones menores, juveniles y femeninas de la Asociación de Béisbol de Barinas.",
-          venue: "Estadio Cuatricentenario · Av. Rómulo Gallegos"
-        },
-        {
-          name: "Varyná Voleibol Club",
-          sigla: "VVC",
-          crest: "crest-voleibol",
-          sport: "voleibol",
-          discipline: "Voleibol",
-          league: "Liga Venezolana de Voleibol · Miembro Fundador",
-          desc: "Club profesional nacido en 2011 en Barinas —televisado en pantalla regional por Barinas TV— y base del voleibol de sala y playa.",
-          venue: "Domo Bolivariano 5 de Julio · Ciudad Deportiva"
-        },
-        {
-          name: "Real Barinas FSC",
-          sigla: "RB",
-          crest: "crest-futsal",
-          sport: "futsal",
-          discipline: "Futsal",
-          league: "Liga Venezolana de Fútbol Sala · Selecciones Barinas",
-          desc: "Representante barinés del fútbol sala nacional junto a las selecciones estadales menores y juveniles del estado.",
-          venue: "Gimnasio Futsal IRDEB · Domo 5 de Julio"
-        },
-        {
-          name: "Baloncesto de Barinas",
-          sigla: "FVB",
-          crest: "crest-baloncesto",
-          sport: "baloncesto",
-          discipline: "Baloncesto",
-          league: "Campeonatos Nacionales FVB · Categorías U16 y Juvenil",
-          desc: "Selecciones masculina y femenina del estado respaldadas por escuelas formativas barinesas como Team O'Leary y clubes locales.",
-          venue: "Domo Bolivariano 5 de Julio · IRDEB Barinas"
-        },
-        {
-          name: "Delegación Estadal IRDEB",
-          sigla: "IRDEB",
-          crest: "crest-poli",
-          sport: "polideportivo",
-          discipline: "Polideportivo",
-          league: "Juegos Deportivos Nacionales · Acuáticos y Atletismo",
-          desc: "Atletas barineses de polo acuático, natación, atletismo, lucha, ciclismo y pesas que representan al estado a nivel nacional.",
-          venue: "Ciudad Deportiva Gran Mariscal de Ayacucho"
-        },
-        {
-          name: "Circuito Pádel Barinas",
-          sigla: "PADEL",
-          crest: "crest-padel",
-          sport: "polideportivo",
-          discipline: "Polideportivo",
-          league: "Torneos Regionales y Ligas Locales de Raqueta",
-          desc: "Disciplina en pleno crecimiento en la capital llanera con torneos por categorías, escuelas activas y cobertura en Deporte Barinés.",
-          venue: "Alto Barinas · Pádel Sport Barinas y clubes locales"
-        }
-      ];
+      // ===== DEPORTE BARINÉS · RESULTADOS EN VIVO DE PRIMERAS DIVISIONES (SAME-ORIGIN AUTO-SYNC + LIVE LVBP) =====
+      const sportsBoardEl = document.getElementById("sports-board");
+      const sportsSyncTxt = document.getElementById("sports-sync-txt");
+      const sportsRefreshBtn = document.getElementById("sports-refresh-btn");
+      let activeLeague = "futve";
+      let sportsFeedData = null;
+      let liveLvbpCache = null;
 
-      const teamsGridEl = document.getElementById("teams-grid");
-      const teamsCountEl = document.getElementById("teams-count");
-      const pinIcon = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>';
+      const LVBP_SIGILS = {
+        "Leones": { code: "LEO", bg: "linear-gradient(135deg,#B45309,#1C1917)" },
+        "Navegantes": { code: "MAG", bg: "linear-gradient(135deg,#1D4ED8,#0F172A)" },
+        "Cardenales": { code: "LAR", bg: "linear-gradient(135deg,#B91C1C,#1F1114)" },
+        "Tigres": { code: "ARA", bg: "linear-gradient(135deg,#1E3A8A,#991B1B)" },
+        "Tiburones": { code: "LAG", bg: "linear-gradient(135deg,#0369A1,#B91C1C)" },
+        "Caribes": { code: "ANZ", bg: "linear-gradient(135deg,#C2410C,#1E293B)" },
+        "Aguilas": { code: "ZUL", bg: "linear-gradient(135deg,#EA580C,#18181B)" },
+        "Águilas": { code: "ZUL", bg: "linear-gradient(135deg,#EA580C,#18181B)" },
+        "Bravos": { code: "MAR", bg: "linear-gradient(135deg,#0284C7,#CA8A04)" }
+      };
 
-      function renderTeams(sport) {
-        const list = sport === "all" ? BARINAS_TEAMS : BARINAS_TEAMS.filter(t => t.sport === sport);
-        teamsCountEl.textContent = list.length === 1
-          ? "1 equipo / disciplina"
-          : `${list.length} equipos y disciplinas`;
-
-        teamsGridEl.innerHTML = list.map(t => `
-          <article class="team-card">
-            <div class="team-top">
-              <span class="team-crest ${t.crest}" aria-hidden="true">${t.sigla}</span>
-              <span class="team-discipline">${t.discipline}</span>
-            </div>
-            <h3 class="team-name">${t.name}</h3>
-            <span class="team-league">${t.league}</span>
-            <p class="team-desc">${t.desc}</p>
-            <div class="team-venue">${pinIcon}<span>${t.venue}</span></div>
-          </article>
-        `).join("");
+      function lvbpSigil(teamName) {
+        const key = Object.keys(LVBP_SIGILS).find(k => (teamName || "").includes(k));
+        const cfg = LVBP_SIGILS[key] || { code: (teamName || "LV").slice(0, 3).toUpperCase(), bg: "#1E2028" };
+        return `<span class="match-sigil" style="background:${cfg.bg}" aria-hidden="true">${cfg.code}</span>`;
       }
-      renderTeams("all");
 
-      document.querySelectorAll("#deportes .team-filter").forEach(tab => {
+      function normLvbpName(name) {
+        return String(name || "").replace("Aguilas", "Águilas").replace("Anzoategui", "Anzoátegui");
+      }
+
+      function esc(str) {
+        return String(str == null ? "" : str).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
+      }
+
+      function fmtDateEs(iso) {
+        try {
+          return new Intl.DateTimeFormat("es-VE", { timeZone: "America/Caracas", day: "2-digit", month: "short" }).format(new Date(iso));
+        } catch (_) { return (iso || "").slice(0, 10); }
+      }
+
+      function fmtTimeVet(iso) {
+        try {
+          return new Intl.DateTimeFormat("es-VE", { timeZone: "America/Caracas", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date(iso)) + " VET";
+        } catch (_) { return ""; }
+      }
+
+      function fmtSyncVet(iso) {
+        try {
+          const d = iso ? new Date(iso) : new Date();
+          return new Intl.DateTimeFormat("es-VE", {
+            timeZone: "America/Caracas", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit", hour12: false
+          }).format(d) + " VET";
+        } catch (_) { return "VET"; }
+      }
+
+      async function fetchJson(url) {
+        const ctrl = new AbortController();
+        const t = setTimeout(() => ctrl.abort(), 9000);
+        try {
+          const r = await fetch(url, { signal: ctrl.signal });
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return await r.json();
+        } finally { clearTimeout(t); }
+      }
+
+      function renderStoredMatchCard(m) {
+        const isLive = m.state === "in";
+        const isPre = m.state === "pre";
+        const badgeCls = isLive ? "is-live" : (isPre ? "is-upcoming" : "");
+        let badgeTxt = m.detail || "Final";
+        if (isLive) badgeTxt = "● " + badgeTxt;
+        else if (isPre) badgeTxt = fmtTimeVet(m.date) || badgeTxt;
+
+        const hScore = isPre ? "—" : (m.home && m.home.score != null ? String(m.home.score) : "—");
+        const aScore = isPre ? "—" : (m.away && m.away.score != null ? String(m.away.score) : "—");
+        const hNum = Number(hScore), aNum = Number(aScore);
+        const hWin = !isPre && !Number.isNaN(hNum) && !Number.isNaN(aNum) && hNum > aNum;
+        const aWin = !isPre && !Number.isNaN(hNum) && !Number.isNaN(aNum) && aNum > hNum;
+
+        function teamRow(side, score, win) {
+          const abbr = (side.abbr || side.name || "CL").slice(0, 3).toUpperCase();
+          const crestHtml = side.logo
+            ? `<img class="match-crest" src="${esc(side.logo)}" width="24" height="24" loading="lazy" alt="${esc(side.name)}" onerror="this.style.display='none'" />`
+            : `<span class="match-sigil" style="background:#1F212B" aria-hidden="true">${esc(abbr)}</span>`;
+          return `
+            <div class="match-row ${win ? "is-winner" : ""}">
+              <div class="match-team-id">${crestHtml}<span class="match-team-name">${esc(side.name)}</span></div>
+              <span class="match-score">${esc(score)}</span>
+            </div>
+          `;
+        }
+
+        return `
+          <article class="match-card ${m.isBarinas ? "is-barinas" : ""}">
+            <div class="match-head">
+              <span>${esc(m.label)} · ${esc(fmtDateEs(m.date))}</span>
+              <span class="match-badge ${badgeCls}">${esc(badgeTxt)}</span>
+            </div>
+            <div class="match-teams">
+              ${teamRow(m.home, hScore, hWin)}
+              ${teamRow(m.away, aScore, aWin)}
+            </div>
+          </article>
+        `;
+      }
+
+      function buildFutveHtml(futve) {
+        if (!futve) return '<div class="sports-loading">Resultados de Liga FUTVE en actualización.</div>';
+        const sp = futve.spotlight || {};
+        const cards = (futve.matches || []).map(renderStoredMatchCard).join("");
+        const standHtml = (futve.standings || []).map(grp => `
+          <div class="standings-group-title">${esc(grp.name)}</div>
+          <table class="standings-table">
+            <thead><tr><th>#</th><th>Club</th><th class="num">PJ</th><th class="num">DG</th><th class="num">PTS</th></tr></thead>
+            <tbody>
+              ${(grp.rows || []).map((r, i) => {
+                const isZ = String(r.id) === "6763";
+                return `<tr class="${isZ ? "is-barinas-row" : (i === 0 ? "is-top" : "")}">
+                  <td>${esc(r.rank)}</td>
+                  <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
+                  <td class="num">${esc(r.pj)}</td>
+                  <td class="num">${esc(r.dg)}</td>
+                  <td class="num"><strong>${esc(r.pts)}</strong></td>
+                </tr>`;
+              }).join("")}
+            </tbody>
+          </table>
+        `).join("");
+
+        return `
+          <div class="club-spotlight">
+            <div class="club-spot-id">
+              <img class="club-spot-crest" src="${esc(sp.logo || "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png")}" width="48" height="48" alt="Escudo oficial de Zamora FC" onerror="this.style.display='none'" />
+              <div>
+                <h3>${esc(sp.name || "Zamora FC · Barinas")}</h3>
+                <p>${esc(sp.subtitle || "Club activo de Barinas en la Primera División de Venezuela (Liga FUTVE) · Estadio La Carolina")}</p>
+              </div>
+            </div>
+            <div class="club-spot-stats">
+              <span class="spot-chip"><strong>Posición:</strong> ${esc(sp.standing || "Primera División")}</span>
+              <span class="spot-chip"><strong>Balance reciente:</strong> ${esc(sp.record || "2026")}</span>
+            </div>
+          </div>
+          <div class="sports-split">
+            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos recientes disponibles.</div>'}</div>
+            <aside class="standings-panel">
+              <h3>Liga FUTVE <span>Posiciones</span></h3>
+              ${standHtml || '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla en actualización entre jornadas.</p>'}
+            </aside>
+          </div>
+        `;
+      }
+
+      function buildLvbpHtml(lvbp) {
+        if (!lvbp) return '<div class="sports-loading">Resultados de LVBP en actualización.</div>';
+        const cardsHtml = (lvbp.games || []).map(g => {
+          const isLive = g.state === "in";
+          const isPre = g.state === "pre";
+          const badgeCls = isLive ? "is-live" : (isPre ? "is-upcoming" : "");
+          const badgeTxt = isLive ? ("● " + (g.detail || "En Vivo")) : (isPre ? (fmtTimeVet(g.date) || "Programado") : (g.detail || "Final"));
+          const aScore = isPre ? "—" : g.away.score;
+          const hScore = isPre ? "—" : g.home.score;
+          const aWin = !isPre && Number(aScore) > Number(hScore);
+          const hWin = !isPre && Number(hScore) > Number(aScore);
+
+          return `
+            <article class="match-card">
+              <div class="match-head">
+                <span>LVBP · ${esc(fmtDateEs(g.date))}</span>
+                <span class="match-badge ${badgeCls}">${esc(badgeTxt)}</span>
+              </div>
+              <div class="match-teams">
+                <div class="match-row ${aWin ? "is-winner" : ""}">
+                  <div class="match-team-id">${lvbpSigil(g.away.name)}<span class="match-team-name">${esc(g.away.name)}</span></div>
+                  <span class="match-score">${esc(aScore)}</span>
+                </div>
+                <div class="match-row ${hWin ? "is-winner" : ""}">
+                  <div class="match-team-id">${lvbpSigil(g.home.name)}<span class="match-team-name">${esc(g.home.name)}</span></div>
+                  <span class="match-score">${esc(hScore)}</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        const recs = lvbp.standings || [];
+        const standHtml = recs.length ? `
+          <table class="standings-table">
+            <thead><tr><th>#</th><th>Equipo</th><th class="num">G</th><th class="num">P</th><th class="num">AVE</th><th class="num">DIF</th></tr></thead>
+            <tbody>
+              ${recs.map((tr, i) => `
+                <tr class="${i < 4 ? "is-top" : ""}">
+                  <td>${esc(tr.rank)}</td>
+                  <td><div class="st-team-cell">${lvbpSigil(tr.name)}<span>${esc(tr.name)}</span></div></td>
+                  <td class="num">${esc(tr.w)}</td>
+                  <td class="num">${esc(tr.l)}</td>
+                  <td class="num">${esc(tr.pct)}</td>
+                  <td class="num">${esc(tr.gb)}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        ` : '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla LVBP disponible durante la temporada oficial.</p>';
+
+        return `
+          <div class="sports-split">
+            <div class="scores-grid">${cardsHtml || '<div class="sports-loading">No hay juegos programados en los últimos días de LVBP.</div>'}</div>
+            <aside class="standings-panel">
+              <h3>Tabla LVBP <span>${esc(lvbp.season || "Temporada Actual")}</span></h3>
+              ${standHtml}
+            </aside>
+          </div>
+        `;
+      }
+
+      async function fetchLiveLvbp() {
+        const now = new Date();
+        const fmtIso = d => d.toISOString().slice(0, 10);
+        const start = new Date(now.getTime() - 2 * 86400000);
+        const end = new Date(now.getTime() + 1 * 86400000);
+        const season = now.getUTCMonth() >= 8 ? now.getUTCFullYear() : now.getUTCFullYear() - 1;
+        const [sched, stand] = await Promise.all([
+          fetchJson(`https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=135&startDate=${fmtIso(start)}&endDate=${fmtIso(end)}&hydrate=team,linescore`),
+          fetchJson(`https://statsapi.mlb.com/api/v1/standings?leagueId=135&season=${season}&standingsTypes=regularSeason`).catch(() => ({ records: [] }))
+        ]);
+        const liveG = [], finalG = [], preG = [];
+        (sched.dates || []).forEach(dt => (dt.games || []).forEach(g => {
+          const stCode = (g.status && g.status.abstractGameState) || "Final";
+          const ls = g.linescore || {};
+          const item = {
+            date: g.gameDate || dt.date,
+            state: stCode === "Live" ? "in" : (stCode === "Preview" ? "pre" : "post"),
+            detail: stCode === "Live"
+              ? `${ls.inningHalf === "Bottom" ? "Baja" : "Alta"} ${ls.currentInningOrdinal || ""}`.trim()
+              : (stCode === "Preview" ? "Programado" : "Final"),
+            away: { name: normLvbpName(g.teams.away.team.name), score: stCode === "Preview" ? "—" : String(g.teams.away.score != null ? g.teams.away.score : "0") },
+            home: { name: normLvbpName(g.teams.home.team.name), score: stCode === "Preview" ? "—" : String(g.teams.home.score != null ? g.teams.home.score : "0") }
+          };
+          if (item.state === "in") liveG.push(item);
+          else if (item.state === "post") finalG.push(item);
+          else preG.push(item);
+        }));
+        finalG.reverse();
+        const recs = (stand.records && stand.records[0] && stand.records[0].teamRecords) || [];
+        return {
+          season: `${season}-${String(season + 1).slice(-2)}`,
+          games: liveG.concat(finalG.slice(0, 6), preG.slice(0, 2)).slice(0, 8),
+          standings: recs.map((tr, i) => ({
+            rank: tr.leagueRank || (i + 1),
+            name: normLvbpName(tr.team.name),
+            w: tr.wins,
+            l: tr.losses,
+            pct: tr.winningPercentage,
+            gb: tr.leagueGamesBack || tr.gamesBack || "-"
+          }))
+        };
+      }
+
+      function buildNbaHtml(nba) {
+        if (!nba) return '<div class="sports-loading">Resultados NBA en actualización.</div>';
+        const cards = (nba.matches || []).map(renderStoredMatchCard).join("");
+        const groups = nba.standings || [];
+        if (!groups.length) {
+          return `<div class="scores-grid scores-grid-3">${cards || '<div class="sports-loading">Sin partidos NBA hoy.</div>'}</div>`;
+        }
+        const standHtml = groups.map(grp => `
+          <div class="standings-group-title">${esc(grp.name)}</div>
+          <table class="standings-table">
+            <thead><tr><th>#</th><th>Equipo</th><th class="num">G</th><th class="num">P</th><th class="num">PCT</th></tr></thead>
+            <tbody>
+              ${(grp.rows || []).map((r, i) => `
+                <tr class="${i === 0 ? "is-top" : ""}">
+                  <td>${esc(r.rank)}</td>
+                  <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
+                  <td class="num">${esc(r.w)}</td>
+                  <td class="num">${esc(r.l)}</td>
+                  <td class="num"><strong>${esc(r.pct)}</strong></td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        `).join("");
+        return `
+          <div class="sports-split">
+            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos NBA activos hoy.</div>'}</div>
+            <aside class="standings-panel">
+              <h3>Top 5 NBA <span>Conferencias</span></h3>
+              ${standHtml}
+            </aside>
+          </div>
+        `;
+      }
+
+      function buildLaLigaHtml(ll) {
+        if (!ll) return '<div class="sports-loading">Resultados LaLiga en actualización.</div>';
+        const cards = (ll.matches || []).map(renderStoredMatchCard).join("");
+        const rows = ll.standings || [];
+        if (!rows.length) {
+          return `<div class="scores-grid scores-grid-3">${cards || '<div class="sports-loading">Sin partidos LaLiga hoy.</div>'}</div>`;
+        }
+        const standHtml = `
+          <table class="standings-table">
+            <thead><tr><th>#</th><th>Club</th><th class="num">PJ</th><th class="num">DG</th><th class="num">PTS</th></tr></thead>
+            <tbody>
+              ${rows.map((r, i) => `
+                <tr class="${i < 4 ? "is-top" : ""}">
+                  <td>${esc(r.rank)}</td>
+                  <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
+                  <td class="num">${esc(r.pj)}</td>
+                  <td class="num">${esc(r.dg)}</td>
+                  <td class="num"><strong>${esc(r.pts)}</strong></td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        `;
+        return `
+          <div class="sports-split">
+            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos de LaLiga en esta jornada.</div>'}</div>
+            <aside class="standings-panel">
+              <h3>LaLiga <span>Top 8</span></h3>
+              ${standHtml}
+            </aside>
+          </div>
+        `;
+      }
+
+      async function ensureSportsFeed(forceRefresh) {
+        if (sportsFeedData && !forceRefresh) return sportsFeedData;
+        const bust = forceRefresh ? Date.now() : Math.floor(Date.now() / 600000);
+        sportsFeedData = await fetchJson(`./assets/data/deportes.json?v=${bust}`);
+        return sportsFeedData;
+      }
+
+      async function renderSportsLeague(leagueKey, forceRefresh) {
+        activeLeague = leagueKey;
+        sportsSyncTxt.textContent = "Actualizando marcadores…";
+        try {
+          const feed = await ensureSportsFeed(forceRefresh);
+          if (activeLeague !== leagueKey) return;
+          const syncStamp = fmtSyncVet(feed.updatedAt);
+
+          if (leagueKey === "futve") {
+            sportsBoardEl.innerHTML = buildFutveHtml(feed.futve);
+            sportsSyncTxt.textContent = `Liga FUTVE · Sincronizado ${syncStamp}`;
+          } else if (leagueKey === "lvbp") {
+            const initialLvbp = (!forceRefresh && liveLvbpCache) ? liveLvbpCache : feed.lvbp;
+            sportsBoardEl.innerHTML = buildLvbpHtml(initialLvbp);
+            sportsSyncTxt.textContent = liveLvbpCache && !forceRefresh
+              ? `LVBP · En vivo ${fmtSyncVet()}`
+              : `LVBP · Sincronizado ${syncStamp}`;
+            if (forceRefresh || !liveLvbpCache) {
+              fetchLiveLvbp().then(liveData => {
+                liveLvbpCache = liveData;
+                if (activeLeague === "lvbp") {
+                  sportsBoardEl.innerHTML = buildLvbpHtml(liveData);
+                  sportsSyncTxt.textContent = `LVBP · En vivo ${fmtSyncVet()}`;
+                }
+              }).catch(() => {});
+            }
+          } else if (leagueKey === "nba") {
+            sportsBoardEl.innerHTML = buildNbaHtml(feed.nba);
+            sportsSyncTxt.textContent = `NBA · Sincronizado ${syncStamp}`;
+          } else {
+            sportsBoardEl.innerHTML = buildLaLigaHtml(feed.laliga);
+            sportsSyncTxt.textContent = `LaLiga · Sincronizado ${syncStamp}`;
+          }
+        } catch (_) {
+          if (activeLeague === leagueKey) {
+            sportsSyncTxt.textContent = "Sin conexión al marcador";
+            sportsBoardEl.innerHTML = '<div class="sports-loading">No se pudo cargar el marcador deportivo en este instante. Pulsa <strong>↻ Actualizar</strong> para reintentar.</div>';
+          }
+        }
+      }
+
+      renderSportsLeague("futve", false);
+
+      document.querySelectorAll("#deportes .league-tab").forEach(tab => {
         tab.addEventListener("click", () => {
-          document.querySelectorAll("#deportes .team-filter").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
-          renderTeams(tab.dataset.sport);
+          document.querySelectorAll("#deportes .league-tab").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
+          renderSportsLeague(tab.dataset.league, false);
         });
       });
-
+      if (sportsRefreshBtn) {
+        sportsRefreshBtn.addEventListener("click", () => renderSportsLeague(activeLeague, true));
+      }
       const depShowBtn = document.getElementById("deportes-show-btn");
       if (depShowBtn) {
         depShowBtn.addEventListener("click", () => openVideo("p5JcFMVvhnQ", "Deporte Barinés", false, depShowBtn));
@@ -1156,37 +1426,37 @@
         });
       });
 
-      // ===== TIKTOK DIRECTO EN PANTALLA · @antoniomezabarinastv (ZERO YOUTUBE SHORTS) =====
-      const ANTONIO_TIKTOKS = [
+      // ===== TIKTOK DIRECTO EN PANTALLA · @antoniomezabarinastv (AUTO-SYNC VIA assets/data/tiktok.json + LIVE WALL) =====
+      let ANTONIO_TIKTOKS = [
         {
-          title: "El Barco Restobar en Barinas · Recorrido gastronómico",
-          meta: "TikTok · @antoniomezabarinastv · 10.6K vistas",
+          title: "CARNE Y CERDO EN $30 a BCV EL KILO · Barinas El Barco",
+          meta: "TikTok · @antoniomezabarinastv · 4.2K vistas",
           thumb: "./assets/tt_clip_1.webp",
+          id: "7716274421542980884"
+        },
+        {
+          title: "El Barco Restobar en Barinas · Comida y ambiente",
+          meta: "TikTok · @antoniomezabarinastv · 10.6K vistas",
+          thumb: "./assets/tt_clip_2.webp",
           id: "7715967224606887188"
         },
         {
           title: "DriftZero Studio frente al C.C. Cima en Barinas",
-          meta: "TikTok · @antoniomezabarinastv · Comercio local",
-          thumb: "./assets/tt_clip_2.webp",
+          meta: "TikTok · @antoniomezabarinastv · 1.5K vistas",
+          thumb: "./assets/tt_clip_3.webp",
           id: "7715894752406703381"
         },
         {
           title: "Kamilos Grill · Promoción gastronómica en Barinas",
           meta: "TikTok · @antoniomezabarinastv · 9.5K vistas",
-          thumb: "./assets/tt_clip_3.webp",
+          thumb: "./assets/tt_clip_4.webp",
           id: "7715562274160676116"
         },
         {
-          title: "Jornada solidaria con transportista barinés",
-          meta: "TikTok · @antoniomezabarinastv · Apoyo comunitario",
-          thumb: "./assets/tt_clip_4.webp",
-          id: "7715115809604963590"
-        },
-        {
-          title: "De aprendiz a líder: Gerente de BancaAmiga Barinas",
-          meta: "TikTok Destacado · @antoniomezabarinastv · 354.8K vistas",
+          title: "Gallina y productos en Alto Barinas Sur · Rico Pollo",
+          meta: "TikTok · @antoniomezabarinastv · 1.6K vistas",
           thumb: "./assets/tt_clip_5.webp",
-          id: "7585211066825608504"
+          id: "7715220519858998549"
         }
       ];
 
@@ -1203,28 +1473,6 @@
       let isTikTokPlaying = false;
       let creatorEmbedLoaded = false;
 
-      clipListEl.innerHTML = ANTONIO_TIKTOKS.map((c, i) => `
-        <button type="button" class="clip-row" data-reel="${i}" role="tab" aria-selected="${i === 0 ? "true" : "false"}">
-          <span class="clip-n">0${i + 1}</span>
-          <span class="clip-info"><strong>${c.title}</strong><span>${c.meta}</span></span>
-          <span class="clip-cta">TikTok ▶</span>
-        </button>
-      `).join("");
-
-      reelTrack.innerHTML = ANTONIO_TIKTOKS.map((c, i) => `
-        <div class="reel-slide" data-play-reel="${i}" role="button" tabindex="0" aria-label="Reproducir TikTok en pantalla: ${c.title}">
-          <img src="${c.thumb}" width="450" height="800" loading="lazy" alt="${c.title}" />
-          <div class="reel-top-badge">
-            <span class="reel-tt-chip">♪ TikTok · @antoniomezabarinastv</span>
-          </div>
-          <span class="reel-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 19 12 7 19 7 5"/></svg></span>
-          <div class="reel-cap">
-            <strong>${c.title}</strong>
-            <small>Pulsa para reproducir TikTok aquí</small>
-          </div>
-        </div>
-      `).join("");
-
       function stopTikTokPlayer() {
         isTikTokPlaying = false;
         reelPlayerLayer.classList.remove("active");
@@ -1235,7 +1483,7 @@
       function mountTikTokInScreen(idx) {
         const c = ANTONIO_TIKTOKS[idx];
         isTikTokPlaying = true;
-        reelPlayerLayer.innerHTML = `<iframe src="https://www.tiktok.com/player/v1/${c.id}?embed_from=oembed&music_info=1&description=1&autoplay=1&rel=0" title="TikTok de @antoniomezabarinastv: ${c.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+        reelPlayerLayer.innerHTML = `<iframe src="https://www.tiktok.com/player/v1/${esc(c.id)}?embed_from=oembed&music_info=1&description=1&autoplay=1&rel=0" title="TikTok de @antoniomezabarinastv: ${esc(c.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
         reelPlayerLayer.classList.add("active");
         reelStopBtn.hidden = false;
       }
@@ -1244,7 +1492,7 @@
         const next = (idx + ANTONIO_TIKTOKS.length) % ANTONIO_TIKTOKS.length;
         curReel = next;
         const c = ANTONIO_TIKTOKS[next];
-        reelTrack.style.transform = `translateX(-${next * 20}%)`;
+        reelTrack.style.transform = `translateX(-${next * (100 / ANTONIO_TIKTOKS.length)}%)`;
         reelCounter.textContent = `0${next + 1} / 0${ANTONIO_TIKTOKS.length}`;
         reelDirectLink.href = `https://www.tiktok.com/@antoniomezabarinastv/video/${c.id}`;
         clipListEl.querySelectorAll(".clip-row").forEach((btn, i) => {
@@ -1255,19 +1503,62 @@
         }
       }
 
-      clipListEl.querySelectorAll(".clip-row").forEach(btn => {
-        btn.addEventListener("click", () => {
-          const targetIdx = Number(btn.dataset.reel);
-          const alreadySelected = targetIdx === curReel;
-          goReel(targetIdx, alreadySelected || isTikTokPlaying);
+      function renderTikTokList() {
+        reelTrack.style.width = `${ANTONIO_TIKTOKS.length * 100}%`;
+        clipListEl.innerHTML = ANTONIO_TIKTOKS.map((c, i) => `
+          <button type="button" class="clip-row" data-reel="${i}" role="tab" aria-selected="${i === 0 ? "true" : "false"}">
+            <span class="clip-n">0${i + 1}</span>
+            <span class="clip-info"><strong>${esc(c.title)}</strong><span>${esc(c.meta)}</span></span>
+            <span class="clip-cta">TikTok ▶</span>
+          </button>
+        `).join("");
+
+        reelTrack.innerHTML = ANTONIO_TIKTOKS.map((c, i) => `
+          <div class="reel-slide" style="width:${100 / ANTONIO_TIKTOKS.length}%" data-play-reel="${i}" role="button" tabindex="0" aria-label="Reproducir TikTok en pantalla: ${esc(c.title)}">
+            <img src="${esc(c.thumb)}" width="450" height="800" decoding="async" alt="${esc(c.title)}" />
+            <div class="reel-top-badge">
+              <span class="reel-tt-chip">♪ TikTok · @antoniomezabarinastv</span>
+            </div>
+            <span class="reel-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 19 12 7 19 7 5"/></svg></span>
+            <div class="reel-cap">
+              <strong>${esc(c.title)}</strong>
+              <small>Pulsa para reproducir TikTok aquí</small>
+            </div>
+          </div>
+        `).join("");
+
+        clipListEl.querySelectorAll(".clip-row").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const targetIdx = Number(btn.dataset.reel);
+            const alreadySelected = targetIdx === curReel;
+            goReel(targetIdx, alreadySelected || isTikTokPlaying);
+          });
         });
-      });
-      reelTrack.querySelectorAll(".reel-slide").forEach(slide => {
-        slide.addEventListener("click", () => goReel(Number(slide.dataset.playReel), true));
-        slide.addEventListener("keydown", e => {
-          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goReel(Number(slide.dataset.playReel), true); }
+        reelTrack.querySelectorAll(".reel-slide").forEach(slide => {
+          slide.addEventListener("click", () => goReel(Number(slide.dataset.playReel), true));
+          slide.addEventListener("keydown", e => {
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goReel(Number(slide.dataset.playReel), true); }
+          });
         });
-      });
+        goReel(0, false);
+      }
+
+      renderTikTokList();
+      // Hydrate latest auto-synced feed from assets/data/tiktok.json (updated automatically by GitHub Actions)
+      const ttCreatorMetaEl = document.getElementById("tt-creator-meta");
+      fetch(`./assets/data/tiktok.json?v=${Math.floor(Date.now() / 3600000)}`)
+        .then(r => (r.ok ? r.json() : null))
+        .then(data => {
+          if (data && data.followers && ttCreatorMetaEl) {
+            ttCreatorMetaEl.textContent = `@${data.handle || "antoniomezabarinastv"} · ${data.followers} seguidores en TikTok`;
+          }
+          if (data && Array.isArray(data.clips) && data.clips.length) {
+            ANTONIO_TIKTOKS = data.clips.slice(0, 5);
+            renderTikTokList();
+          }
+        })
+        .catch(() => {});
+
       document.getElementById("reel-prev").addEventListener("click", () => goReel(curReel - 1, false));
       document.getElementById("reel-next").addEventListener("click", () => goReel(curReel + 1, false));
       reelStopBtn.addEventListener("click", stopTikTokPlayer);

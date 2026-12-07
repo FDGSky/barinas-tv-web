@@ -1,0 +1,40 @@
+name: Auto-sync Deportes & TikTok (Barinas TV)
+
+on:
+  schedule:
+    # Actualiza resultados deportivos de Primera División y últimos TikToks cada 2 horas
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install --quiet pillow
+
+      - name: Sync First-Division Sports & Latest TikToks
+        run: python3 scripts/sync_feeds.py
+
+      - name: Commit updated JSON feeds if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/data/deportes.json assets/data/tiktok.json assets/tt_clip_*.webp
+          if git diff --cached --quiet; then
+            echo "Sin cambios nuevos."
+            exit 0
+          fi
+          git commit -m "chore(feeds): auto-sync live sports results and latest TikToks"
+          git push
