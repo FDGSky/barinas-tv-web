@@ -41,7 +41,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/btv.css" />
-  <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.5.15/dist/hls.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.5.15/dist/hls.min.js" integrity="sha384-oJR5PTkR0gvqJ/UnX1IkFQgxg6BByX7jPWmgSSY5dz0+Yc7O3mloo717zZpF/xpb" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
 <body>
   <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
@@ -798,7 +798,7 @@
 
       function destroyPlayer() {
         if (hlsInstance) { try { hlsInstance.destroy(); } catch (_) {} hlsInstance = null; }
-        mount.innerHTML = "";
+        mount.replaceChildren();
         notice.classList.remove("show");
       }
 
@@ -935,8 +935,8 @@
         // Show ALL 5 remaining non-bento programs under "Todos" so every single one of the 8 programs is visible
         const list = isAll ? ALL_SHOWS.filter(s => !s.inBento) : ALL_SHOWS.filter(s => s.genre === genre);
 
-        subgrid.innerHTML = list.map(s => `
-          <article class="mini-show">
+        subgrid.innerHTML = list.map((s, idx) => `
+          <article class="mini-show" style="--i:${idx}">
             <button type="button" class="mini-thumb" data-vid="${s.vid}" data-title="${s.title}" aria-label="Reproducir ${s.title}">
               <img src="${s.thumb}" width="480" height="270" loading="lazy" alt="Portada de ${s.title}" />
             </button>
@@ -1021,16 +1021,27 @@
       }
 
       async function fetchJson(url) {
-        const ctrl = new AbortController();
-        const t = setTimeout(() => ctrl.abort(), 9000);
-        try {
-          const r = await fetch(url, { signal: ctrl.signal });
-          if (!r.ok) throw new Error("HTTP " + r.status);
-          return await r.json();
-        } finally { clearTimeout(t); }
+        const opts = typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function"
+          ? { signal: AbortSignal.timeout(9000) }
+          : {};
+        const r = await fetch(url, opts);
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return await r.json();
       }
 
-      function renderStoredMatchCard(m) {
+      function buildSportsSkeleton() {
+        return `
+          <div class="sk-box sk-spotlight" aria-hidden="true"></div>
+          <div class="sports-split" aria-busy="true" aria-label="Cargando marcadores oficiales">
+            <div class="scores-grid">
+              ${Array.from({ length: 6 }, () => '<div class="sk-box sk-card"></div>').join("")}
+            </div>
+            <div class="sk-box sk-table"></div>
+          </div>
+        `;
+      }
+
+      function renderStoredMatchCard(m, idx) {
         const isLive = m.state === "in";
         const isPre = m.state === "pre";
         const badgeCls = isLive ? "is-live" : (isPre ? "is-upcoming" : "");
@@ -1058,7 +1069,7 @@
         }
 
         return `
-          <article class="match-card ${m.isBarinas ? "is-barinas" : ""}">
+          <article class="match-card ${m.isBarinas ? "is-barinas" : ""}" style="--i:${idx || 0}">
             <div class="match-head">
               <span>${esc(m.label)} · ${esc(fmtDateEs(m.date))}</span>
               <span class="match-badge ${badgeCls}">${esc(badgeTxt)}</span>
@@ -1120,7 +1131,7 @@
 
       function buildLvbpHtml(lvbp) {
         if (!lvbp) return '<div class="sports-loading">Resultados de LVBP en actualización.</div>';
-        const cardsHtml = (lvbp.games || []).map(g => {
+        const cardsHtml = (lvbp.games || []).map((g, idx) => {
           const isLive = g.state === "in";
           const isPre = g.state === "pre";
           const badgeCls = isLive ? "is-live" : (isPre ? "is-upcoming" : "");
@@ -1131,7 +1142,7 @@
           const hWin = !isPre && Number(hScore) > Number(aScore);
 
           return `
-            <article class="match-card">
+            <article class="match-card" style="--i:${idx}">
               <div class="match-head">
                 <span>LVBP · ${esc(fmtDateEs(g.date))}</span>
                 <span class="match-badge ${badgeCls}">${esc(badgeTxt)}</span>
@@ -1336,6 +1347,7 @@
       }
 
       function bindNatSubpills(vtData) {
+        if (window.btvInitZeroShiftTabs) window.btvInitZeroShiftTabs(sportsBoardEl);
         sportsBoardEl.querySelectorAll(".nat-subpill").forEach(btn => {
           btn.addEventListener("click", () => {
             activeNatSport = btn.dataset.natSport || "all";
@@ -1354,7 +1366,12 @@
 
       async function renderSportsLeague(leagueKey, forceRefresh) {
         activeLeague = leagueKey;
+        const syncMetaEl = document.getElementById("sports-sync-meta");
+        if (syncMetaEl) syncMetaEl.classList.remove("is-err");
         sportsSyncTxt.textContent = "Actualizando marcadores…";
+        if (forceRefresh || !sportsFeedData) {
+          sportsBoardEl.innerHTML = buildSportsSkeleton();
+        }
         try {
           const feed = await ensureSportsFeed(forceRefresh);
           if (activeLeague !== leagueKey) return;
@@ -1388,8 +1405,17 @@
           }
         } catch (_) {
           if (activeLeague === leagueKey) {
+            if (syncMetaEl) syncMetaEl.classList.add("is-err");
             sportsSyncTxt.textContent = "Sin conexión al marcador";
-            sportsBoardEl.innerHTML = '<div class="sports-loading">No se pudo cargar el marcador deportivo en este instante. Pulsa <strong>↻ Actualizar</strong> para reintentar.</div>';
+            sportsBoardEl.innerHTML = `
+              <div class="sports-error-card" role="alert">
+                <strong>No se pudo conectar al marcador oficial</strong>
+                <p>Verifica tu conexión a internet o reintenta la carga. Si estás en red móvil lenta, el botón volverá a consultar los datos sincronizados.</p>
+                <button type="button" id="sports-retry-inline" class="btn btn-white" style="min-height:40px;padding:0 16px;font-size:13.5px">↻ Reintentar ahora</button>
+              </div>
+            `;
+            const rBtn = document.getElementById("sports-retry-inline");
+            if (rBtn) rBtn.addEventListener("click", () => renderSportsLeague(activeLeague, true));
           }
         }
       }
@@ -1553,7 +1579,7 @@
       function stopTikTokPlayer() {
         isTikTokPlaying = false;
         reelPlayerLayer.classList.remove("active");
-        reelPlayerLayer.innerHTML = "";
+        reelPlayerLayer.replaceChildren();
         reelStopBtn.hidden = true;
       }
 
@@ -1686,7 +1712,7 @@
         if (!ytModal.classList.contains("open")) return;
         ytModal.classList.remove("open");
         ytModal.setAttribute("aria-hidden", "true");
-        ytWrap.innerHTML = "";
+        ytWrap.replaceChildren();
         document.body.classList.remove("modal-open");
         if (lastYtTrigger && typeof lastYtTrigger.focus === "function") lastYtTrigger.focus();
       }

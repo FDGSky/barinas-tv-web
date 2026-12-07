@@ -2352,6 +2352,227 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .logo-bay { height: 74px; padding: 8px; }
   .logo-bay-acualba { padding: 4px 8px; }
 }
+/* ===== UI CRAFT PASS · MOTION, ZERO-SHIFT TABS, SKELETONS, 8PX SCALE & INLINE STATES ===== */
+/* 1. Optical link underlines & 2-line title clamping */
+.inline-link {
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1.5px;
+}
+.f-ul a:hover,
+.f-ul button:hover {
+  text-underline-offset: 0.2em;
+}
+.clip-info strong,
+.mini-title,
+.reel-cap strong {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+/* 2. Optical centering for triangular play icons */
+.glass-play svg,
+.reel-play svg {
+  transform: translateX(1.5px);
+}
+
+/* 3. Zero-layout-shift bold tabs (reserve bold width in grid-area 1/1) */
+.filter-pill,
+.day-tab,
+.tt-mode-tab,
+.nat-subpill {
+  display: inline-grid;
+  place-items: center;
+}
+.filter-pill::after,
+.day-tab::after,
+.tt-mode-tab::after,
+.nat-subpill::after {
+  content: attr(data-text);
+  font-weight: 700;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+  grid-area: 1 / 1;
+}
+
+/* 4. 8px/4px spacing scale discipline + mobile safe-area */
+.sports-toolbar { gap: 16px; margin-bottom: 16px; }
+.club-spotlight { gap: 16px; padding: 16px 24px; margin-bottom: 16px; }
+.sports-split { gap: 16px; }
+.scores-grid { gap: 16px; }
+.match-card { padding: 16px; gap: 12px; }
+.standings-panel { padding: 16px 20px; }
+.clips-grid { gap: 32px; }
+.clip-list { gap: 8px; }
+.clip-row { padding: 12px 16px; gap: 12px; }
+.ad-grid { gap: 24px; }
+.glass-panel { padding: 24px; }
+.btv-footer { padding-bottom: max(28px, env(safe-area-inset-bottom)); }
+.btv-drawer { padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+
+/* 5. Tactile press micro-interaction (scale 0.97, 150ms ease-out — zero bounce) */
+.btn,
+.filter-pill,
+.day-tab,
+.tt-mode-tab,
+.nat-subpill,
+.rail-arrow,
+.dock-card,
+.slot-card,
+.clip-row,
+.bento-card {
+  transition-property: transform, background-color, border-color, color, box-shadow;
+  transition-duration: 150ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.btn:active,
+.filter-pill:active,
+.day-tab:active,
+.tt-mode-tab:active,
+.nat-subpill:active,
+.rail-arrow:active,
+.dock-card:active,
+.slot-card:active,
+.clip-row:active {
+  transform: scale(0.97);
+}
+.bento-card:active {
+  transform: scale(0.985);
+}
+
+/* 6. Crisp 30ms stagger entrance for cards & smooth 0.95 -> 1 modal entrance */
+@keyframes btvCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.match-card,
+.mini-show {
+  animation: btvCardIn 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--i, 0) * 30ms);
+}
+
+@keyframes btvModalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+.modal-bg.open .modal-box {
+  animation: btvModalIn 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* 7. Shimmer Skeleton Screen for #sports-board (mirrors exact spotlight + scores + table shape) */
+@keyframes btvShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.sk-box {
+  border-radius: 8px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.04) 25%, rgba(255, 255, 255, 0.11) 50%, rgba(255, 255, 255, 0.04) 75%);
+  background-size: 200% 100%;
+  animation: btvShimmer 1.4s ease-in-out infinite;
+}
+.sk-spotlight {
+  height: 80px;
+  border-radius: var(--r-lg);
+  margin-bottom: 16px;
+  border: 1px solid var(--glass-border);
+}
+.sk-card {
+  height: 112px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--glass-border);
+}
+.sk-table {
+  height: 368px;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--glass-border);
+}
+.sports-error-card {
+  padding: 24px;
+  border-radius: var(--r-lg);
+  background: var(--glass);
+  border: 1px solid rgba(255, 107, 107, 0.36);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+.sports-error-card strong { font-size: 16px; color: var(--white); }
+.sports-error-card p { margin: 0; font-size: 14px; color: var(--muted); max-width: 460px; }
+.sports-sync-meta.is-err .sync-dot { background: #FF6B6B; box-shadow: 0 0 8px rgba(255, 107, 107, 0.7); }
+
+/* 8. Inline per-field validation hint + 470ms animated SVG success check */
+.field input[aria-invalid="true"],
+.field textarea[aria-invalid="true"],
+.field select[aria-invalid="true"] {
+  border-color: rgba(255, 107, 107, 0.85);
+  box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.16);
+}
+.consent-box { flex-wrap: wrap; }
+.consent-box > span:not(.field-err) { flex: 1; min-width: 0; }
+.consent-box .field-err { flex-basis: 100%; padding-left: 26px; margin-top: 2px; }
+.consent-box input[aria-invalid="true"] {
+  outline: 2px solid rgba(255, 107, 107, 0.85);
+  outline-offset: 2px;
+}
+.field-err {
+  display: block;
+  margin-top: 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #FF8E95;
+  line-height: 1.35;
+}
+.field-err:empty { display: none; }
+.btv-success-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.btv-check-svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+.btv-check-circle {
+  stroke: var(--ok);
+  stroke-width: 2;
+  fill: rgba(74, 222, 128, 0.14);
+  stroke-dasharray: 64;
+  stroke-dashoffset: 64;
+  animation: btvDrawCircle 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.btv-check-tick {
+  stroke: var(--ok);
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  stroke-dasharray: 24;
+  stroke-dashoffset: 24;
+  animation: btvDrawTick 210ms cubic-bezier(0.22, 1, 0.36, 1) 260ms forwards;
+}
+@keyframes btvDrawCircle { to { stroke-dashoffset: 0; } }
+@keyframes btvDrawTick { to { stroke-dashoffset: 0; } }
+
 @media (prefers-reduced-motion: reduce) {
-  .reel-track, .bento-card img, .dock-card img { transition: none !important; }
+  .reel-track, .bento-card img, .dock-card img, .btn, .filter-pill, .day-tab, .tt-mode-tab, .nat-subpill { transition: none !important; }
+  .match-card, .mini-show, .modal-bg.open .modal-box, .sk-box, .btv-check-circle, .btv-check-tick { animation: none !important; stroke-dashoffset: 0 !important; }
 }

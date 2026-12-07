@@ -172,10 +172,21 @@
     }
   });
 
+  // Reserve bold width on tabs so selecting an active pill causes 0px layout shift
+  function initZeroShiftTabs(root) {
+    (root || document).querySelectorAll(".filter-pill, .day-tab, .tt-mode-tab, .nat-subpill").forEach(el => {
+      if (!el.dataset.text) el.dataset.text = (el.textContent || "").trim();
+    });
+  }
+  initZeroShiftTabs(document);
+  window.btvInitZeroShiftTabs = initZeroShiftTabs;
+
   // Shared Commercial Form (works identically on index.html AND anunciate.html)
   function escapeHtml(str) {
     return str.replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
   }
+
+  const SUCCESS_TICK_SVG = `<svg class="btv-check-svg" viewBox="0 0 24 24" aria-hidden="true"><circle class="btv-check-circle" cx="12" cy="12" r="10"/><path class="btv-check-tick" d="M7.5 12.5l3 3 6-6.5"/></svg>`;
 
   const adForm = document.getElementById("btv-ad-form");
   if (adForm) {
@@ -192,6 +203,44 @@
       if (modeHint) modeHint.textContent = "Genera y copia tu solicitud estructurada lista para enviar al Instagram oficial @barinastvoficial.";
     }
 
+    function ensureFieldErr(el) {
+      const box = el.closest(".field") || el.closest(".consent-box");
+      if (!box) return null;
+      let errEl = box.querySelector(".field-err");
+      if (!errEl) {
+        errEl = document.createElement("span");
+        errEl.className = "field-err";
+        errEl.id = (el.id || "field") + "-err";
+        errEl.setAttribute("role", "alert");
+        box.appendChild(errEl);
+      }
+      return errEl;
+    }
+
+    function setFieldError(el, msg) {
+      const errEl = ensureFieldErr(el);
+      if (msg) {
+        el.setAttribute("aria-invalid", "true");
+        if (errEl) {
+          errEl.textContent = msg;
+          el.setAttribute("aria-describedby", errEl.id);
+        }
+      } else {
+        el.removeAttribute("aria-invalid");
+        el.removeAttribute("aria-describedby");
+        if (errEl) errEl.textContent = "";
+      }
+    }
+
+    ["ad-name", "ad-phone", "ad-msg", "ad-consent"].forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const evt = el.type === "checkbox" ? "change" : "input";
+      el.addEventListener(evt, () => {
+        if (el.getAttribute("aria-invalid") === "true") setFieldError(el, "");
+      });
+    });
+
     adForm.addEventListener("submit", async e => {
       e.preventDefault();
       const st = document.getElementById("btv-ad-status");
@@ -201,48 +250,47 @@
       const msgEl = document.getElementById("ad-msg");
       const consentEl = document.getElementById("ad-consent");
 
-      [nameEl, phoneEl, msgEl, consentEl].forEach(el => el && el.removeAttribute("aria-invalid"));
+      [nameEl, phoneEl, msgEl, consentEl].forEach(el => el && setFieldError(el, ""));
+      st.className = "form-status";
+      st.textContent = "";
 
       const name = nameEl.value.trim();
       const phone = phoneEl.value.trim();
       const format = formatEl.value;
       const msg = msgEl.value.trim();
+      const phoneDigits = phone.replace(/\D/g, "");
 
+      let firstInvalid = null;
       if (!name) {
-        nameEl.setAttribute("aria-invalid", "true");
-        st.className = "form-status err";
-        st.textContent = "Indica el nombre de tu empresa o marca.";
-        nameEl.focus();
-        return;
+        setFieldError(nameEl, "Escribe el nombre de tu empresa, marca o negocio.");
+        firstInvalid = firstInvalid || nameEl;
       }
-      if (!phone) {
-        phoneEl.setAttribute("aria-invalid", "true");
-        st.className = "form-status err";
-        st.textContent = "Indica un teléfono o WhatsApp de contacto.";
-        phoneEl.focus();
-        return;
+      if (!phone || phoneDigits.length < 7) {
+        setFieldError(phoneEl, "Indica un teléfono o WhatsApp válido (ej. 0414-0000000).");
+        firstInvalid = firstInvalid || phoneEl;
       }
-      if (!msg) {
-        msgEl.setAttribute("aria-invalid", "true");
-        st.className = "form-status err";
-        st.textContent = "Describe brevemente el objetivo de tu campaña o pauta.";
-        msgEl.focus();
-        return;
+      if (!msg || msg.length < 8) {
+        setFieldError(msgEl, "Cuéntanos brevemente qué producto, evento o servicio quieres pautar.");
+        firstInvalid = firstInvalid || msgEl;
       }
       if (!consentEl.checked) {
-        consentEl.setAttribute("aria-invalid", "true");
+        setFieldError(consentEl, "Marca la casilla para autorizar la gestión de esta consulta.");
+        firstInvalid = firstInvalid || consentEl;
+      }
+
+      if (firstInvalid) {
         st.className = "form-status err";
-        st.textContent = "Marca la casilla de aceptación de la Política de Privacidad para continuar.";
-        consentEl.focus();
+        st.textContent = "Revisa los campos marcados arriba antes de enviar.";
+        firstInvalid.focus();
         return;
       }
 
       const summary = `Hola Barinas TV, solicito información de pauta comercial:\n• Empresa/Marca: ${name}\n• Teléfono/WhatsApp: ${phone}\n• Formato de interés: ${format}\n• Objetivo: ${msg}`;
 
       if (window.BTV_NOTIFY_EMAIL) {
-        if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = "Enviando consulta..."; }
+        if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = "Enviando consulta…"; }
         st.className = "form-status ok";
-        st.textContent = "Enviando notificación al correo oficial de Barinas TV...";
+        st.textContent = "Enviando notificación al correo oficial de Barinas TV…";
         try {
           const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(window.BTV_NOTIFY_EMAIL)}`, {
             method: "POST",
@@ -259,7 +307,7 @@
           });
           if (!res.ok) throw new Error("HTTP " + res.status);
           st.className = "form-status ok";
-          st.innerHTML = `<strong>¡Consulta enviada al correo oficial!</strong> Recibimos tu solicitud de pauta para <em>${escapeHtml(name)}</em> y te responderemos pronto.`;
+          st.innerHTML = `<div class="btv-success-head">${SUCCESS_TICK_SVG}<strong>¡Consulta enviada al correo oficial!</strong></div>Recibimos tu solicitud de pauta para <em>${escapeHtml(name)}</em> y te responderemos pronto.`;
           adForm.reset();
         } catch (_) {
           st.className = "form-status ok";
@@ -273,19 +321,19 @@
       if (window.BTV_WHATSAPP) {
         window.open(`https://wa.me/${window.BTV_WHATSAPP}?text=${encodeURIComponent(summary)}`, "_blank", "noopener,noreferrer");
         st.className = "form-status ok";
-        st.textContent = "Abriendo WhatsApp con tu consulta comercial lista para enviar.";
+        st.innerHTML = `<div class="btv-success-head">${SUCCESS_TICK_SVG}<strong>Abriendo WhatsApp con tu consulta comercial lista para enviar.</strong></div>`;
         return;
       }
 
       if (navigator.clipboard) navigator.clipboard.writeText(summary).catch(() => {});
       st.className = "form-status ok";
       st.innerHTML = `
-        <strong>Resumen listo y copiado al portapapeles:</strong>
+        <div class="btv-success-head">${SUCCESS_TICK_SVG}<strong>Resumen listo y copiado al portapapeles</strong></div>
         <div class="ad-summary-pre">${escapeHtml(summary)}</div>
-          <div class="ad-summary-actions">
-            <button type="button" id="copy-ad-again" class="btn btn-glass" style="min-height:38px;padding:0 14px;font-size:13px">Copiar de nuevo</button>
-            <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="btn btn-red" style="min-height:38px;padding:0 14px;font-size:13px">Abrir @barinastvoficial ↗</a>
-          </div>
+        <div class="ad-summary-actions">
+          <button type="button" id="copy-ad-again" class="btn btn-glass" style="min-height:38px;padding:0 16px;font-size:13px">Copiar de nuevo</button>
+          <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="btn btn-red" style="min-height:38px;padding:0 16px;font-size:13px">Abrir @barinastvoficial ↗</a>
+        </div>
       `;
       const copyBtn = document.getElementById("copy-ad-again");
       if (copyBtn) {
