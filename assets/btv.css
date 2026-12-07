@@ -276,7 +276,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .drawer-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 10010;
+  z-index: 2147483100;
   background: rgba(0, 0, 0, 0.68);
   backdrop-filter: blur(6px);
   opacity: 0;
@@ -290,7 +290,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   right: 0;
   bottom: 0;
   width: min(320px, 88vw);
-  z-index: 10020;
+  z-index: 2147483200;
   background: rgba(14, 15, 20, 0.96);
   backdrop-filter: blur(28px);
   border-left: 1px solid var(--glass-border);
