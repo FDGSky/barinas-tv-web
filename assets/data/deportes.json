@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:45:47Z",
+  "updatedAt": "2026-12-07T07:53:15Z",
   "futve": {
     "spotlight": {
       "name": "Zamora FC · Barinas (Primera División)",
@@ -639,81 +639,58 @@
   },
   "vinotinto": {
     "spotlight": {
-      "name": "Selecciones Nacionales de Venezuela",
-      "subtitle": "Selecciones mayores en acción: La Vinotinto (Fútbol FIFA/CONMEBOL), Vinotinto de las Alturas (FIBA) y Béisbol (Clásico Mundial)",
+      "name": "Las Vinotintos · Selecciones Nacionales",
+      "subtitle": "Selecciones mayores de Venezuela en acción: Fútbol (Masc. y Fem.), Baloncesto FIBA, Béisbol y Voleibol",
       "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
-      "category": "Fútbol · Baloncesto · Béisbol",
+      "category": "Fútbol · Baloncesto · Béisbol · Voleibol",
       "confed": "Solo Categoría Absoluta"
     },
     "matches": [
       {
-        "id": "401930978",
-        "date": "2026-11-17T16:00Z",
-        "label": "Fútbol · Selección Mayor",
+        "id": "futbol-4902410",
+        "sport": "futbol",
+        "date": "2026-12-04T16:00:00-04:00",
+        "label": "Vinotinto Fem. · Amistosos Femeninos",
         "state": "post",
         "detail": "Final",
         "isBarinas": true,
         "home": {
-          "id": "454",
-          "name": "Rusia",
-          "abbr": "RUS",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
+          "id": "12908",
+          "name": "España (F)",
+          "abbr": "ESP",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/12908",
+          "score": "5"
+        },
+        "away": {
+          "id": "47859",
+          "name": "Venezuela (F)",
+          "abbr": "VEN",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/47859",
           "score": "2"
-        },
-        "away": {
-          "id": "213",
-          "name": "Venezuela",
-          "abbr": "VEN",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
-          "score": "0"
-        },
-        "sport": "futbol"
+        }
       },
       {
-        "id": "401919976",
-        "date": "2026-10-06T17:00Z",
-        "label": "Fútbol · Selección Mayor",
+        "id": "futbol-4902409",
+        "sport": "futbol",
+        "date": "2026-12-01T14:30:00-04:00",
+        "label": "Vinotinto Fem. · Amistosos Femeninos",
         "state": "post",
         "detail": "Final",
         "isBarinas": true,
         "home": {
-          "id": "2917",
-          "name": "Jordania",
-          "abbr": "JOR",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
-          "score": "0"
+          "id": "72154",
+          "name": "Marruecos (F)",
+          "abbr": "MAR",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/72154",
+          "score": "3"
         },
         "away": {
-          "id": "213",
-          "name": "Venezuela",
+          "id": "47859",
+          "name": "Venezuela (F)",
           "abbr": "VEN",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
-          "score": "0"
-        },
-        "sport": "futbol"
-      },
-      {
-        "id": "401902634",
-        "date": "2026-10-02T11:00Z",
-        "label": "Fútbol · Selección Mayor",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": true,
-        "home": {
-          "id": "451",
-          "name": "Corea del Sur",
-          "abbr": "KOR",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kors.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "213",
-          "name": "Venezuela",
-          "abbr": "VEN",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
-          "score": "0"
-        },
-        "sport": "futbol"
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/47859",
+          "score": "1"
+        }
       },
       {
         "id": "baloncesto-4889350",
@@ -762,29 +739,6 @@
         }
       },
       {
-        "id": "baloncesto-4889344",
-        "sport": "baloncesto",
-        "date": "2026-11-26T19:30:00-04:00",
-        "label": "Baloncesto · FIBA AmeriCup",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": true,
-        "home": {
-          "id": "26371",
-          "name": "Venezuela",
-          "abbr": "VEN",
-          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/26371",
-          "score": "69"
-        },
-        "away": {
-          "id": "30529",
-          "name": "Ecuador",
-          "abbr": "ECU",
-          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/30529",
-          "score": "46"
-        }
-      },
-      {
         "id": "beisbol-4688810",
         "sport": "beisbol",
         "date": "2026-03-17T20:00:00-04:00",
@@ -829,14 +783,129 @@
           "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/10514",
           "score": "4"
         }
+      },
+      {
+        "id": "voleibol-4826404",
+        "sport": "voleibol",
+        "date": "2026-09-20T15:00:00-04:00",
+        "label": "Voleibol · Sudamericano de Voley",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": true,
+        "home": {
+          "id": "21727",
+          "name": "Venezuela",
+          "abbr": "VEN",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/21727",
+          "score": "1"
+        },
+        "away": {
+          "id": "21728",
+          "name": "Colombia",
+          "abbr": "COL",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/21728",
+          "score": "3"
+        }
+      },
+      {
+        "id": "voleibol-4826400",
+        "sport": "voleibol",
+        "date": "2026-09-19T10:00:00-04:00",
+        "label": "Voleibol · Sudamericano de Voley",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": true,
+        "home": {
+          "id": "13199",
+          "name": "Brasil",
+          "abbr": "BRA",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/13199",
+          "score": "3"
+        },
+        "away": {
+          "id": "21727",
+          "name": "Venezuela",
+          "abbr": "VEN",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/21727",
+          "score": "0"
+        }
       }
     ],
     "bySport": {
       "futbol": [
         {
+          "id": "futbol-4902410",
+          "sport": "futbol",
+          "date": "2026-12-04T16:00:00-04:00",
+          "label": "Vinotinto Fem. · Amistosos Femeninos",
+          "state": "post",
+          "detail": "Final",
+          "isBarinas": true,
+          "home": {
+            "id": "12908",
+            "name": "España (F)",
+            "abbr": "ESP",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/12908",
+            "score": "5"
+          },
+          "away": {
+            "id": "47859",
+            "name": "Venezuela (F)",
+            "abbr": "VEN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/47859",
+            "score": "2"
+          }
+        },
+        {
+          "id": "futbol-4902409",
+          "sport": "futbol",
+          "date": "2026-12-01T14:30:00-04:00",
+          "label": "Vinotinto Fem. · Amistosos Femeninos",
+          "state": "post",
+          "detail": "Final",
+          "isBarinas": true,
+          "home": {
+            "id": "72154",
+            "name": "Marruecos (F)",
+            "abbr": "MAR",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/72154",
+            "score": "3"
+          },
+          "away": {
+            "id": "47859",
+            "name": "Venezuela (F)",
+            "abbr": "VEN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/47859",
+            "score": "1"
+          }
+        },
+        {
+          "id": "futbol-4902366",
+          "sport": "futbol",
+          "date": "2026-11-27T16:00:00-04:00",
+          "label": "Vinotinto Fem. · Amistosos Femeninos",
+          "state": "post",
+          "detail": "Final",
+          "isBarinas": true,
+          "home": {
+            "id": "8462",
+            "name": "Francia (F)",
+            "abbr": "FRA",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/8462",
+            "score": "4"
+          },
+          "away": {
+            "id": "47859",
+            "name": "Venezuela (F)",
+            "abbr": "VEN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/47859",
+            "score": "2"
+          }
+        },
+        {
           "id": "401930978",
           "date": "2026-11-17T16:00Z",
-          "label": "Fútbol · Selección Mayor",
+          "label": "Fútbol · La Vinotinto",
           "state": "post",
           "detail": "Final",
           "isBarinas": true,
@@ -859,7 +928,7 @@
         {
           "id": "401919976",
           "date": "2026-10-06T17:00Z",
-          "label": "Fútbol · Selección Mayor",
+          "label": "Fútbol · La Vinotinto",
           "state": "post",
           "detail": "Final",
           "isBarinas": true,
@@ -882,7 +951,7 @@
         {
           "id": "401902634",
           "date": "2026-10-02T11:00Z",
-          "label": "Fútbol · Selección Mayor",
+          "label": "Fútbol · La Vinotinto",
           "state": "post",
           "detail": "Final",
           "isBarinas": true,
@@ -899,75 +968,6 @@
             "abbr": "VEN",
             "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
             "score": "0"
-          },
-          "sport": "futbol"
-        },
-        {
-          "id": "401902642",
-          "date": "2026-09-28T10:25Z",
-          "label": "Fútbol · Selección Mayor",
-          "state": "post",
-          "detail": "Final",
-          "isBarinas": true,
-          "home": {
-            "id": "627",
-            "name": "Japón",
-            "abbr": "JPN",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
-            "score": "2"
-          },
-          "away": {
-            "id": "213",
-            "name": "Venezuela",
-            "abbr": "VEN",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
-            "score": "1"
-          },
-          "sport": "futbol"
-        },
-        {
-          "id": "401873603",
-          "date": "2026-06-10T01:00Z",
-          "label": "Fútbol · Selección Mayor",
-          "state": "post",
-          "detail": "Final",
-          "isBarinas": true,
-          "home": {
-            "id": "4375",
-            "name": "Irak",
-            "abbr": "IRQ",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irq.png",
-            "score": "0"
-          },
-          "away": {
-            "id": "213",
-            "name": "Venezuela",
-            "abbr": "VEN",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
-            "score": "2"
-          },
-          "sport": "futbol"
-        },
-        {
-          "id": "401871361",
-          "date": "2026-06-06T22:00Z",
-          "label": "Fútbol · Selección Mayor",
-          "state": "post",
-          "detail": "Final",
-          "isBarinas": true,
-          "home": {
-            "id": "213",
-            "name": "Venezuela",
-            "abbr": "VEN",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
-            "score": "1"
-          },
-          "away": {
-            "id": "465",
-            "name": "Turquía",
-            "abbr": "TUR",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
-            "score": "2"
           },
           "sport": "futbol"
         }
@@ -1203,6 +1203,146 @@
             "abbr": "VEN",
             "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/10514",
             "score": "4"
+          }
+        }
+      ],
+      "voleibol": [
+        {
+          "id": "voleibol-4826404",
+          "sport": "voleibol",
+          "date": "2026-09-20T15:00:00-04:00",
+          "label": "Voleibol · Sudamericano de Voley",
+          "state": "post",
+          "detail": "Final",
+          "isBarinas": true,
+          "home": {
+            "id": "21727",
+            "name": "Venezuela",
+            "abbr": "VEN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/21727",
+            "score": "1"
+          },
+          "away": {
+            "id": "21728",
+            "name": "Colombia",
+            "abbr": "COL",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/21728",
+            "score": "3"
+          }
+        },
+        {
+          "id": "voleibol-4826400",
+          "sport": "voleibol",
+          "date": "2026-09-19T10:00:00-04:00",
+          "label": "Voleibol · Sudamericano de Voley",
+          "state": "post",
+          "detail": "Final",
+          "isBarinas": true,
+          "home": {
+            "id": "13199",
+            "name": "Brasil",
+            "abbr": "BRA",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/13199",
+            "score": "3"
+          },
+          "away": {
+            "id": "21727",
+            "name": "Venezuela",
+            "abbr": "VEN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/21727",
+            "score": "0"
+          }
+        },
+        {
+          "id": "voleibol-4857340",
+          "sport": "voleibol",
+          "date": "2026-09-17T18:00:00-04:00",
+          "label": "Voleibol · Copa Panamericana (F)",
+          "state": "post",
+          "detail": "Final",
+          "isBarinas": true,
+          "home": {
+            "id": "52872",
+            "name": "Costa Rica (F)",
+            "abbr": "CRC",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/52872",
+            "score": "2"
+          },
+          "away": {
+            "id": "48393",
+            "name": "Venezuela (F)",
+            "abbr": "VEN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/48393",
+            "score": "3"
+          }
+        },
+        {
+          "id": "voleibol-4826398",
+          "sport": "voleibol",
+          "date": "2026-09-17T16:00:00-04:00",
+          "label": "Voleibol · Sudamericano de Voley",
+          "state": "post",
+          "detail": "Final",
+          "isBarinas": true,
+          "home": {
+            "id": "96674",
+            "name": "Bolivia",
+            "abbr": "BOL",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/96674",
+            "score": "1"
+          },
+          "away": {
+            "id": "21727",
+            "name": "Venezuela",
+            "abbr": "VEN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/21727",
+            "score": "3"
+          }
+        },
+        {
+          "id": "voleibol-4856892",
+          "sport": "voleibol",
+          "date": "2026-09-16T18:00:00-04:00",
+          "label": "Voleibol · 7mo/10mo Puesto",
+          "state": "post",
+          "detail": "Final",
+          "isBarinas": true,
+          "home": {
+            "id": "97557",
+            "name": "Guatemala (F)",
+            "abbr": "GUA",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/97557",
+            "score": "0"
+          },
+          "away": {
+            "id": "48393",
+            "name": "Venezuela (F)",
+            "abbr": "VEN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/48393",
+            "score": "3"
+          }
+        },
+        {
+          "id": "voleibol-4849607",
+          "sport": "voleibol",
+          "date": "2026-09-14T20:00:00-04:00",
+          "label": "Voleibol · Copa Panamericana (F)",
+          "state": "post",
+          "detail": "Final",
+          "isBarinas": true,
+          "home": {
+            "id": "25352",
+            "name": "Canadá (F)",
+            "abbr": "CAN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/25352",
+            "score": "3"
+          },
+          "away": {
+            "id": "48393",
+            "name": "Venezuela (F)",
+            "abbr": "VEN",
+            "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/48393",
+            "score": "0"
           }
         }
       ]

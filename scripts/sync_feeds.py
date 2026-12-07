@@ -446,10 +446,10 @@ def sync_sports() -> None:
                 },
             }
 
-        # 4a. Fútbol · La Vinotinto Absoluta
+        # 4a. Fútbol · La Vinotinto Absoluta (Masculina + Femenina Dic 2026)
         v_by_id = {}
         for ev in (v_friendly.get("events") or []):
-            parsed = parse_espn_event(ev, "Fútbol · Selección Mayor", "213", COUNTRY_ES)
+            parsed = parse_espn_event(ev, "Fútbol · La Vinotinto", "213", COUNTRY_ES)
             if parsed:
                 parsed["sport"] = "futbol"
                 v_by_id[parsed["id"]] = parsed
@@ -458,6 +458,13 @@ def sync_sports() -> None:
             if parsed and parsed["id"] not in v_by_id:
                 parsed["sport"] = "futbol"
                 v_by_id[parsed["id"]] = parsed
+        try:
+            vf_res = fetch_json("https://webws.365scores.com/web/games/results/?appTypeId=5&langId=29&timezoneName=America/Caracas&competitors=47859")
+            for g in (vf_res.get("games") or [])[:3]:
+                p_fem = parse_365_nat(g, "futbol", "Vinotinto Fem.", "47859")
+                v_by_id[p_fem["id"]] = p_fem
+        except Exception as vf_err:
+            print("Aviso Vinotinto Femenina:", vf_err)
         futbol_matches = sorted(v_by_id.values(), key=lambda x: x["date"], reverse=True)[:6]
 
         # 4b. Baloncesto · Vinotinto de las Alturas (FIBA)
@@ -492,8 +499,26 @@ def sync_sports() -> None:
         except Exception as bb_err:
             print("Aviso Béisbol Selección:", bb_err)
 
-        # Balanced default overview across all 3 senior national teams (3 Fútbol + 3 Baloncesto + 2 Béisbol = 8)
-        featured_nat = futbol_matches[:3] + baloncesto_matches[:3] + beisbol_matches[:2]
+        # 4d. Voleibol · Selección Nacional de Venezuela (Sudamericano / Copa Panamericana)
+        voleibol_matches = []
+        try:
+            vb_m = fetch_json("https://webws.365scores.com/web/games/results/?appTypeId=5&langId=29&timezoneName=America/Caracas&competitors=21727")
+            vb_f = fetch_json("https://webws.365scores.com/web/games/results/?appTypeId=5&langId=29&timezoneName=America/Caracas&competitors=48393")
+            seen_vb = set()
+            raw_vb = (vb_m.get("games") or [])[:3] + (vb_f.get("games") or [])[:3]
+            raw_vb.sort(key=lambda x: x.get("startTime", ""), reverse=True)
+            for g in raw_vb:
+                gid = str(g.get("id", ""))
+                if gid and gid not in seen_vb:
+                    seen_vb.add(gid)
+                    voleibol_matches.append(parse_365_nat(g, "voleibol", "Voleibol", "21727"))
+                if len(voleibol_matches) >= 6:
+                    break
+        except Exception as vb_err:
+            print("Aviso Voleibol Selección:", vb_err)
+
+        # Balanced overview across ALL 4 Venezuelan national sports (2 Fútbol + 2 Baloncesto + 2 Béisbol + 2 Voleibol = 8)
+        featured_nat = futbol_matches[:2] + baloncesto_matches[:2] + beisbol_matches[:2] + voleibol_matches[:2]
 
         v_stand = []
         for ch in (v_st.get("children") or [])[:1]:
@@ -514,10 +539,10 @@ def sync_sports() -> None:
 
         out["vinotinto"] = {
             "spotlight": {
-                "name": "Selecciones Nacionales de Venezuela",
-                "subtitle": "Selecciones mayores en acción: La Vinotinto (Fútbol FIFA/CONMEBOL), Vinotinto de las Alturas (FIBA) y Béisbol (Clásico Mundial)",
+                "name": "Las Vinotintos · Selecciones Nacionales",
+                "subtitle": "Selecciones mayores de Venezuela en acción: Fútbol (Masc. y Fem.), Baloncesto FIBA, Béisbol y Voleibol",
                 "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
-                "category": "Fútbol · Baloncesto · Béisbol",
+                "category": "Fútbol · Baloncesto · Béisbol · Voleibol",
                 "confed": "Solo Categoría Absoluta",
             },
             "matches": featured_nat,
@@ -525,6 +550,7 @@ def sync_sports() -> None:
                 "futbol": futbol_matches,
                 "baloncesto": baloncesto_matches,
                 "beisbol": beisbol_matches,
+                "voleibol": voleibol_matches,
             },
             "standings": v_stand,
         }
