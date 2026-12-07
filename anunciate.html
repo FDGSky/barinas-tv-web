@@ -15,6 +15,19 @@
   <meta property="og:url" content="https://fdgsky.github.io/barinas-tv-web/anunciate.html" />
   <meta property="og:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Anúnciate en Barinas TV — Pauta Comercial",
+    "url": "https://fdgsky.github.io/barinas-tv-web/anunciate.html",
+    "mainEntity": {
+      "@type": "BroadcastService",
+      "name": "Barinas TV (Canal 09)",
+      "areaServed": { "@type": "AdministrativeArea", "name": "Estado Barinas, Venezuela" }
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -33,9 +46,9 @@
       </a>
 
       <nav class="nav-pill" aria-label="Navegación principal">
-        <a href="./index.html#en-vivo">En Vivo</a>
+        <a href="./index.html#en-vivo">Señal</a>
         <a href="./index.html#programas">Programas</a>
-        <a href="./index.html#parrilla">Noticias</a>
+        <a href="./index.html#parrilla">Parrilla</a>
         <a href="./index.html#tiktok-clips">Clips</a>
         <a href="./anunciate.html" aria-current="page">Anúnciate</a>
       </nav>
@@ -43,9 +56,9 @@
       <div class="nav-right">
         <div class="live-capsule">
           <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
-          <a href="./index.html#en-vivo" class="btn-live-nav">
-            <span class="live-dot" aria-hidden="true"></span>
-            En Vivo
+          <a href="./index.html#en-vivo" class="btn-live-nav is-offline">
+            <span class="offline-dot" aria-hidden="true"></span>
+            Offline
           </a>
         </div>
         <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
@@ -62,14 +75,14 @@
       <button type="button" id="menu-close" class="modal-close" aria-label="Cerrar menú">✕</button>
     </div>
     <nav class="drawer-nav" aria-label="Menú móvil">
-      <a href="./index.html#en-vivo">Señal En Vivo</a>
+      <a href="./index.html#en-vivo">Señal y Monitor</a>
       <a href="./index.html#programas">Programas y Emisiones</a>
-      <a href="./index.html#parrilla">Parrilla de Hoy</a>
+      <a href="./index.html#parrilla">Parrilla de Canal 09</a>
       <a href="./index.html#tiktok-clips">Clips de Antonio Meza</a>
       <a href="./historia.html">Historia y Estado Barinas</a>
       <a href="./anunciate.html" aria-current="page">Anúnciate en Barinas TV</a>
     </nav>
-    <a href="./index.html#en-vivo" class="btn btn-red" style="width:100%">● Ver Señal en Vivo</a>
+    <a href="./index.html#en-vivo" class="btn btn-white" style="width:100%">▶ Ir al Monitor / Archivo HD</a>
     <div class="drawer-clock"><span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas</div>
   </aside>
 
@@ -92,7 +105,7 @@
             <div class="partner-grid">
               <a href="https://www.instagram.com/acualbaoficial/" target="_blank" rel="noopener noreferrer" class="partner-card">
                 <div class="logo-bay logo-bay-acualba">
-                  <img src="./assets/logo_acualba.webp" width="240" height="126" alt="Logo oficial de Acualba 2000" />
+                  <img src="./assets/logo_acualba_dark.webp" width="240" height="126" alt="Logo oficial de Acualba 2000" />
                 </div>
                 <div class="partner-meta">
                   <strong>Acualba 2000</strong>
@@ -203,9 +216,9 @@
         <div>
           <p class="f-h">Secciones</p>
           <ul class="f-ul">
-            <li><a href="./index.html#en-vivo">Señal En Vivo</a></li>
+            <li><a href="./index.html#en-vivo">Señal y Monitor</a></li>
             <li><a href="./index.html#programas">Programas y Emisiones</a></li>
-            <li><a href="./index.html#parrilla">Parrilla de Hoy</a></li>
+            <li><a href="./index.html#parrilla">Parrilla de Canal 09</a></li>
             <li><a href="./historia.html">Historia y Estado Barinas</a></li>
             <li><a href="./anunciate.html">Anúnciate</a></li>
           </ul>
@@ -228,6 +241,7 @@
             <li><a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer">YouTube Oficial</a></li>
             <li><a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer">Instagram (@barinastvoficial)</a></li>
             <li><a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer">TikTok (@antoniomezabarinastv)</a></li>
+            <li><a href="https://www.facebook.com/barinastv.tutelevisoraregional/" target="_blank" rel="noopener noreferrer">Facebook Regional</a></li>
             <li><a href="https://x.com/barinastv_09" target="_blank" rel="noopener noreferrer">X (@barinastv_09)</a></li>
           </ul>
         </div>
