@@ -1,0 +1,109 @@
+/* ==========================================================================
+   Trust bar · Cintillo infinito de aliados (CSS puro, sin JS)
+   - Pista duplicada (2× listas idénticas) + translateX(0 → -50%) lineal.
+   - Bordes desvanecidos con mask-image, pausa en :hover / :focus-within.
+   - La copia lleva aria-hidden="true" y tabindex="-1" en sus enlaces.
+   - prefers-reduced-motion: sin animación + scroll táctil horizontal.
+   ========================================================================== */
+.allies-marquee { position: relative; }
+.mq-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.mq-eyebrow { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; line-height: 1.4; }
+.mq-note { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; white-space: nowrap; }
+.marquee {
+  --mq-gap: 44px;
+  position: relative;
+  overflow: hidden;
+  padding-block: 18px;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+          mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: mq-scroll var(--mq-speed, 40s) linear infinite;
+  will-change: transform;
+}
+.mq-reverse .marquee-track { animation-direction: reverse; }
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track { animation-play-state: paused; }
+.mq-list {
+  display: flex;
+  align-items: center;
+  gap: var(--mq-gap);
+  margin: 0;
+  padding: 0 var(--mq-gap) 0 0; /* separación final = gap → bucle sin salto */
+  list-style: none;
+  flex-shrink: 0;
+}
+.mq-item { flex-shrink: 0; }
+.mq-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  border-radius: 10px;
+  transition: opacity 0.2s ease, filter 0.2s ease, transform 0.2s ease;
+}
+a.mq-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.mq-logo { display: block; height: 44px; object-fit: contain; } /* ancho = atributo width → CLS 0 aunque no haya cargado */
+.mq-mono {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.mq-txt { display: flex; flex-direction: column; gap: 3px; }
+.mq-txt b { font-size: 15px; font-weight: 700; line-height: 1.1; letter-spacing: -0.01em; }
+.mq-txt small { font-size: 10.5px; font-weight: 600; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.72; }
+.mq-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@keyframes mq-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@media (max-width: 640px) {
+  .marquee { --mq-gap: 32px; padding-block: 16px; }
+  .mq-head { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+  }
+  .marquee-track { animation: none; will-change: auto; }
+  .mq-dup { display: none; }
+  .mq-list { padding-inline: 8% 8%; }
+  .mq-item { scroll-snap-align: center; }
+}
+
+/* ---- Tema Barinas TV · Obsidian Glass (#08080A) ---- */
+.allies-marquee { padding: 56px 0 8px; }
+.allies-marquee .mq-eyebrow { color: var(--muted, #A1A7B5); display: inline-flex; align-items: center; gap: 10px; }
+.allies-marquee .mq-eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--red, #E51925); box-shadow: 0 0 12px rgba(229, 25, 37, 0.6); }
+.allies-marquee .mq-rows {
+  background: rgba(255, 255, 255, 0.025);
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+.allies-marquee .marquee { color: #FFFFFF; }
+.allies-marquee .mq-link { opacity: 0.72; }
+.allies-marquee .mq-logo { filter: grayscale(1) brightness(1.6) contrast(1.05); transition: filter 0.2s ease; }
+.allies-marquee .mq-mono { color: #FFFFFF; border: 1.5px solid rgba(255, 255, 255, 0.38); background: transparent; }
+.allies-marquee .mq-txt small { color: var(--muted, #A1A7B5); opacity: 1; }
+.allies-marquee .mq-link:hover,
+.allies-marquee .mq-link:focus-visible { opacity: 1; }
+.allies-marquee .mq-link:hover .mq-logo,
+.allies-marquee .mq-link:focus-visible .mq-logo { filter: none; }
+.allies-marquee .mq-link:hover .mq-mono,
+.allies-marquee .mq-link:focus-visible .mq-mono { color: var(--c); border-color: var(--c); }
