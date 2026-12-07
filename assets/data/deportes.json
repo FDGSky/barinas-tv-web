@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-07T07:28:51Z",
+  "updatedAt": "2026-12-07T07:36:51Z",
   "futve": {
     "spotlight": {
-      "name": "Zamora FC · Barinas",
-      "subtitle": "Club activo de Barinas en la Primera División de Venezuela (Liga FUTVE) · Estadio La Carolina",
+      "name": "Zamora FC · Barinas (Primera División)",
+      "subtitle": "Club profesional barinés en la máxima categoría del fútbol venezolano (Liga FUTVE) · Estadio La Carolina",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png",
       "standing": "9.º en Primera División",
       "record": "4-5-4"
@@ -12,7 +12,7 @@
       {
         "id": "401937653",
         "date": "2026-12-05T22:00Z",
-        "label": "Liga FUTVE · Jornada Actual",
+        "label": "Liga FUTVE · Primera División",
         "state": "post",
         "detail": "Final",
         "isBarinas": false,
@@ -29,6 +29,94 @@
           "abbr": "CAR",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6037.png",
           "score": "1"
+        }
+      },
+      {
+        "id": "401934195",
+        "date": "2026-11-29T22:30Z",
+        "label": "Liga FUTVE · Primera División",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": false,
+        "home": {
+          "id": "4818",
+          "name": "Táchira",
+          "abbr": "TAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4818.png",
+          "score": "2"
+        },
+        "away": {
+          "id": "6037",
+          "name": "Carabobo",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6037.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401930995",
+        "date": "2026-11-21T21:30Z",
+        "label": "Liga FUTVE · Primera División",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": false,
+        "home": {
+          "id": "4818",
+          "name": "Táchira",
+          "abbr": "TAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4818.png",
+          "score": "2"
+        },
+        "away": {
+          "id": "4811",
+          "name": "Caracas",
+          "abbr": "CFC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4811.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401930989",
+        "date": "2026-11-21T21:30Z",
+        "label": "Liga FUTVE · Primera División",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": false,
+        "home": {
+          "id": "6037",
+          "name": "Carabobo",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6037.png",
+          "score": "1"
+        },
+        "away": {
+          "id": "6762",
+          "name": "Portuguesa",
+          "abbr": "POR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6762.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401930991",
+        "date": "2026-11-08T21:30Z",
+        "label": "Liga FUTVE · Primera División",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": false,
+        "home": {
+          "id": "17090",
+          "name": "La Guaira",
+          "abbr": "LGA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17090.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "6037",
+          "name": "Carabobo",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6037.png",
+          "score": "0"
         }
       },
       {
@@ -50,94 +138,6 @@
           "name": "Anzoátegui FC",
           "abbr": "ANZ",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13783.png",
-          "score": "2"
-        }
-      },
-      {
-        "id": "401903441",
-        "date": "2026-10-11T21:30Z",
-        "label": "Zamora FC · Liga FUTVE",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": true,
-        "home": {
-          "id": "4811",
-          "name": "Caracas",
-          "abbr": "CFC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4811.png",
-          "score": "4"
-        },
-        "away": {
-          "id": "6763",
-          "name": "Zamora FC",
-          "abbr": "ZAM",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png",
-          "score": "1"
-        }
-      },
-      {
-        "id": "401903319",
-        "date": "2026-09-20T20:00Z",
-        "label": "Zamora FC · Liga FUTVE",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": true,
-        "home": {
-          "id": "6763",
-          "name": "Zamora FC",
-          "abbr": "ZAM",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png",
-          "score": "1"
-        },
-        "away": {
-          "id": "13481",
-          "name": "Metropolitanos",
-          "abbr": "MET",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13481.png",
-          "score": "3"
-        }
-      },
-      {
-        "id": "401903334",
-        "date": "2026-09-16T22:00Z",
-        "label": "Zamora FC · Liga FUTVE",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": true,
-        "home": {
-          "id": "6041",
-          "name": "Monagas",
-          "abbr": "MSC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6041.png",
-          "score": "1"
-        },
-        "away": {
-          "id": "6763",
-          "name": "Zamora FC",
-          "abbr": "ZAM",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401903349",
-        "date": "2026-09-13T20:00Z",
-        "label": "Zamora FC · Liga FUTVE",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": true,
-        "home": {
-          "id": "6763",
-          "name": "Zamora FC",
-          "abbr": "ZAM",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png",
-          "score": "1"
-        },
-        "away": {
-          "id": "5268",
-          "name": "Trujillanos",
-          "abbr": "TRU",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5268.png",
           "score": "2"
         }
       }
@@ -402,421 +402,473 @@
       }
     ]
   },
-  "nba": {
+  "spb": {
+    "season": "SPB 2026",
+    "spotlight": {
+      "name": "Superliga Profesional de Baloncesto (SPB)",
+      "subtitle": "Máxima liga profesional de baloncesto de Venezuela · Marinos de Oriente, Cocodrilos, Trotamundos, Gaiteros, Guaiqueríes y Spartans",
+      "champion": "Marinos de Oriente (Campeón SPB 2026)",
+      "clubs": "13 franquicias profesionales"
+    },
     "matches": [
       {
-        "id": "401937096",
-        "date": "2026-12-06T20:30Z",
-        "label": "NBA",
+        "id": "4735922",
+        "date": "2026-06-18T19:00:00-04:00",
+        "label": "SPB · Final",
         "state": "post",
         "detail": "Final",
         "isBarinas": false,
         "home": {
-          "id": "10",
-          "name": "Rockets",
-          "abbr": "HOU",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-          "score": "121"
+          "id": "18913",
+          "name": "Marinos de Oriente",
+          "abbr": "MAR",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18913",
+          "score": "82"
         },
         "away": {
-          "id": "21",
-          "name": "Suns",
-          "abbr": "PHX",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-          "score": "110"
+          "id": "18927",
+          "name": "Guaiqueríes de Margarita",
+          "abbr": "GUA",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18927",
+          "score": "65"
         }
       },
       {
-        "id": "401937097",
-        "date": "2026-12-06T22:00Z",
-        "label": "NBA",
+        "id": "4733797",
+        "date": "2026-06-16T19:00:00-04:00",
+        "label": "SPB · Final",
         "state": "post",
         "detail": "Final",
         "isBarinas": false,
         "home": {
-          "id": "26",
-          "name": "Jazz",
-          "abbr": "UTAH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-          "score": "136"
+          "id": "18913",
+          "name": "Marinos de Oriente",
+          "abbr": "MAR",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18913",
+          "score": "70"
         },
         "away": {
-          "id": "15",
-          "name": "Bucks",
-          "abbr": "MIL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-          "score": "109"
+          "id": "18927",
+          "name": "Guaiqueríes de Margarita",
+          "abbr": "GUA",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18927",
+          "score": "81"
         }
       },
       {
-        "id": "401937098",
-        "date": "2026-12-06T23:00Z",
-        "label": "NBA",
+        "id": "4733796",
+        "date": "2026-06-15T19:00:00-04:00",
+        "label": "SPB · Final",
         "state": "post",
         "detail": "Final",
         "isBarinas": false,
         "home": {
-          "id": "5",
-          "name": "Cavaliers",
-          "abbr": "CLE",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-          "score": "105"
+          "id": "18913",
+          "name": "Marinos de Oriente",
+          "abbr": "MAR",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18913",
+          "score": "80"
         },
         "away": {
-          "id": "19",
-          "name": "Magic",
-          "abbr": "ORL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-          "score": "118"
+          "id": "18927",
+          "name": "Guaiqueríes de Margarita",
+          "abbr": "GUA",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18927",
+          "score": "79"
         }
       },
       {
-        "id": "401937099",
-        "date": "2026-12-06T23:00Z",
-        "label": "NBA",
+        "id": "4733795",
+        "date": "2026-06-12T19:30:00-04:00",
+        "label": "SPB · Final",
         "state": "post",
         "detail": "Final",
         "isBarinas": false,
         "home": {
-          "id": "18",
-          "name": "Knicks",
-          "abbr": "NY",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-          "score": "112"
+          "id": "18927",
+          "name": "Guaiqueríes de Margarita",
+          "abbr": "GUA",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18927",
+          "score": "70"
         },
         "away": {
-          "id": "27",
-          "name": "Wizards",
-          "abbr": "WSH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-          "score": "115"
+          "id": "18913",
+          "name": "Marinos de Oriente",
+          "abbr": "MAR",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18913",
+          "score": "71"
         }
       },
       {
-        "id": "401937100",
-        "date": "2026-12-07T00:00Z",
-        "label": "NBA",
+        "id": "4733794",
+        "date": "2026-06-11T19:30:00-04:00",
+        "label": "SPB · Final",
         "state": "post",
         "detail": "Final",
         "isBarinas": false,
         "home": {
-          "id": "16",
-          "name": "Timberwolves",
-          "abbr": "MIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-          "score": "105"
+          "id": "18927",
+          "name": "Guaiqueríes de Margarita",
+          "abbr": "GUA",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18927",
+          "score": "68"
         },
         "away": {
-          "id": "12",
-          "name": "Clippers",
-          "abbr": "LAC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-          "score": "104"
+          "id": "18913",
+          "name": "Marinos de Oriente",
+          "abbr": "MAR",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18913",
+          "score": "71"
         }
       },
       {
-        "id": "401937101",
-        "date": "2026-12-07T00:00Z",
-        "label": "NBA",
+        "id": "4727485",
+        "date": "2026-06-07T18:00:00-04:00",
+        "label": "SPB · Semifinales",
         "state": "post",
         "detail": "Final",
         "isBarinas": false,
         "home": {
-          "id": "25",
-          "name": "Thunder",
-          "abbr": "OKC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-          "score": "113"
+          "id": "18901",
+          "name": "Cocodrilos de Caracas",
+          "abbr": "COC",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/18901",
+          "score": "83"
         },
         "away": {
-          "id": "13",
-          "name": "Lakers",
-          "abbr": "LAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-          "score": "117"
-        }
-      },
-      {
-        "id": "401937102",
-        "date": "2026-12-07T02:00Z",
-        "label": "NBA",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": false,
-        "home": {
-          "id": "7",
-          "name": "Nuggets",
-          "abbr": "DEN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-          "score": "115"
-        },
-        "away": {
-          "id": "23",
-          "name": "Kings",
-          "abbr": "SAC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-          "score": "102"
-        }
-      }
-    ],
-    "standings": [
-      {
-        "name": "Conferencia Este",
-        "rows": [
-          {
-            "rank": 1,
-            "name": "76ers",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-            "w": "18",
-            "l": "6",
-            "pct": ".750",
-            "gb": "-"
-          },
-          {
-            "rank": 2,
-            "name": "Heat",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-            "w": "14",
-            "l": "7",
-            "pct": ".667",
-            "gb": "2.5"
-          },
-          {
-            "rank": 3,
-            "name": "Celtics",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-            "w": "15",
-            "l": "8",
-            "pct": ".652",
-            "gb": "2.5"
-          },
-          {
-            "rank": 4,
-            "name": "Hawks",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-            "w": "14",
-            "l": "8",
-            "pct": ".636",
-            "gb": "3"
-          },
-          {
-            "rank": 5,
-            "name": "Pistons",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-            "w": "14",
-            "l": "8",
-            "pct": ".636",
-            "gb": "3"
-          }
-        ]
-      },
-      {
-        "name": "Conferencia Oeste",
-        "rows": [
-          {
-            "rank": 1,
-            "name": "Spurs",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-            "w": "19",
-            "l": "5",
-            "pct": ".792",
-            "gb": "-"
-          },
-          {
-            "rank": 2,
-            "name": "Rockets",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-            "w": "18",
-            "l": "5",
-            "pct": ".783",
-            "gb": "0.5"
-          },
-          {
-            "rank": 3,
-            "name": "Lakers",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-            "w": "18",
-            "l": "5",
-            "pct": ".783",
-            "gb": "0.5"
-          },
-          {
-            "rank": 4,
-            "name": "Timberwolves",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-            "w": "18",
-            "l": "6",
-            "pct": ".750",
-            "gb": "1"
-          },
-          {
-            "rank": 5,
-            "name": "Grizzlies",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-            "w": "16",
-            "l": "8",
-            "pct": ".667",
-            "gb": "3"
-          }
-        ]
-      }
-    ]
-  },
-  "laliga": {
-    "matches": [
-      {
-        "id": "401882781",
-        "date": "2026-12-06T13:00Z",
-        "label": "LaLiga",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": false,
-        "home": {
-          "id": "97",
-          "name": "Osasuna",
-          "abbr": "OSA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": "2"
-        },
-        "away": {
-          "id": "3751",
-          "name": "Elche",
-          "abbr": "ELC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401882785",
-        "date": "2026-12-06T15:15Z",
-        "label": "LaLiga",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": false,
-        "home": {
-          "id": "93",
-          "name": "Athletic",
-          "abbr": "ATH",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "score": "1"
-        },
-        "away": {
-          "id": "86",
-          "name": "Real Madrid",
-          "abbr": "RMA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "1"
-        }
-      },
-      {
-        "id": "401882782",
-        "date": "2026-12-06T17:30Z",
-        "label": "LaLiga",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": false,
-        "home": {
-          "id": "2922",
-          "name": "Getafe",
-          "abbr": "GET",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "94",
-          "name": "Valencia",
-          "abbr": "VAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": "3"
-        }
-      },
-      {
-        "id": "401882784",
-        "date": "2026-12-06T20:00Z",
-        "label": "LaLiga",
-        "state": "post",
-        "detail": "Final",
-        "isBarinas": false,
-        "home": {
-          "id": "1068",
-          "name": "Atlético",
-          "abbr": "ATM",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "5"
-        },
-        "away": {
-          "id": "244",
-          "name": "Betis",
-          "abbr": "BET",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "6"
+          "id": "18927",
+          "name": "Guaiqueríes de Margarita",
+          "abbr": "GUA",
+          "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18927",
+          "score": "86"
         }
       }
     ],
     "standings": [
       {
         "rank": 1,
-        "name": "Barcelona",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-        "pj": "16",
-        "dg": "+44",
-        "pts": "45"
+        "name": "Gaiteros del Zulia",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/18928",
+        "pj": "23",
+        "w": "20",
+        "l": "3",
+        "pts": "43"
       },
       {
         "rank": 2,
-        "name": "Real Madrid",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "pj": "16",
-        "dg": "+25",
-        "pts": "37"
+        "name": "Cocodrilos de Caracas",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v1/Competitors/18901",
+        "pj": "24",
+        "w": "19",
+        "l": "5",
+        "pts": "43"
       },
       {
         "rank": 3,
-        "name": "Atlético",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "pj": "16",
-        "dg": "+15",
-        "pts": "34"
+        "name": "Spartans Distrito Capital",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/67544",
+        "pj": "24",
+        "w": "16",
+        "l": "8",
+        "pts": "40"
       },
       {
         "rank": 4,
-        "name": "Betis",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "pj": "15",
-        "dg": "+5",
-        "pts": "30"
+        "name": "Guaiqueríes de Margarita",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18927",
+        "pj": "24",
+        "w": "15",
+        "l": "9",
+        "pts": "39"
       },
       {
         "rank": 5,
-        "name": "Sevilla",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "pj": "14",
-        "dg": "0",
-        "pts": "22"
+        "name": "Trotamundos de Carabobo",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/18930",
+        "pj": "24",
+        "w": "15",
+        "l": "9",
+        "pts": "39"
       },
       {
         "rank": 6,
-        "name": "Real Sociedad",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "pj": "16",
-        "dg": "-8",
-        "pts": "22"
+        "name": "Marinos de Oriente",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/18913",
+        "pj": "24",
+        "w": "14",
+        "l": "10",
+        "pts": "38"
       },
       {
         "rank": 7,
-        "name": "Villarreal",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-        "pj": "15",
-        "dg": "+4",
-        "pts": "21"
+        "name": "Pioneros del Ávila",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/68158",
+        "pj": "24",
+        "w": "13",
+        "l": "11",
+        "pts": "37"
       },
       {
         "rank": 8,
-        "name": "Athletic",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "pj": "14",
+        "name": "Brillantes del Zulia",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/67546",
+        "pj": "24",
+        "w": "11",
+        "l": "13",
+        "pts": "35"
+      },
+      {
+        "rank": 9,
+        "name": "Héroes de Falcón",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v3/Competitors/16667",
+        "pj": "24",
+        "w": "10",
+        "l": "14",
+        "pts": "34"
+      },
+      {
+        "rank": 10,
+        "name": "Diablos de Miranda",
+        "logo": "https://imagecache.365scores.com/image/upload/f_png,w_48,h_48,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v2/Competitors/56227",
+        "pj": "24",
+        "w": "8",
+        "l": "16",
+        "pts": "32"
+      }
+    ]
+  },
+  "vinotinto": {
+    "spotlight": {
+      "name": "La Vinotinto · Selección Absoluta",
+      "subtitle": "Selección mayor de fútbol de Venezuela en competencias oficiales FIFA y Eliminatorias CONMEBOL",
+      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
+      "category": "Selección Mayor FIFA",
+      "confed": "CONMEBOL"
+    },
+    "matches": [
+      {
+        "id": "401930978",
+        "date": "2026-11-17T16:00Z",
+        "label": "Selección Mayor · FIFA",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": true,
+        "home": {
+          "id": "454",
+          "name": "Rusia",
+          "abbr": "RUS",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
+          "score": "2"
+        },
+        "away": {
+          "id": "213",
+          "name": "Venezuela",
+          "abbr": "VEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401919976",
+        "date": "2026-10-06T17:00Z",
+        "label": "Selección Mayor · FIFA",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": true,
+        "home": {
+          "id": "2917",
+          "name": "Jordania",
+          "abbr": "JOR",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "213",
+          "name": "Venezuela",
+          "abbr": "VEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401902634",
+        "date": "2026-10-02T11:00Z",
+        "label": "Selección Mayor · FIFA",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": true,
+        "home": {
+          "id": "451",
+          "name": "Corea del Sur",
+          "abbr": "KOR",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kors.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "213",
+          "name": "Venezuela",
+          "abbr": "VEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401902642",
+        "date": "2026-09-28T10:25Z",
+        "label": "Selección Mayor · FIFA",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": true,
+        "home": {
+          "id": "627",
+          "name": "Japón",
+          "abbr": "JPN",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
+          "score": "2"
+        },
+        "away": {
+          "id": "213",
+          "name": "Venezuela",
+          "abbr": "VEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
+          "score": "1"
+        }
+      },
+      {
+        "id": "401873603",
+        "date": "2026-06-10T01:00Z",
+        "label": "Selección Mayor · FIFA",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": true,
+        "home": {
+          "id": "4375",
+          "name": "Irak",
+          "abbr": "IRQ",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irq.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "213",
+          "name": "Venezuela",
+          "abbr": "VEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
+          "score": "2"
+        }
+      },
+      {
+        "id": "401871361",
+        "date": "2026-06-06T22:00Z",
+        "label": "Selección Mayor · FIFA",
+        "state": "post",
+        "detail": "Final",
+        "isBarinas": true,
+        "home": {
+          "id": "213",
+          "name": "Venezuela",
+          "abbr": "VEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
+          "score": "1"
+        },
+        "away": {
+          "id": "465",
+          "name": "Turquía",
+          "abbr": "TUR",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
+          "score": "2"
+        }
+      }
+    ],
+    "standings": [
+      {
+        "rank": 1,
+        "id": "202",
+        "name": "Argentina",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+        "pj": "18",
+        "dg": "+21",
+        "pts": "38"
+      },
+      {
+        "rank": 2,
+        "id": "209",
+        "name": "Ecuador",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+        "pj": "18",
+        "dg": "+9",
+        "pts": "29"
+      },
+      {
+        "rank": 3,
+        "id": "208",
+        "name": "Colombia",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
+        "pj": "18",
+        "dg": "+10",
+        "pts": "28"
+      },
+      {
+        "rank": 4,
+        "id": "212",
+        "name": "Uruguay",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
+        "pj": "18",
+        "dg": "+10",
+        "pts": "28"
+      },
+      {
+        "rank": 5,
+        "id": "205",
+        "name": "Brasil",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+        "pj": "18",
+        "dg": "+7",
+        "pts": "28"
+      },
+      {
+        "rank": 6,
+        "id": "210",
+        "name": "Paraguay",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/par.png",
+        "pj": "18",
         "dg": "+4",
+        "pts": "28"
+      },
+      {
+        "rank": 7,
+        "id": "204",
+        "name": "Bolivia",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bol.png",
+        "pj": "18",
+        "dg": "-18",
         "pts": "20"
+      },
+      {
+        "rank": 8,
+        "id": "213",
+        "name": "Venezuela",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ven.png",
+        "pj": "18",
+        "dg": "-10",
+        "pts": "18"
+      },
+      {
+        "rank": 9,
+        "id": "211",
+        "name": "Perú",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
+        "pj": "18",
+        "dg": "-15",
+        "pts": "12"
+      },
+      {
+        "rank": 10,
+        "id": "207",
+        "name": "Chile",
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+        "pj": "18",
+        "dg": "-18",
+        "pts": "11"
       }
     ]
   }

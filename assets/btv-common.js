@@ -5,13 +5,15 @@
   window.BTV_NOTIFY_EMAIL = window.BTV_NOTIFY_EMAIL || "";
   window.BTV_WHATSAPP = window.BTV_WHATSAPP || "";
 
-  // Live VET Clock (Venezuela — 24h format matching 19:15 VET capsule)
+  // Live VET Clock (Venezuela — 24h format matching 19:15 VET capsule + smartphone status bar)
   function tickClock() {
     const els = document.querySelectorAll("[data-vet-clock]");
-    if (!els.length) return;
+    const hmEls = document.querySelectorAll("[data-vet-hm]");
+    if (!els.length && !hmEls.length) return;
+    let hm = "19:15";
     let txt = "BARINAS VET";
     try {
-      const hm = new Intl.DateTimeFormat("es-VE", {
+      hm = new Intl.DateTimeFormat("es-VE", {
         timeZone: "America/Caracas",
         hour: "2-digit",
         minute: "2-digit",
@@ -20,6 +22,7 @@
       txt = `${hm} VET`;
     } catch (_) {}
     els.forEach(el => { el.textContent = txt; });
+    hmEls.forEach(el => { el.textContent = hm; });
   }
   tickClock();
   setInterval(tickClock, 15000);

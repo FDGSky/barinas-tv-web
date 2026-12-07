@@ -263,19 +263,19 @@
 
         <!-- CONTEXTUAL BRIDGE SHOWN WHEN FILTERING BY 'DEPORTES' -->
         <div id="deportes-cta-strip" class="deportes-cta-strip" hidden>
-          <p><strong>Marcadores en vivo de Primeras Divisiones:</strong> Consulta resultados actuales de Zamora FC (Liga FUTVE), LVBP, NBA y LaLiga con actualización automática.</p>
+          <p><strong>Deporte Profesional de Venezuela:</strong> Resultados actuales de Liga FUTVE, LVBP, SPB Venezuela y La Vinotinto Absoluta con actualización automática.</p>
           <a href="#deportes" class="btn btn-white" style="min-height:38px;padding:0 16px;font-size:13px">Ver Resultados en Vivo ↓</a>
         </div>
       </div>
     </section>
 
-    <!-- DEPORTE BARINÉS · RESULTADOS EN VIVO DE PRIMERAS DIVISIONES (ACTUALIZACIÓN AUTOMÁTICA) -->
+    <!-- DEPORTE BARINÉS · RESULTADOS EN VIVO DE LIGAS PROFESIONALES DE VENEZUELA (ACTUALIZACIÓN AUTOMÁTICA) -->
     <section class="sec" id="deportes">
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <h2 class="sec-title">Deporte Barinés · Resultados en Vivo</h2>
-            <p class="sec-sub">Marcadores actuales y tablas de posiciones de primeras divisiones en tiempo real — actualización automática.</p>
+            <h2 class="sec-title">Deporte Profesional · Venezuela en Vivo</h2>
+            <p class="sec-sub">Resultados y tablas oficiales de las máximas categorías profesionales de Venezuela — solo equipos de Primera División y Selección Mayor.</p>
           </div>
           <div class="sports-head-actions">
             <button type="button" id="sports-refresh-btn" class="btn btn-glass" style="min-height:40px;padding:0 16px;font-size:13px">↻ Actualizar</button>
@@ -284,11 +284,11 @@
         </div>
 
         <div class="sports-toolbar">
-          <div class="filter-pills" role="tablist" aria-label="Seleccionar liga de primera división">
-            <button type="button" class="filter-pill league-tab" data-league="futve" role="tab" aria-selected="true">Zamora FC · Liga FUTVE</button>
+          <div class="filter-pills" role="tablist" aria-label="Seleccionar liga profesional de Venezuela">
+            <button type="button" class="filter-pill league-tab" data-league="futve" role="tab" aria-selected="true">Fútbol · Liga FUTVE</button>
             <button type="button" class="filter-pill league-tab" data-league="lvbp" role="tab" aria-selected="false">Béisbol · LVBP</button>
-            <button type="button" class="filter-pill league-tab" data-league="nba" role="tab" aria-selected="false">Baloncesto · NBA</button>
-            <button type="button" class="filter-pill league-tab" data-league="laliga" role="tab" aria-selected="false">Fútbol · LaLiga</button>
+            <button type="button" class="filter-pill league-tab" data-league="spb" role="tab" aria-selected="false">Baloncesto · SPB</button>
+            <button type="button" class="filter-pill league-tab" data-league="vinotinto" role="tab" aria-selected="false">La Vinotinto · Absoluta</button>
           </div>
           <span class="sports-sync-meta" id="sports-sync-meta">
             <span class="sync-dot" aria-hidden="true"></span>
@@ -323,24 +323,24 @@
       </div>
     </section>
 
-    <!-- TIKTOK EN PANTALLA DE ANTONIO MEZA (REPRODUCTOR OFICIAL DE TIKTOK — CERO YOUTUBE SHORTS) -->
+    <!-- TIKTOK EN PANTALLA DE ANTONIO MEZA (MARCO DE TELÉFONO + REPRODUCTOR OFICIAL TIKTOK) -->
     <section class="sec" id="tiktok-clips">
       <div class="wrap">
         <div class="sec-head">
           <div>
             <h2 class="sec-title">TikTok en Pantalla · Antonio Meza</h2>
-            <p class="sec-sub">Reproduce los últimos TikToks de @antoniomezabarinastv directamente en la pantalla oficial de TikTok o explora el muro completo en vivo.</p>
+            <p class="sec-sub">Reproduce los últimos TikToks de @antoniomezabarinastv directamente en formato teléfono o explora el muro completo en vivo.</p>
           </div>
           <div class="tt-head-actions">
             <div class="tt-mode-bar" role="tablist" aria-label="Modo de pantalla de TikTok">
-              <button type="button" class="tt-mode-tab" data-tt-mode="player" role="tab" aria-selected="true">Pantalla 9:16</button>
+              <button type="button" class="tt-mode-tab" data-tt-mode="player" role="tab" aria-selected="true">Teléfono 9:16</button>
               <button type="button" class="tt-mode-tab" data-tt-mode="profile" role="tab" aria-selected="false">Muro Oficial TikTok</button>
             </div>
             <a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer" class="btn btn-glass" style="min-height:40px;padding:0 16px;font-size:13px">Abrir TikTok ↗</a>
           </div>
         </div>
 
-        <!-- MODO 1: PANTALLA VERTICAL 9:16 CON REPRODUCTOR OFICIAL TIKTOK PLAYER V1 -->
+        <!-- MODO 1: MARCO DE TELÉFONO 9:16 CON REPRODUCTOR OFICIAL TIKTOK PLAYER V1 -->
         <div id="tt-panel-player" class="tt-panel">
           <div class="clips-grid">
             <div>
@@ -361,9 +361,32 @@
             </div>
 
             <div class="reel-stage">
-              <div class="reel-phone" id="reel-phone">
-                <div class="reel-track" id="reel-track"></div>
-                <div class="reel-player-layer" id="reel-player-layer" aria-live="polite"></div>
+              <div class="phone-device">
+                <span class="phone-side-btn phone-btn-mute" aria-hidden="true"></span>
+                <span class="phone-side-btn phone-btn-vol1" aria-hidden="true"></span>
+                <span class="phone-side-btn phone-btn-vol2" aria-hidden="true"></span>
+                <span class="phone-side-btn phone-btn-power" aria-hidden="true"></span>
+                <div class="reel-phone" id="reel-phone">
+                  <div class="phone-screen">
+                    <div class="phone-topbar" aria-hidden="true">
+                      <span class="phone-time" data-vet-hm>19:15</span>
+                      <div class="phone-island">
+                        <span class="phone-speaker"></span>
+                        <span class="phone-cam"></span>
+                      </div>
+                      <span class="phone-icons">
+                        <svg width="13" height="10" viewBox="0 0 16 12" fill="currentColor"><rect x="0" y="8" width="2.6" height="4" rx="0.8"/><rect x="4.2" y="5.5" width="2.6" height="6.5" rx="0.8"/><rect x="8.4" y="3" width="2.6" height="9" rx="0.8"/><rect x="12.6" y="0.5" width="2.6" height="11.5" rx="0.8"/></svg>
+                        <span>5G</span>
+                        <svg width="20" height="10" viewBox="0 0 24 12" fill="none"><rect x="0.75" y="1.25" width="19.5" height="9.5" rx="2.5" stroke="currentColor" stroke-width="1.4"/><rect x="2.8" y="3.2" width="14.5" height="5.6" rx="1.2" fill="currentColor"/><path d="M21.8 4.2v3.6a1.5 1.5 0 0 0 0-3.6Z" fill="currentColor"/></svg>
+                      </span>
+                    </div>
+                    <div class="reel-viewport">
+                      <div class="reel-track" id="reel-track"></div>
+                      <div class="reel-player-layer" id="reel-player-layer" aria-live="polite"></div>
+                    </div>
+                    <div class="phone-homebar" aria-hidden="true"><span></span></div>
+                  </div>
+                </div>
               </div>
               <div class="reel-nav">
                 <button type="button" id="reel-prev" class="rail-arrow" aria-label="TikTok anterior">‹</button>
@@ -371,7 +394,7 @@
                 <button type="button" id="reel-next" class="rail-arrow" aria-label="Siguiente TikTok">›</button>
               </div>
               <div class="reel-ext-bar">
-                <a id="reel-direct-link" href="https://www.tiktok.com/@antoniomezabarinastv/video/7715967224606887188" target="_blank" rel="noopener noreferrer" class="inline-link">Ver este video en TikTok ↗</a>
+                <a id="reel-direct-link" href="https://www.tiktok.com/@antoniomezabarinastv/video/7716274421542980884" target="_blank" rel="noopener noreferrer" class="inline-link">Ver este video en TikTok ↗</a>
                 <button type="button" id="reel-stop-btn" class="inline-link" hidden>✕ Ver portada</button>
               </div>
             </div>
@@ -1200,69 +1223,93 @@
         };
       }
 
-      function buildNbaHtml(nba) {
-        if (!nba) return '<div class="sports-loading">Resultados NBA en actualización.</div>';
-        const cards = (nba.matches || []).map(renderStoredMatchCard).join("");
-        const groups = nba.standings || [];
-        if (!groups.length) {
-          return `<div class="scores-grid scores-grid-3">${cards || '<div class="sports-loading">Sin partidos NBA hoy.</div>'}</div>`;
-        }
-        const standHtml = groups.map(grp => `
-          <div class="standings-group-title">${esc(grp.name)}</div>
+      function buildSpbHtml(spb) {
+        if (!spb) return '<div class="sports-loading">Resultados de la SPB Venezuela en actualización.</div>';
+        const sp = spb.spotlight || {};
+        const cards = (spb.matches || []).map(renderStoredMatchCard).join("");
+        const rows = spb.standings || [];
+        const standHtml = rows.length ? `
           <table class="standings-table">
-            <thead><tr><th>#</th><th>Equipo</th><th class="num">G</th><th class="num">P</th><th class="num">PCT</th></tr></thead>
+            <thead><tr><th>#</th><th>Equipo</th><th class="num">G</th><th class="num">P</th><th class="num">PTS</th></tr></thead>
             <tbody>
-              ${(grp.rows || []).map((r, i) => `
-                <tr class="${i === 0 ? "is-top" : ""}">
+              ${rows.map((r, i) => `
+                <tr class="${i < 4 ? "is-top" : ""}">
                   <td>${esc(r.rank)}</td>
                   <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
                   <td class="num">${esc(r.w)}</td>
                   <td class="num">${esc(r.l)}</td>
-                  <td class="num"><strong>${esc(r.pct)}</strong></td>
+                  <td class="num"><strong>${esc(r.pts)}</strong></td>
                 </tr>
               `).join("")}
             </tbody>
           </table>
-        `).join("");
+        ` : '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla SPB en actualización.</p>';
+
         return `
+          <div class="club-spotlight">
+            <div class="club-spot-id">
+              <span class="match-sigil" style="width:48px;height:48px;border-radius:12px;font-size:14px;background:linear-gradient(135deg,#E51925,#1E293B)" aria-hidden="true">SPB</span>
+              <div>
+                <h3>${esc(sp.name || "Superliga Profesional de Baloncesto (SPB)")}</h3>
+                <p>${esc(sp.subtitle || "Máxima liga profesional de baloncesto de Venezuela")}</p>
+              </div>
+            </div>
+            <div class="club-spot-stats">
+              <span class="spot-chip"><strong>Vigente:</strong> ${esc(sp.champion || "Marinos de Oriente")}</span>
+              <span class="spot-chip"><strong>Liga Mayor:</strong> ${esc(sp.clubs || "13 franquicias")}</span>
+            </div>
+          </div>
           <div class="sports-split">
-            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos NBA activos hoy.</div>'}</div>
+            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos SPB registrados.</div>'}</div>
             <aside class="standings-panel">
-              <h3>Top 5 NBA <span>Conferencias</span></h3>
+              <h3>Tabla SPB <span>${esc(spb.season || "SPB 2026")}</span></h3>
               ${standHtml}
             </aside>
           </div>
         `;
       }
 
-      function buildLaLigaHtml(ll) {
-        if (!ll) return '<div class="sports-loading">Resultados LaLiga en actualización.</div>';
-        const cards = (ll.matches || []).map(renderStoredMatchCard).join("");
-        const rows = ll.standings || [];
-        if (!rows.length) {
-          return `<div class="scores-grid scores-grid-3">${cards || '<div class="sports-loading">Sin partidos LaLiga hoy.</div>'}</div>`;
-        }
-        const standHtml = `
+      function buildVinotintoHtml(vt) {
+        if (!vt) return '<div class="sports-loading">Resultados de La Vinotinto en actualización.</div>';
+        const sp = vt.spotlight || {};
+        const cards = (vt.matches || []).map(renderStoredMatchCard).join("");
+        const rows = vt.standings || [];
+        const standHtml = rows.length ? `
           <table class="standings-table">
-            <thead><tr><th>#</th><th>Club</th><th class="num">PJ</th><th class="num">DG</th><th class="num">PTS</th></tr></thead>
+            <thead><tr><th>#</th><th>Selección</th><th class="num">PJ</th><th class="num">DG</th><th class="num">PTS</th></tr></thead>
             <tbody>
-              ${rows.map((r, i) => `
-                <tr class="${i < 4 ? "is-top" : ""}">
+              ${rows.map((r, i) => {
+                const isVen = String(r.id) === "213" || (r.name || "").toLowerCase().includes("venezuela");
+                return `<tr class="${isVen ? "is-barinas-row" : (i < 6 ? "is-top" : "")}">
                   <td>${esc(r.rank)}</td>
                   <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
                   <td class="num">${esc(r.pj)}</td>
                   <td class="num">${esc(r.dg)}</td>
                   <td class="num"><strong>${esc(r.pts)}</strong></td>
-                </tr>
-              `).join("")}
+                </tr>`;
+              }).join("")}
             </tbody>
           </table>
-        `;
+        ` : '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla CONMEBOL en actualización.</p>';
+
         return `
+          <div class="club-spotlight">
+            <div class="club-spot-id">
+              <img class="club-spot-crest" src="${esc(sp.logo || "https://a.espncdn.com/i/teamlogos/countries/500/ven.png")}" width="48" height="48" alt="Bandera oficial de Venezuela" onerror="this.style.display='none'" />
+              <div>
+                <h3>${esc(sp.name || "La Vinotinto · Selección Absoluta")}</h3>
+                <p>${esc(sp.subtitle || "Selección mayor de fútbol de Venezuela en competencias oficiales FIFA y Eliminatorias CONMEBOL")}</p>
+              </div>
+            </div>
+            <div class="club-spot-stats">
+              <span class="spot-chip"><strong>Categoría:</strong> ${esc(sp.category || "Selección Mayor FIFA")}</span>
+              <span class="spot-chip"><strong>Confederación:</strong> ${esc(sp.confed || "CONMEBOL")}</span>
+            </div>
+          </div>
           <div class="sports-split">
-            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos de LaLiga en esta jornada.</div>'}</div>
+            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos recientes disponibles.</div>'}</div>
             <aside class="standings-panel">
-              <h3>LaLiga <span>Top 8</span></h3>
+              <h3>CONMEBOL <span>Selecciones</span></h3>
               ${standHtml}
             </aside>
           </div>
@@ -1302,12 +1349,12 @@
                 }
               }).catch(() => {});
             }
-          } else if (leagueKey === "nba") {
-            sportsBoardEl.innerHTML = buildNbaHtml(feed.nba);
-            sportsSyncTxt.textContent = `NBA · Sincronizado ${syncStamp}`;
+          } else if (leagueKey === "spb") {
+            sportsBoardEl.innerHTML = buildSpbHtml(feed.spb);
+            sportsSyncTxt.textContent = `SPB Venezuela · Sincronizado ${syncStamp}`;
           } else {
-            sportsBoardEl.innerHTML = buildLaLigaHtml(feed.laliga);
-            sportsSyncTxt.textContent = `LaLiga · Sincronizado ${syncStamp}`;
+            sportsBoardEl.innerHTML = buildVinotintoHtml(feed.vinotinto);
+            sportsSyncTxt.textContent = `La Vinotinto · Sincronizado ${syncStamp}`;
           }
         } catch (_) {
           if (activeLeague === leagueKey) {
