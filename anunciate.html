@@ -1,196 +1,261 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-VE">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0B0C10" />
-  <title>Anúnciate en Barinas TV — Pauta Publicitaria Canal 09</title>
-  <meta name="description" content="Promociona tu marca o comercio en Barinas TV (Canal 09 Red Inter), Barinas Conecta y redes sociales regionales." />
+  <title>Anúnciate en Barinas TV — Pauta Comercial · Canal 09</title>
+  <meta name="description" content="Pauta comercial en Barinas TV (Canal 09 Red Inter): cuñas en televisión regional, entrevistas en estudio, cobertura de eventos y clips digitales." />
+  <link rel="canonical" href="https://fdgsky.github.io/barinas-tv-web/anunciate.html" />
   <link rel="icon" href="./assets/btv_logo.webp" type="image/webp" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_VE" />
+  <meta property="og:site_name" content="Barinas TV" />
+  <meta property="og:title" content="Anúnciate en Barinas TV — Pauta Comercial" />
+  <meta property="og:description" content="Conecta tu marca con la audiencia de Barinas en televisión regional, programas en estudio y redes oficiales." />
+  <meta property="og:url" content="https://fdgsky.github.io/barinas-tv-web/anunciate.html" />
+  <meta property="og:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #0B0C10; --bg-card: #151821; --red: #E50914; --red-hover: #F6121D;
-      --gold: #F5C518; --ink: #FFFFFF; --body: #D1D5DB; --muted: #9CA3AF;
-      --line: rgba(255, 255, 255, 0.12);
-      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: var(--font-sans); background: var(--bg); color: var(--ink); line-height: 1.55; overflow-x: clip; }
-    img { display: block; max-width: 100%; height: auto; }
-    a { color: inherit; text-decoration: none; }
-    input, select, textarea, button { font-family: inherit; font-size: 15px; color: inherit; }
-    .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 3.6vw, 44px); }
-
-    .ott-header {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      background: rgba(11, 12, 16, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
-    }
-    .ott-nav { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 68px; }
-    .ott-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
-    .ott-brand-logo { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 5px; background: var(--red); font-size: 13px; }
-    .ott-brand-logo img { width: 20px; height: 15px; object-fit: contain; }
-    .ott-links { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.82); }
-    .ott-links a:hover, .ott-links a.active { color: #FFFFFF; }
-    .btn-red { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 6px; background: var(--red); color: #FFF; font-size: 14.5px; font-weight: 700; border: 0; cursor: pointer; }
-    .btn-red:hover { background: var(--red-hover); }
-
-    .ad-hero { padding: 112px 0 64px; }
-    .ad-grid { display: grid; grid-template-columns: 0.96fr 1.04fr; gap: 34px; align-items: stretch; }
-    .ad-hero h1 { font-size: clamp(2.1rem, 4.4vw, 3.2rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 14px; }
-    .ad-hero p.lead { font-size: 16.5px; color: var(--body); margin-bottom: 22px; }
-
-    .logos-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 14px; }
-    .logo-card {
-      background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 14px;
-      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 9px;
-      transition: transform 0.16s ease, border-color 0.16s ease;
-    }
-    .logo-card:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.38); }
-    .logo-box { width: 100%; height: 74px; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 6px; }
-    .logo-box.dark { background: #12151E; }
-    .logo-box.light { background: #FFFFFF; }
-    .logo-box.full { padding: 0; background: #0C3A64; }
-    .logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
-    .logo-box.full img { width: 100%; height: 100%; object-fit: cover; }
-    .logo-card strong { font-size: 14px; }
-    .logo-card span { font-size: 12.5px; color: var(--muted); }
-
-    .form-card { background: var(--bg-card); border: 1px solid var(--line); border-radius: 12px; padding: 28px; display: flex; flex-direction: column; }
-    .f-stack { display: flex; flex-direction: column; gap: 14px; margin-top: 16px; flex: 1; justify-content: space-between; }
-    .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .f-lbl { display: block; font-size: 13.5px; font-weight: 700; color: var(--body); margin-bottom: 5px; }
-    .f-inp { width: 100%; min-height: 48px; padding: 10px 14px; border-radius: 6px; background: #0D1017; border: 1px solid rgba(255,255,255,0.25); color: #FFF; }
-    .f-inp:focus { border-color: var(--red); outline: none; }
-    textarea.f-inp { min-height: 92px; resize: vertical; }
-    .chk-row { display: flex; align-items: flex-start; gap: 10px; font-size: 13.5px; color: var(--muted); cursor: pointer; }
-    .chk-row input { width: 18px; height: 18px; accent-color: var(--red); margin-top: 2px; }
-    .msg { display: none; padding: 12px 14px; border-radius: 6px; font-size: 14px; font-weight: 600; margin-bottom: 10px; }
-    .msg.err { display: block; background: rgba(229,9,20,0.18); color: #FCA5A5; border: 1px solid var(--red); }
-    .msg.ok { display: block; background: rgba(34,197,94,0.18); color: #86EFAC; border: 1px solid #22C55E; }
-
-    .ott-footer { background: #07080B; border-top: 1px solid var(--line); padding: 32px 0; font-size: 14px; color: var(--muted); }
-    .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
-    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
-    .foot-links a:hover { color: #FFF; text-decoration: underline; }
-
-    @media (max-width: 900px) {
-      .ott-links { display: none; }
-      .ad-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 600px) { .f-row { grid-template-columns: 1fr; } }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/btv.css" />
 </head>
 <body>
-  <header class="ott-header">
-    <div class="wrap ott-nav">
-      <a href="./index.html" class="ott-brand">
-        <span class="ott-brand-logo"><img src="./assets/btv_logo.webp" width="20" height="15" alt="" /> CH 09</span>
-        <span>Barinas TV</span>
+  <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- SHARED BROADCAST HEADER -->
+  <header class="btv-header" id="btv-header">
+    <div class="wrap nav-row">
+      <a href="./index.html" class="brand-link" aria-label="Barinas TV — Inicio">
+        <span class="brand-mark">
+          <img src="./assets/btv_logo.webp" width="28" height="20" alt="" />
+          CH 09
+        </span>
+        <span class="brand-name">Barinas TV</span>
+        <img src="./assets/bandera_barinas.svg" width="24" height="16" class="brand-flag" alt="Bandera del Estado Barinas" />
       </a>
-      <nav class="ott-links" aria-label="Navegación">
-        <a href="./index.html">Inicio</a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
         <a href="./index.html#en-vivo">En Vivo</a>
+        <a href="./index.html#programas">Programas</a>
+        <a href="./index.html#tiktok-clips">Clips</a>
         <a href="./historia.html">Historia</a>
-        <a href="./anunciate.html" class="active">Anúnciate</a>
+        <a href="./anunciate.html" aria-current="page">Anúnciate</a>
       </nav>
-      <a href="./index.html#en-vivo" class="btn-red">▶ Ver En Vivo</a>
+
+      <div class="nav-right">
+        <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
+        <a href="./index.html#en-vivo" class="btn-live-nav">
+          <span class="live-dot" aria-hidden="true"></span>
+          En Vivo
+        </a>
+        <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="ad-hero">
-      <div class="wrap ad-grid">
-        <div style="display:flex;flex-direction:column;justify-content:space-between;">
-          <div>
-            <h1>Posiciona tu marca en Barinas TV</h1>
-            <p class="lead">Llega a audiencias de todo el Estado Barinas con cuñas rotativas en Canal 09, menciones en <em>Barinas Conecta</em> y presencia en nuestras plataformas digitales.</p>
-          </div>
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="btv-drawer" class="btv-drawer" role="dialog" aria-modal="true" aria-label="Menú principal" aria-hidden="true">
+    <div class="drawer-head">
+      <strong>Barinas TV · Canal 09</strong>
+      <button type="button" id="menu-close" class="modal-close" aria-label="Cerrar menú">✕</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Menú móvil">
+      <a href="./index.html#en-vivo">Señal En Vivo</a>
+      <a href="./index.html#programas">Programas y Episodios</a>
+      <a href="./index.html#tiktok-clips">Clips de Antonio Meza</a>
+      <a href="./historia.html">Historia y Estado Barinas</a>
+      <a href="./anunciate.html" aria-current="page">Anúnciate en Barinas TV</a>
+    </nav>
+    <a href="./index.html#en-vivo" class="btn btn-red" style="width:100%">● Ir a Señal En Vivo</a>
+    <div class="drawer-clock">
+      <span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas
+    </div>
+  </aside>
 
-          <div>
-            <strong style="font-size:16px;color:var(--gold);display:block">Comercios que participan en nuestra pantalla</strong>
-            <div class="logos-grid">
-              <a href="https://www.instagram.com/acualbaoficial/" target="_blank" rel="noopener noreferrer" class="logo-card">
-                <div class="logo-box full"><img src="./assets/logo_acualba.webp" width="240" height="126" alt="Logo Acualba" /></div>
-                <strong>Acualba</strong><span>@acualbaoficial</span>
+  <main id="contenido">
+    <section class="page-banner">
+      <div class="wrap">
+        <div class="stage-meta">
+          <span class="tag-pill tag-navy">Pauta Comercial · Canal 09</span>
+          <span class="tag-pill tag-soft">Televisión Regional y Redes</span>
+        </div>
+        <h1 class="stage-h1">Anúnciate en Barinas TV</h1>
+        <p class="stage-lead">Lleva tu marca a los hogares, comercios y audiencias digitales del Estado Barinas con formatos flexibles en pantalla abierta y clips verticales.</p>
+      </div>
+    </section>
+
+    <section class="band-alt">
+      <div class="wrap">
+        <div class="ad-grid">
+          <div class="partners-box">
+            <h3>Comercios que confían en Barinas TV</h3>
+            <p>Algunas de las marcas y comercios barineses presentes en nuestros espacios televisivos y digitales.</p>
+
+            <div class="partner-grid">
+              <a href="https://www.instagram.com/acualbaoficial/" target="_blank" rel="noopener noreferrer" class="partner-card">
+                <div class="logo-bay logo-bay-acualba">
+                  <img src="./assets/logo_acualba.webp" width="240" height="126" alt="Logo oficial de Acualba 2000" />
+                </div>
+                <div class="partner-meta">
+                  <strong>Acualba 2000</strong>
+                  <span>@acualbaoficial</span>
+                </div>
               </a>
-              <a href="https://www.instagram.com/multiserviciosrt110/" target="_blank" rel="noopener noreferrer" class="logo-card">
-                <div class="logo-box light"><img src="./assets/logo_rt110.webp" width="240" height="240" alt="Logo Multiservicios RT 110" /></div>
-                <strong>Multiservicios RT 110</strong><span>@multiserviciosrt110</span>
+
+              <a href="https://www.instagram.com/multiserviciosrt110/" target="_blank" rel="noopener noreferrer" class="partner-card">
+                <div class="logo-bay logo-bay-light">
+                  <img src="./assets/logo_rt110.webp" width="232" height="139" alt="Logo oficial de Multiservicios RT 110" />
+                </div>
+                <div class="partner-meta">
+                  <strong>Multiservicios RT 110</strong>
+                  <span>@multiserviciosrt110</span>
+                </div>
               </a>
-              <a href="https://www.instagram.com/motostorobarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="logo-card">
-                <div class="logo-box dark"><img src="./assets/logo_toro.webp" width="240" height="180" alt="Logo Motos Toro Barinas" /></div>
-                <strong>Motos Toro Barinas</strong><span>@motostorobarinas</span>
+
+              <a href="https://www.instagram.com/motostorobarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="partner-card">
+                <div class="logo-bay logo-bay-navy">
+                  <img src="./assets/logo_toro.webp" width="240" height="180" alt="Logo oficial de Motos Toro Barinas" />
+                </div>
+                <div class="partner-meta">
+                  <strong>Motos Toro Barinas</strong>
+                  <span>@motostorobarinas</span>
+                </div>
               </a>
-              <a href="https://www.instagram.com/padelsportbarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="logo-card">
-                <div class="logo-box light"><img src="./assets/logo_padel.webp" width="240" height="240" alt="Logo Pádel Sport Barinas" /></div>
-                <strong>Pádel Sport Barinas</strong><span>@padelsportbarinas</span>
+
+              <a href="https://www.instagram.com/padelsportbarinas/?hl=es" target="_blank" rel="noopener noreferrer" class="partner-card">
+                <div class="logo-bay logo-bay-white">
+                  <img src="./assets/logo_padel.webp" width="240" height="240" alt="Logo oficial de Pádel Sport Barinas" />
+                </div>
+                <div class="partner-meta">
+                  <strong>Pádel Sport Barinas</strong>
+                  <span>@padelsportbarinas</span>
+                </div>
               </a>
             </div>
-          </div>
-        </div>
 
-        <div class="form-card">
-          <strong style="font-size:22px;display:block">Solicita tu cotización comercial</strong>
-          <p style="font-size:14px;color:var(--muted);margin-top:4px">Te responderemos por el canal oficial de ventas de Barinas TV.</p>
-          <form id="pForm" class="f-stack" novalidate>
-            <div style="display:flex;flex-direction:column;gap:14px">
-              <div class="f-row">
-                <div><label class="f-lbl" for="pName">Nombre y empresa *</label><input id="pName" type="text" class="f-inp" placeholder="Tu nombre o marca" required /></div>
-                <div><label class="f-lbl" for="pPhone">Teléfono WhatsApp *</label><input id="pPhone" type="tel" class="f-inp" placeholder="Ej. 0414-1234567" required /></div>
+            <ul class="ad-highlights">
+              <li>Cuñas comerciales rotativas en Canal 09 (Red Inter).</li>
+              <li>Entrevistas patrocinadas en <strong>Barinas Conecta</strong> y <strong>Gerencia 360</strong>.</li>
+              <li>Menciones en estudio y clips verticales en formato 9:16 para redes.</li>
+              <li>Cobertura especial de inauguraciones, ferias y torneos deportivos.</li>
+            </ul>
+          </div>
+
+          <div class="form-card">
+            <h3>Solicitar información de pauta</h3>
+            <p id="ad-mode-hint">Completa los datos para preparar tu consulta comercial para el equipo de ventas.</p>
+
+            <form id="btv-ad-form" class="ad-form" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="ad-name">Empresa o marca *</label>
+                  <input id="ad-name" type="text" required placeholder="Ej. Inversiones Barinas" />
+                </div>
+                <div class="field">
+                  <label for="ad-phone">Teléfono / WhatsApp *</label>
+                  <input id="ad-phone" type="tel" required placeholder="Ej. 0414-0000000" />
+                </div>
               </div>
-              <div>
-                <label class="f-lbl" for="pFmt">Formato de interés *</label>
-                <select id="pFmt" class="f-inp">
+
+              <div class="field">
+                <label for="ad-format">Formato de interés</label>
+                <select id="ad-format">
                   <option value="Cuña en TV (Canal 09)">Cuña en TV (Canal 09)</option>
-                  <option value="Mención / Podcast Barinas Conecta">Mención / Podcast Barinas Conecta</option>
-                  <option value="Paquete TV + Redes Sociales">Paquete TV + Redes Sociales</option>
+                  <option value="Entrevista en Barinas Conecta / Gerencia 360">Entrevista en Barinas Conecta / Gerencia 360</option>
+                  <option value="Mención y Clip Vertical (TikTok / Instagram)">Mención y Clip Vertical (TikTok / Instagram)</option>
+                  <option value="Cobertura Especial / Transmisión Deportiva">Cobertura Especial / Transmisión Deportiva</option>
                 </select>
               </div>
-              <div>
-                <label class="f-lbl" for="pMsg">¿Qué deseas promocionar? *</label>
-                <textarea id="pMsg" class="f-inp" placeholder="Fechas, producto o servicio..." required></textarea>
+
+              <div class="field">
+                <label for="ad-msg">Objetivo de tu campaña *</label>
+                <textarea id="ad-msg" required placeholder="Cuéntanos qué producto, evento o servicio deseas promocionar..."></textarea>
               </div>
-              <label class="chk-row"><input id="pOk" type="checkbox" required /><span>Autorizo a Barinas TV a responder esta consulta comercial.</span></label>
-            </div>
-            <div>
-              <div id="pSt" class="msg" role="status" aria-live="polite"></div>
-              <button type="submit" class="btn-red" style="min-height:50px;width:100%">Enviar consulta comercial</button>
-            </div>
-          </form>
+
+              <div class="consent-box">
+                <input type="checkbox" id="ad-consent" required />
+                <span>
+                  <label for="ad-consent">Acepto la Política de Privacidad para gestionar esta consulta comercial.</label>
+                  <button type="button" class="inline-link" data-legal="privacidad" style="margin-left:4px;font-size:13px">Leer política</button>
+                </span>
+              </div>
+
+              <button type="submit" class="btn btn-red" style="width:100%">Preparar consulta para @barinastvoficial →</button>
+              <div id="btv-ad-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="ott-footer">
-    <div class="wrap foot-row">
-      <span>© 2026 Barinas TV — Tu Televisora Regional (Canal 09 Red Inter).</span>
-      <div class="foot-links">
-        <a href="./index.html">Inicio</a>
-        <a href="./historia.html">Historia y Estado Barinas</a>
-        <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer">@barinastvoficial</a>
+  <!-- SHARED FOOTER -->
+  <footer class="btv-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark"><img src="./assets/btv_logo.webp" width="28" height="20" alt="" /> CH 09</span>
+            <span class="brand-name" style="font-size:22px">Barinas TV</span>
+          </div>
+          <p class="footer-desc">Tu Televisora Regional desde 2008. Educar, Informar y Entretener para los 12 municipios del Estado Barinas.</p>
+          <p class="footer-address">Urb. Terrazas de Alto Barinas, Calle 8, Casa 18 PP · Barinas, Venezuela.</p>
+        </div>
+
+        <div>
+          <p class="f-h">Secciones</p>
+          <ul class="f-ul">
+            <li><a href="./index.html#en-vivo">Señal En Vivo</a></li>
+            <li><a href="./index.html#programas">Programas y Episodios</a></li>
+            <li><a href="./index.html#tiktok-clips">Clips de Antonio Meza</a></li>
+            <li><a href="./historia.html">Historia y Estado Barinas</a></li>
+            <li><a href="./anunciate.html">Pauta Publicitaria</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="f-h">Legal</p>
+          <ul class="f-ul">
+            <li><button type="button" data-legal="privacidad">Política de Privacidad</button></li>
+            <li><button type="button" data-legal="terminos">Términos de Uso</button></li>
+            <li><button type="button" data-legal="cookies">Política de Cookies</button></li>
+            <li><button type="button" data-legal="eliminacion">Eliminación de Datos</button></li>
+            <li><button type="button" data-legal="derechos">Derechos y Créditos</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="f-h">Canales Oficiales</p>
+          <ul class="f-ul">
+            <li><a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer">YouTube Oficial</a></li>
+            <li><a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer">Instagram (@barinastvoficial)</a></li>
+            <li><a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer">TikTok (@antoniomezabarinastv)</a></li>
+            <li><a href="https://x.com/barinastv_09" target="_blank" rel="noopener noreferrer">X (@barinastv_09)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="f-bot">
+        <span>© 2026 Barinas TV — Tu Televisora Regional (Canal 09 Red Inter).</span>
+        <button type="button" class="footer-cookie-btn" data-legal="cookies">0 cookies de rastreo · Política de Cookies</button>
       </div>
     </div>
   </footer>
 
-  <script>
-    document.getElementById("pForm").addEventListener("submit", e => {
-      e.preventDefault();
-      const st = document.getElementById("pSt");
-      const name = document.getElementById("pName").value.trim();
-      const phone = document.getElementById("pPhone").value.trim();
-      const fmt = document.getElementById("pFmt").value;
-      const msg = document.getElementById("pMsg").value.trim();
-      if (!name || !phone || !msg) { st.className = "msg err"; st.textContent = "Completa todos los campos obligatorios."; return; }
-      if (!document.getElementById("pOk").checked) { st.className = "msg err"; st.textContent = "Marca la autorización para enviar tu consulta."; return; }
-      const txt = `Hola Barinas TV, solicito cotización comercial:\n• Empresa: ${name}\n• Teléfono: ${phone}\n• Formato: ${fmt}\n• Campaña: ${msg}`;
-      if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
-      st.className = "msg ok";
-      st.innerHTML = `Consulta copiada al portapapeles. Envíala directo a <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" style="color:#FFF;text-decoration:underline">@barinastvoficial</a>.`;
-    });
-  </script>
+  <!-- SHARED LEGAL MODAL -->
+  <div id="legal-modal" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="legal-title" aria-hidden="true">
+    <div class="modal-box" style="max-width:600px">
+      <div class="modal-head">
+        <strong id="legal-title">Aviso Legal</strong>
+        <button type="button" id="legal-close" class="modal-close" aria-label="Cerrar aviso legal">✕</button>
+      </div>
+      <div id="legal-body" class="legal-body"></div>
+    </div>
+  </div>
+
+  <script src="./assets/btv-common.js"></script>
 </body>
 </html>
