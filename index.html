@@ -790,18 +790,18 @@
           else if (futve[1]) picks.push(futve[1]);
 
           host.innerHTML = picks.slice(0, 3).map(m => {
-            const hS = m.homeScore ?? "-";
-            const aS = m.awayScore ?? "-";
+            const hS = (m.home && m.home.score) ?? m.homeScore ?? "-";
+            const aS = (m.away && m.away.score) ?? m.awayScore ?? "-";
             const hN = Number(hS), aN = Number(aS);
             const hWin = m.state === "post" && !Number.isNaN(hN) && hN > aN;
             const aWin = m.state === "post" && !Number.isNaN(aN) && aN > hN;
             const row = (t, sc, win) => `
-              <div class="match-team">
+              <div class="match-row ${win ? "is-winner" : ""}">
                 <div class="match-team-id">
-                  ${t.logo ? `<img class="match-logo" src="${esc(t.logo)}" width="22" height="22" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}
-                  <span class="match-team-name ${win ? "is-winner" : ""}">${esc(t.name)}</span>
+                  ${t.logo ? `<img class="match-crest" src="${esc(t.logo)}" width="22" height="22" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}
+                  <span class="match-team-name">${esc(t.name)}</span>
                 </div>
-                <span class="match-score ${win ? "is-winner" : ""}">${esc(sc)}</span>
+                <span class="match-score">${esc(sc)}</span>
               </div>`;
             const dest = m.isBarinas ? "./deportes.html?zamora=1" : (String(m.label).includes("Copa") ? "./deportes.html?liga=copa_venezuela" : "./deportes.html");
             return `
