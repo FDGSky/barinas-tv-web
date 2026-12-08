@@ -88,22 +88,35 @@ a.mq-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; 
 }
 
 /* ---- Tema Barinas TV · Obsidian Glass (#08080A) ---- */
-.allies-marquee { padding: 56px 0 8px; }
-.allies-marquee .mq-eyebrow { color: var(--muted, #A1A7B5); display: inline-flex; align-items: center; gap: 10px; }
-.allies-marquee .mq-eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--red, #E51925); box-shadow: 0 0 12px rgba(229, 25, 37, 0.6); }
-.allies-marquee .mq-rows {
-  background: rgba(255, 255, 255, 0.025);
-  border-top: 1px solid rgba(255, 255, 255, 0.10);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+.allies-marquee { padding: 64px 0 18px; }
+.allies-marquee .mq-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  margin-bottom: 24px;
 }
-.allies-marquee .marquee { color: #FFFFFF; }
-.allies-marquee .mq-link { opacity: 0.72; }
-.allies-marquee .mq-logo { filter: grayscale(1) brightness(1.6) contrast(1.05); transition: filter 0.2s ease; }
-.allies-marquee .mq-mono { color: #FFFFFF; border: 1.5px solid rgba(255, 255, 255, 0.38); background: transparent; }
-.allies-marquee .mq-txt small { color: var(--muted, #A1A7B5); opacity: 1; }
+.allies-marquee .mq-title {
+  margin: 0;
+  font-size: clamp(24px, 3.2vw, 38px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  line-height: 1.15;
+  text-align: center;
+}
+.allies-marquee .mq-rows {
+  background: rgba(255, 255, 255, 0.03);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.allies-marquee .marquee { color: #FFFFFF; padding-block: 22px; }
+.allies-marquee .mq-link { opacity: 0.78; padding-inline: 6px; }
+.allies-marquee .mq-logo { filter: grayscale(0.45) brightness(1.12); transition: filter 0.22s ease, transform 0.22s ease; max-height: 44px; width: auto; }
 .allies-marquee .mq-link:hover,
 .allies-marquee .mq-link:focus-visible { opacity: 1; }
 .allies-marquee .mq-link:hover .mq-logo,
-.allies-marquee .mq-link:focus-visible .mq-logo { filter: none; }
-.allies-marquee .mq-link:hover .mq-mono,
-.allies-marquee .mq-link:focus-visible .mq-mono { color: var(--c); border-color: var(--c); }
+.allies-marquee .mq-link:focus-visible .mq-logo { filter: none; transform: scale(1.04); }

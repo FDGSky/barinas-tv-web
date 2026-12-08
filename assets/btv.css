@@ -1608,13 +1608,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .reel-track {
   display: flex;
-  width: 500%;
+  flex-direction: column;
+  width: 100%;
   height: 100%;
-  transition: transform 0.28s ease;
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
 }
 .reel-slide {
-  width: 20%;
+  width: 100%;
   height: 100%;
+  flex: 0 0 100%;
   position: relative;
   cursor: pointer;
   overflow: hidden;
@@ -2587,4 +2590,111 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .reel-track, .bento-card img, .dock-card img, .btn, .filter-pill, .day-tab, .tt-mode-tab, .nat-subpill { transition: none !important; }
   .match-card, .mini-show, .modal-bg.open .modal-box, .sk-box, .btv-check-circle, .btv-check-tick { animation: none !important; stroke-dashoffset: 0 !important; }
+}
+
+/* ===== DOCX REFINEMENTS (Centered TikTok, Vertical Swipe, Parrilla Collapse, Zamora Filter, Compact Redes, Cookies Bar) ===== */
+.clips-grid { align-items: center !important; }
+.reel-viewport { touch-action: pan-x; }
+.reel-player-layer.swipe-up { animation: tt-swipe-up 0.34s cubic-bezier(0.22, 1, 0.36, 1); }
+.reel-player-layer.swipe-down { animation: tt-swipe-down 0.34s cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes tt-swipe-up {
+  from { transform: translateY(100%); opacity: 0.4; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+@keyframes tt-swipe-down {
+  from { transform: translateY(-100%); opacity: 0.4; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+.parrilla-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.parrilla-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--ink-soft);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+.parrilla-toggle-btn:hover { background: var(--glass-hover); border-color: var(--glass-border-strong); color: var(--white); }
+.parrilla-body[hidden] { display: none !important; }
+
+/* Zamora FC 1-click toggle pill */
+.zamora-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.06);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+.zamora-filter-btn:hover { background: rgba(255, 255, 255, 0.14); }
+.zamora-filter-btn[aria-pressed="true"] {
+  background: var(--red, #E51925);
+  border-color: var(--red, #E51925);
+  color: #FFFFFF;
+  box-shadow: 0 0 18px rgba(229, 25, 37, 0.45);
+}
+
+/* Centered Anunciate single card */
+.ad-grid-single {
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+/* Compact Canales Oficiales (#redes) */
+#redes.sec { padding-block: 32px; }
+#redes .sec-head { margin-bottom: 16px; }
+#redes .sec-title { font-size: clamp(20px, 2.2vw, 24px); }
+#redes .socials-grid { gap: 10px; }
+#redes .social-tile { padding: 12px 14px; min-height: auto; }
+
+/* Functional First-Party Cookie Bar (Obsidian Glass) */
+.btv-cookie-bar {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 2147483050;
+  width: min(390px, calc(100vw - 36px));
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: rgba(16, 17, 22, 0.94);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+  color: #E5E7EB;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.btv-cookie-bar[hidden] { display: none !important; }
+.btv-cookie-bar strong { display: block; color: #FFFFFF; font-size: 14px; margin-bottom: 4px; }
+.btv-cookie-bar p { margin: 0 0 12px; color: #B4BAC6; }
+.btv-cookie-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.btv-cookie-actions button {
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.btv-cookie-accept { background: #FFFFFF; color: #08080A; border-color: #FFFFFF !important; }
+.btv-cookie-ess { background: rgba(255, 255, 255, 0.08); color: #FFFFFF; }
+.btv-cookie-policy { background: transparent; border: 0 !important; color: #A1A7B5; text-decoration: underline; padding-inline: 6px !important; }
+@media (prefers-reduced-motion: reduce) {
+  .reel-player-layer.swipe-up, .reel-player-layer.swipe-down { animation: none !important; }
 }

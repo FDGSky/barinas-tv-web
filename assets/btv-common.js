@@ -108,8 +108,8 @@
     cookies: {
       title: "Política de Cookies",
       body: [
-        "Este sitio web NO instala cookies propias de rastreo, analítica ni publicidad al navegar.",
-        "Los reproductores externos (YouTube en modo youtube-nocookie.com y el reproductor/muro oficial de TikTok) solo se cargan bajo demanda cuando pulsas reproducir o cambias al muro oficial; en ese momento dichas plataformas aplican sus propias políticas."
+        "Barinas TV utiliza cookies propias funcionales y de preferencias (btv_cookie_consent, btv_pref_league, btv_pref_day y btv_pref_parrilla) para recordar tu liga deportiva activa, el estado minimizado/expandido de la parrilla y tus ajustes de navegación.",
+        "Puedes elegir entre aceptar cookies de preferencias o mantener únicamente las esenciales. Los reproductores externos (YouTube y TikTok) solo se cargan bajo demanda cuando pulsas reproducir."
       ]
     },
     eliminacion: {
@@ -348,4 +348,57 @@
 
   // Expose trap helper for index video modal
   window.btvTrapTab = trapTabKey;
+
+  // ===== FIRST-PARTY FUNCTIONAL & PREFERENCE COOKIES =====
+  function setCookie(name, value, days) {
+    const maxAge = (days || 180) * 86400;
+    document.cookie = `${encodeURIComponent(name)}=${encodeURIComponent(value)}; Max-Age=${maxAge}; Path=/; SameSite=Lax`;
+  }
+  function getCookie(name) {
+    const prefix = encodeURIComponent(name) + "=";
+    const found = document.cookie.split(";").map(s => s.trim()).find(s => s.startsWith(prefix));
+    return found ? decodeURIComponent(found.slice(prefix.length)) : "";
+  }
+  window.btvCookies = {
+    get: getCookie,
+    setPref: (name, value) => {
+      if (getCookie("btv_cookie_consent") === "essential") return;
+      setCookie(name, value, 180);
+    },
+    setEssential: (name, value) => setCookie(name, value, 180)
+  };
+
+  function initCookieBanner() {
+    if (getCookie("btv_cookie_consent")) return;
+    const bar = document.createElement("aside");
+    bar.className = "btv-cookie-bar";
+    bar.setAttribute("role", "region");
+    bar.setAttribute("aria-label", "Preferencias de cookies");
+    bar.innerHTML = `
+      <strong>Cookies de preferencias</strong>
+      <p>Usamos cookies propias para recordar tu liga deportiva, el estado de la parrilla y tus preferencias en Barinas TV.</p>
+      <div class="btv-cookie-actions">
+        <button type="button" class="btv-cookie-accept" data-ck="all">Aceptar cookies</button>
+        <button type="button" class="btv-cookie-ess" data-ck="essential">Solo esenciales</button>
+        <button type="button" class="btv-cookie-policy" data-legal="cookies">Política</button>
+      </div>
+    `;
+    bar.querySelectorAll("[data-ck]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        setCookie("btv_cookie_consent", btn.dataset.ck, 180);
+        bar.hidden = true;
+      });
+    });
+    const polBtn = bar.querySelector("[data-legal='cookies']");
+    if (polBtn) {
+      polBtn.addEventListener("click", () => {
+        const trigger = document.querySelector(".footer-cookie-btn");
+        if (trigger) trigger.click();
+      });
+    }
+    document.body.appendChild(bar);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initCookieBanner);
+  else initCookieBanner();
+
 })();
