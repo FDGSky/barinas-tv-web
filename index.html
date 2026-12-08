@@ -49,29 +49,26 @@
 
   <!-- FLOATING FROSTED-GLASS NAVBAR -->
   <header class="btv-header" id="btv-header">
-    <div class="wrap nav-row">
+    <div class="nav-shell">
       <a href="./index.html" class="brand-link" aria-label="Barinas TV — Inicio">
-        <img src="./assets/btv_logo.webp" width="50" height="35" class="brand-logo" alt="Logo oficial de Barinas TV" />
+        <img src="./assets/btv_logo.webp" width="44" height="31" class="brand-logo" alt="Logo oficial de Barinas TV" />
         <span class="brand-name">Barinas TV</span>
-        <img src="./assets/bandera_barinas.svg" width="22" height="15" class="brand-flag" alt="Bandera del Estado Barinas" />
+        <img src="./assets/bandera_barinas.svg" width="22" height="14" class="barinas-flag" alt="Bandera del Estado Barinas" />
       </a>
 
       <nav class="nav-pill" aria-label="Navegación principal">
-        <a href="#en-vivo" aria-current="page">Señal</a>
-        <a href="#programas">Programas</a>
-        <a href="#deportes">Deportes</a>
-        <a href="#parrilla">Parrilla</a>
-        <a href="#tiktok-clips">TikTok</a>
+        <a href="./index.html" aria-current="page">Inicio</a>
+        <a href="./tv.html">TV</a>
+        <a href="./deportes.html">Deportes</a>
+        <a href="./index.html#tiktok-clips">TikTok</a>
         <a href="./anunciate.html">Anúnciate</a>
+        <a href="./historia.html">Historia</a>
       </nav>
 
       <div class="nav-right">
         <div class="live-capsule">
           <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
-          <button type="button" id="nav-live-btn" class="btn-live-nav is-offline" aria-label="Estado de señal web: Offline. Abrir monitor y archivo HD">
-            <span class="offline-dot" id="nav-live-dot" aria-hidden="true"></span>
-            <span id="nav-live-label">Offline</span>
-          </button>
+          <button type="button" id="nav-live-btn" class="btn-live-nav is-offline" aria-label="Estado de señal web: Offline. Abrir monitor y archivo HD"><span class="offline-dot" id="nav-live-dot" aria-hidden="true"></span><span id="nav-live-label">Offline</span></button>
         </div>
         <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
@@ -87,13 +84,12 @@
       <button type="button" id="menu-close" class="modal-close" aria-label="Cerrar menú">✕</button>
     </div>
     <nav class="drawer-nav" aria-label="Menú móvil">
-      <a href="#en-vivo" aria-current="page">Señal y Monitor</a>
-      <a href="#programas">Programas y Emisiones</a>
-      <a href="#deportes">Resultados Deportivos (En Vivo)</a>
-      <a href="#parrilla">Parrilla de Canal 09</a>
-      <a href="#tiktok-clips">TikTok en Pantalla</a>
-      <a href="./historia.html">Historia y Estado Barinas</a>
-      <a href="./anunciate.html">Anúnciate en Barinas TV</a>
+      <a href="./index.html" aria-current="page">Inicio</a>
+      <a href="./tv.html">TV</a>
+      <a href="./deportes.html">Deportes</a>
+      <a href="./index.html#tiktok-clips">TikTok</a>
+      <a href="./anunciate.html">Anúnciate</a>
+      <a href="./historia.html">Historia</a>
     </nav>
     <button type="button" id="drawer-live-btn" class="btn btn-white" style="width:100%">▶ Abrir Monitor / Archivo HD</button>
     <div class="drawer-clock"><span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas</div>
@@ -120,7 +116,7 @@
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
               <span id="hero-primary-txt">Ver Emisión Reciente</span>
             </button>
-            <a href="#parrilla" class="btn btn-glass">Parrilla de Hoy</a>
+            <a href="./tv.html" class="btn btn-glass">TV y Parrilla →</a>
           </div>
         </div>
 
@@ -194,134 +190,14 @@
       </div>
     </section>
 
-    <!-- CINEMATIC BENTO GRID: PROGRAMAS Y EMISIONES (ALL 8 PROGRAMS INCLUDED UNDER 'TODOS') -->
-    <section class="sec" id="programas">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <h2 class="sec-title">Programas y Emisiones</h2>
-          </div>
-          <div class="filter-pills" role="tablist" aria-label="Filtrar programas por categoría">
-            <button type="button" class="filter-pill" data-g="all" role="tab" aria-selected="true">Todos</button>
-            <button type="button" class="filter-pill" data-g="noticias" role="tab" aria-selected="false">Noticias</button>
-            <button type="button" class="filter-pill" data-g="entrevistas" role="tab" aria-selected="false">Entrevistas</button>
-            <button type="button" class="filter-pill" data-g="cultura" role="tab" aria-selected="false">Cultura</button>
-            <button type="button" class="filter-pill" data-g="deportes" role="tab" aria-selected="false">Deportes</button>
-          </div>
-        </div>
-
-        <!-- FEATURED ASYMMETRIC BENTO GRID (VISIBLE IN 'TODOS') -->
-        <div id="bento-featured" class="bento-grid">
-          <button type="button" class="bento-card featured" data-vid="W0_hFCiNKkU" data-title="Barinas Conecta — Con José Antonio Meza">
-            <img src="./assets/bento_conecta.webp" width="960" height="720" loading="lazy" alt="Estudio de entrevistas Barinas Conecta con José Antonio Meza" />
-            <div class="bento-top">
-              <span class="bento-pill">PODCAST · ENTREVISTAS</span>
-            </div>
-            <div class="bento-bottom">
-              <div>
-                <h3 class="bento-title">Barinas Conecta</h3>
-                <span class="bento-host">Con José Antonio Meza</span>
-              </div>
-              <span class="glass-play" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg>
-              </span>
-            </div>
-          </button>
-
-          <button type="button" class="bento-card" data-vid="QPxCPQFkX_8" data-title="Raíz y Folklore Llanero">
-            <img src="./assets/bento_folklore.webp" width="960" height="540" loading="lazy" alt="Músicos llaneros con arpa, cuatro y maracas en Raíz y Folklore Llanero" />
-            <div class="bento-top">
-              <span class="bento-pill">CULTURA</span>
-            </div>
-            <div class="bento-bottom">
-              <div>
-                <h3 class="bento-title">Raíz y Folklore Llanero</h3>
-              </div>
-              <span class="glass-play" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg>
-              </span>
-            </div>
-          </button>
-
-          <button type="button" class="bento-card" data-vid="p5JcFMVvhnQ" data-title="Deporte Barinés">
-            <img src="./assets/bento_deportes.webp" width="960" height="540" loading="lazy" alt="Estadio iluminado de noche para coberturas de Deporte Barinés" />
-            <div class="bento-top">
-              <span class="bento-pill accent-red">DEPORTES</span>
-            </div>
-            <div class="bento-bottom">
-              <div>
-                <h3 class="bento-title">Deporte Barinés</h3>
-              </div>
-              <span class="glass-play" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg>
-              </span>
-            </div>
-          </button>
-        </div>
-
-        <!-- ALL 5 REMAINING PROGRAMS UNDER 'TODOS' (ZERO HIDDEN SHOWS) OR FILTERED RESULTS -->
-        <div id="shows-subgrid" class="shows-subgrid" aria-live="polite"></div>
-
-        <!-- CONTEXTUAL BRIDGE SHOWN WHEN FILTERING BY 'DEPORTES' -->
-        <div id="deportes-cta-strip" class="deportes-cta-strip" hidden>
-          <p><strong>Deporte Profesional de Venezuela:</strong> Resultados actuales de Liga FUTVE, LVBP, SPB Venezuela y La Vinotinto Absoluta con actualización automática.</p>
-          <a href="#deportes" class="btn btn-white" style="min-height:38px;padding:0 16px;font-size:13px">Ver Resultados en Vivo ↓</a>
-        </div>
+    <!-- TRUST BAR: CINTILLO INFINITO DE MARCAS (ALIMENTADO POR assets/data/aliados.json) -->
+    <section class="allies-marquee" data-allies-marquee aria-labelledby="mq-btv-title">
+      <div class="wrap mq-head">
+        <h2 class="mq-title" id="mq-btv-title">MARCAS QUE TRABAJAN CON NOSOTROS</h2>
       </div>
-    </section>
-
-    <!-- DEPORTE BARINÉS · RESULTADOS EN VIVO DE LIGAS PROFESIONALES DE VENEZUELA (ACTUALIZACIÓN AUTOMÁTICA) -->
-    <section class="sec" id="deportes">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <h2 class="sec-title">Deporte Profesional · Venezuela en Vivo</h2>
-            <p class="sec-sub">Resultados y tablas oficiales de las máximas categorías profesionales de Venezuela — solo equipos de Primera División y Selección Mayor.</p>
-          </div>
-          <div class="sports-head-actions">
-            <button type="button" id="sports-refresh-btn" class="btn btn-glass" style="min-height:40px;padding:0 16px;font-size:13px">↻ Actualizar</button>
-            <button type="button" id="deportes-show-btn" class="btn btn-glass" style="min-height:40px;padding:0 16px;font-size:13px">▶ Ver Deporte Barinés</button>
-          </div>
-        </div>
-
-        <div class="sports-toolbar">
-          <div class="filter-pills" role="tablist" aria-label="Seleccionar liga profesional de Venezuela">
-            <button type="button" class="filter-pill league-tab" data-league="futve" role="tab" aria-selected="true">Fútbol · Liga FUTVE</button>
-            <button type="button" class="filter-pill league-tab" data-league="copa_venezuela" role="tab" aria-selected="false">Copa Venezuela</button>
-            <button type="button" class="filter-pill league-tab" data-league="lvbp" role="tab" aria-selected="false">Béisbol · LVBP</button>
-            <button type="button" class="filter-pill league-tab" data-league="spb" role="tab" aria-selected="false">Baloncesto · SPB</button>
-            <button type="button" class="filter-pill league-tab" data-league="vinotinto" role="tab" aria-selected="false">Las Vinotintos · Selecciones</button>
-          </div>
-        </div>
-
-        <div id="sports-board" aria-live="polite">
-          <div class="sports-loading">Consultando resultados oficiales en tiempo real…</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PARRILLA CONECTADA AL RELOJ VET REAL (CERO FALSO 'EN VIVO' EN OTROS DÍAS O DE MADRUGADA) -->
-    <section class="sec" id="parrilla">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <h2 class="sec-title" id="parrilla-heading">Parrilla de Hoy · Canal 09</h2>
-            <p class="sec-sub" id="parrilla-sub">Señal web actualmente offline · Franja estelar de referencia en hora VET.</p>
-          </div>
-          <div class="parrilla-controls">
-            <div class="day-pill-bar" role="tablist" aria-label="Seleccionar día de programación">
-              <button type="button" class="day-tab" data-day="hoy" role="tab" aria-selected="true">Hoy</button>
-              <button type="button" class="day-tab" data-day="lun" role="tab" aria-selected="false">Lun</button>
-              <button type="button" class="day-tab" data-day="mar" role="tab" aria-selected="false">Mar</button>
-              <button type="button" class="day-tab" data-day="mie" role="tab" aria-selected="false">Mié</button>
-            </div>
-            <button type="button" id="parrilla-toggle-btn" class="parrilla-toggle-btn" aria-expanded="true" aria-controls="parrilla-body">Minimizar ▴</button>
-          </div>
-        </div>
-
-        <div id="parrilla-body" class="parrilla-body">
-          <div id="parrilla-track" class="parrilla-track"></div>
-          <p class="slot-note">Bloques de referencia de Canal 09 (Red Inter · Hora VET). Cambios o coberturas especiales se anuncian diariamente en <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="inline-link">@barinastvoficial</a>.</p>
+      <div class="mq-rows">
+        <div class="marquee" style="--mq-speed:42s">
+          <div class="marquee-track"></div>
         </div>
       </div>
     </section>
@@ -420,14 +296,33 @@
       </div>
     </section>
 
-    <!-- TRUST BAR: CINTILLO INFINITO DE MARCAS (ALIMENTADO POR assets/data/aliados.json) -->
-    <section class="allies-marquee" data-allies-marquee aria-labelledby="mq-btv-title">
-      <div class="wrap mq-head">
-        <h2 class="mq-title" id="mq-btv-title">MARCAS QUE TRABAJAN CON NOSOTROS</h2>
-      </div>
-      <div class="mq-rows">
-        <div class="marquee" style="--mq-speed:42s">
-          <div class="marquee-track"></div>
+    <!-- DEPORTE PROFESIONAL · RESUMEN COMPACTO (ENLACE AL CENTRO DEPORTIVO COMPLETO) -->
+    <section class="sec" id="deportes-resumen" aria-labelledby="dep-home-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title" id="dep-home-title">Deporte Profesional · Venezuela</h2>
+            <p class="sec-sub">Resumen rápido de marcadores. Abre Deportes para ver tablas, Copa Venezuela, LVBP, SPB y Las Vinotintos.</p>
+          </div>
+          <a href="./deportes.html" class="btn btn-white" style="min-height:42px;padding:0 18px;font-size:13.5px">Ver todos los deportes →</a>
+        </div>
+
+        <div class="dep-compact-bar">
+          <a href="./deportes.html?zamora=1" class="dep-zamora-pill">
+            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/6763.png" width="24" height="24" loading="lazy" alt="Escudo Zamora FC" onerror="this.style.display='none'" />
+            <span><strong>Zamora FC · Barinas</strong> — Ver solo sus partidos →</span>
+          </a>
+          <div class="dep-league-chips">
+            <a href="./deportes.html?liga=futve" class="dep-chip">Liga FUTVE</a>
+            <a href="./deportes.html?liga=copa_venezuela" class="dep-chip">Copa Venezuela</a>
+            <a href="./deportes.html?liga=lvbp" class="dep-chip">LVBP</a>
+            <a href="./deportes.html?liga=spb" class="dep-chip">SPB</a>
+            <a href="./deportes.html?liga=vinotinto" class="dep-chip">Las Vinotintos</a>
+          </div>
+        </div>
+
+        <div id="home-sports-preview" class="dep-preview-grid" aria-live="polite">
+          <div class="sports-loading">Cargando marcadores recientes…</div>
         </div>
       </div>
     </section>
@@ -557,25 +452,23 @@
   <!-- SHARED OBSIDIAN FOOTER (PARIDAD 100% EN REDES) -->
   <footer class="btv-footer">
     <div class="wrap">
-      <div class="footer-grid">
+      <div class="f-grid">
         <div>
-          <a href="./index.html" class="brand-link" aria-label="Barinas TV — Inicio">
-            <img src="./assets/btv_logo_full.webp" width="112" height="88" loading="lazy" class="footer-logo-full" alt="Logo oficial de Barinas TV" />
+          <a href="./index.html" class="brand-link" style="margin-bottom:14px">
+            <img src="./assets/btv_logo_full.webp" width="150" height="44" class="brand-logo-full" loading="lazy" alt="Barinas TV — Tu Televisora Regional" />
           </a>
-          <p class="footer-desc">Tu Televisora Regional desde 2008. Educar, Informar y Entretener para los 12 municipios del Estado Barinas.</p>
-          <p class="footer-address">Urb. Terrazas de Alto Barinas, Calle 8, Casa 18 PP · Barinas, Venezuela.</p>
+          <p class="f-desc">Televisora regional del Estado Barinas transmitiendo desde Terrazas de Alto Barinas por Canal 09 (Red Inter) para los 12 municipios llaneros.</p>
         </div>
 
         <div>
           <p class="f-h">Secciones</p>
           <ul class="f-ul">
-            <li><a href="./index.html#en-vivo">Señal y Monitor</a></li>
-            <li><a href="./index.html#programas">Programas y Emisiones</a></li>
-            <li><a href="./index.html#deportes">Resultados Deportivos</a></li>
-            <li><a href="./index.html#parrilla">Parrilla de Canal 09</a></li>
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./tv.html">TV · Programas y Parrilla</a></li>
+            <li><a href="./deportes.html">Deportes · Venezuela en Vivo</a></li>
             <li><a href="./index.html#tiktok-clips">TikTok en Pantalla</a></li>
             <li><a href="./historia.html">Historia y Estado Barinas</a></li>
-            <li><a href="./anunciate.html">Anúnciate</a></li>
+            <li><a href="./anunciate.html">Anúnciate en Barinas TV</a></li>
           </ul>
         </div>
 
@@ -609,7 +502,7 @@
     </div>
   </footer>
 
-  <!-- VIDEO MODAL (FITS 100% WITHIN 800PX VIEWPORT — ZERO SCROLLBAR) -->
+  <!-- VIDEO MODAL -->
   <div id="yt-modal" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="yt-title" aria-hidden="true">
     <div class="modal-box" id="yt-modal-box">
       <div class="modal-head">
@@ -632,6 +525,7 @@
       </div>
       <div id="legal-body" class="legal-body"></div>
     </div>
+  </div>
   </div>
 
   <script src="./assets/btv-common.js"></script>
@@ -868,708 +762,65 @@
         theater.hidden = true;
       });
 
-      // ===== BENTO GRID + ALL 8 PROGRAMS UNDER 'TODOS' =====
-      const ALL_SHOWS = [
-        { title: "Panorama Informativo", host: "William Dávila", genre: "noticias", cat: "Noticiero", thumb: "./assets/show_panorama.webp", vid: "PznvXG-OjyY", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKDXu4NWs_c70gyb-VXwui11", inBento: false },
-        { title: "Reporte Especial", host: "Heribert Gómez · José Meza", genre: "noticias", cat: "Periodismo", thumb: "./assets/show_reporte.webp", vid: "ktxF9G_d5M4", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKA-DhwdIHQyoxql2fnoB8lx", inBento: false },
-        { title: "Paradigma Comunal", host: "Dr. Eliezer Mujica", genre: "entrevistas", cat: "Comunidad", thumb: "./assets/show_paradigma.webp", vid: "KvFojnvB7J4", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKCaa6lxRDpJZzu-y3T7-V6I", inBento: false },
-        { title: "Gerencia 360", host: "William Páez", genre: "entrevistas", cat: "Economía", thumb: "./assets/show_gerencia.webp", vid: "99SzCBQST8I", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKDEq-1fL7c0On8I2YoYuQux", inBento: false },
-        { title: "Sin Filtro", host: "William Páez", genre: "noticias", cat: "Opinión", thumb: "./assets/show_sinfiltro.webp", vid: "TBv_3pw40W0", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKDYh7L9IhaZLSmzgzA-0o66", inBento: false },
-        { title: "Barinas Conecta", host: "José Antonio Meza", genre: "entrevistas", cat: "Entrevistas", thumb: "./assets/bento_conecta.webp", vid: "W0_hFCiNKkU", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKD6JXJW4whLZPg_Y6FeYqiU", inBento: true },
-        { title: "Raíz y Folklore Llanero", host: "Talento Barinés", genre: "cultura", cat: "Cultura", thumb: "./assets/bento_folklore.webp", vid: "QPxCPQFkX_8", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKCnbSKRAmNSKhUG208m7rba", inBento: true },
-        { title: "Deporte Barinés", host: "Deporte Barinés BTV", genre: "deportes", cat: "Deportes", thumb: "./assets/bento_deportes.webp", vid: "p5JcFMVvhnQ", playlist: "https://www.youtube.com/playlist?list=PLA1N9a7CDBKCXKI1-QMXMY3ydCn6mpc2k", inBento: true }
-      ];
-
-      const bentoFeatured = document.getElementById("bento-featured");
-      const subgrid = document.getElementById("shows-subgrid");
-      const deportesCtaStrip = document.getElementById("deportes-cta-strip");
-
-      bentoFeatured.querySelectorAll(".bento-card").forEach(card => {
-        card.addEventListener("click", () => openVideo(card.dataset.vid, card.dataset.title, false, card));
-      });
-
-      function renderShows(genre) {
-        const isAll = genre === "all";
-        bentoFeatured.style.display = isAll ? "" : "none";
-        subgrid.classList.toggle("filtered-grid", !isAll);
-        if (deportesCtaStrip) deportesCtaStrip.hidden = genre !== "deportes";
-        // Show ALL 5 remaining non-bento programs under "Todos" so every single one of the 8 programs is visible
-        const list = isAll ? ALL_SHOWS.filter(s => !s.inBento) : ALL_SHOWS.filter(s => s.genre === genre);
-
-        subgrid.innerHTML = list.map((s, idx) => `
-          <article class="mini-show" style="--i:${idx}">
-            <button type="button" class="mini-thumb" data-vid="${s.vid}" data-title="${s.title}" aria-label="Reproducir ${s.title}">
-              <img src="${s.thumb}" width="480" height="270" loading="lazy" alt="Portada de ${s.title}" />
-            </button>
-            <div class="mini-body">
-              <span class="mini-cat">${s.cat}</span>
-              <h3 class="mini-title">${s.title}</h3>
-              <span class="mini-host">${s.host}</span>
-              <div class="mini-foot">
-                <button type="button" data-vid="${s.vid}" data-title="${s.title}">▶ Ver</button>
-                <a href="${s.playlist}" target="_blank" rel="noopener noreferrer">Playlist ↗</a>
-              </div>
-            </div>
-          </article>
-        `).join("");
-
-        subgrid.querySelectorAll("[data-vid]").forEach(btn => {
-          btn.addEventListener("click", () => openVideo(btn.dataset.vid, btn.dataset.title, false, btn));
-        });
-      }
-      renderShows("all");
-
-      document.querySelectorAll("#programas .filter-pill").forEach(tab => {
-        tab.addEventListener("click", () => {
-          document.querySelectorAll("#programas .filter-pill").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
-          renderShows(tab.dataset.g);
-        });
-      });
-
-      // ===== DEPORTE BARINÉS · RESULTADOS EN VIVO DE PRIMERAS DIVISIONES (SAME-ORIGIN AUTO-SYNC + LIVE LVBP) =====
-      const sportsBoardEl = document.getElementById("sports-board");
-      const sportsSyncTxt = document.getElementById("sports-sync-txt");
-      const sportsRefreshBtn = document.getElementById("sports-refresh-btn");
-      let activeLeague = "futve";
-      let sportsFeedData = null;
-      let liveLvbpCache = null;
-
-      const LVBP_SIGILS = {
-        "Leones": { code: "LEO", bg: "linear-gradient(135deg,#B45309,#1C1917)" },
-        "Navegantes": { code: "MAG", bg: "linear-gradient(135deg,#1D4ED8,#0F172A)" },
-        "Cardenales": { code: "LAR", bg: "linear-gradient(135deg,#B91C1C,#1F1114)" },
-        "Tigres": { code: "ARA", bg: "linear-gradient(135deg,#1E3A8A,#991B1B)" },
-        "Tiburones": { code: "LAG", bg: "linear-gradient(135deg,#0369A1,#B91C1C)" },
-        "Caribes": { code: "ANZ", bg: "linear-gradient(135deg,#C2410C,#1E293B)" },
-        "Aguilas": { code: "ZUL", bg: "linear-gradient(135deg,#EA580C,#18181B)" },
-        "Águilas": { code: "ZUL", bg: "linear-gradient(135deg,#EA580C,#18181B)" },
-        "Bravos": { code: "MAR", bg: "linear-gradient(135deg,#0284C7,#CA8A04)" }
-      };
-
-      function lvbpSigil(teamName) {
-        const key = Object.keys(LVBP_SIGILS).find(k => (teamName || "").includes(k));
-        const cfg = LVBP_SIGILS[key] || { code: (teamName || "LV").slice(0, 3).toUpperCase(), bg: "#1E2028" };
-        return `<span class="match-sigil" style="background:${cfg.bg}" aria-hidden="true">${cfg.code}</span>`;
-      }
-
-      function normLvbpName(name) {
-        return String(name || "").replace("Aguilas", "Águilas").replace("Anzoategui", "Anzoátegui");
-      }
-
+      // ===== COMPACT SPORTS PREVIEW (3 LATEST MATCHES -> ./deportes.html) =====
       function esc(str) {
-        return String(str == null ? "" : str).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
+        return String(str == null ? "" : str)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       }
-
-      function fmtDateEs(iso) {
+      function fmtDateShort(iso) {
+        if (!iso) return "";
         try {
           return new Intl.DateTimeFormat("es-VE", { timeZone: "America/Caracas", day: "2-digit", month: "short" }).format(new Date(iso));
-        } catch (_) { return (iso || "").slice(0, 10); }
-      }
-
-      function fmtTimeVet(iso) {
-        try {
-          return new Intl.DateTimeFormat("es-VE", { timeZone: "America/Caracas", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date(iso)) + " VET";
         } catch (_) { return ""; }
       }
-
-      function fmtSyncVet(iso) {
+      async function loadCompactSports() {
+        const host = document.getElementById("home-sports-preview");
+        if (!host) return;
         try {
-          const d = iso ? new Date(iso) : new Date();
-          return new Intl.DateTimeFormat("es-VE", {
-            timeZone: "America/Caracas", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit", hour12: false
-          }).format(d) + " VET";
-        } catch (_) { return "VET"; }
-      }
+          const res = await fetch("./assets/data/deportes.json", { signal: AbortSignal.timeout(9000) });
+          if (!res.ok) throw new Error();
+          const feed = await res.json();
+          const futve = (feed.futve && feed.futve.matches) || [];
+          const copa = (feed.copa_venezuela && feed.copa_venezuela.matches) || [];
+          const zam = (feed.futve && feed.futve.zamoraMatches && feed.futve.zamoraMatches[0]) || null;
+          const picks = [];
+          if (copa[0]) picks.push(copa[0]);
+          if (futve[0]) picks.push(futve[0]);
+          if (zam) picks.push(zam);
+          else if (futve[1]) picks.push(futve[1]);
 
-      async function fetchJson(url) {
-        const opts = typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function"
-          ? { signal: AbortSignal.timeout(9000) }
-          : {};
-        const r = await fetch(url, opts);
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return await r.json();
-      }
-
-      function buildSportsSkeleton() {
-        return `
-          <div class="sk-box sk-spotlight" aria-hidden="true"></div>
-          <div class="sports-split" aria-busy="true" aria-label="Cargando marcadores oficiales">
-            <div class="scores-grid">
-              ${Array.from({ length: 6 }, () => '<div class="sk-box sk-card"></div>').join("")}
-            </div>
-            <div class="sk-box sk-table"></div>
-          </div>
-        `;
-      }
-
-      function renderStoredMatchCard(m, idx) {
-        const isLive = m.state === "in";
-        const isPre = m.state === "pre";
-        const badgeCls = isLive ? "is-live" : (isPre ? "is-upcoming" : "");
-        let badgeTxt = m.detail || "Final";
-        if (isLive) badgeTxt = "● " + badgeTxt;
-        else if (isPre) badgeTxt = fmtTimeVet(m.date) || badgeTxt;
-
-        const hScore = isPre ? "—" : (m.home && m.home.score != null ? String(m.home.score) : "—");
-        const aScore = isPre ? "—" : (m.away && m.away.score != null ? String(m.away.score) : "—");
-        const hNum = Number(hScore), aNum = Number(aScore);
-        const hWin = !isPre && !Number.isNaN(hNum) && !Number.isNaN(aNum) && hNum > aNum;
-        const aWin = !isPre && !Number.isNaN(hNum) && !Number.isNaN(aNum) && aNum > hNum;
-
-        function teamRow(side, score, win) {
-          const abbr = (side.abbr || side.name || "CL").slice(0, 3).toUpperCase();
-          const crestHtml = side.logo
-            ? `<img class="match-crest" src="${esc(side.logo)}" width="24" height="24" loading="lazy" alt="${esc(side.name)}" onerror="this.style.display='none'" />`
-            : `<span class="match-sigil" style="background:#1F212B" aria-hidden="true">${esc(abbr)}</span>`;
-          return `
-            <div class="match-row ${win ? "is-winner" : ""}">
-              <div class="match-team-id">${crestHtml}<span class="match-team-name">${esc(side.name)}</span></div>
-              <span class="match-score">${esc(score)}</span>
-            </div>
-          `;
-        }
-
-        return `
-          <article class="match-card ${m.isBarinas ? "is-barinas" : ""}" style="--i:${idx || 0}">
-            <div class="match-head">
-              <span>${esc(m.label)} · ${esc(fmtDateEs(m.date))}</span>
-              <span class="match-badge ${badgeCls}">${esc(badgeTxt)}</span>
-            </div>
-            <div class="match-teams">
-              ${teamRow(m.home, hScore, hWin)}
-              ${teamRow(m.away, aScore, aWin)}
-            </div>
-          </article>
-        `;
-      }
-
-      let onlyZamora = false;
-
-      function buildFutveHtml(futve) {
-        if (!futve) return '<div class="sports-loading">Resultados de Liga FUTVE en actualización.</div>';
-        const sp = futve.spotlight || {};
-        const list = onlyZamora
-          ? ((futve.zamoraMatches && futve.zamoraMatches.length)
-              ? futve.zamoraMatches
-              : (futve.matches || []).filter(m => m.isBarinas || String(m.home?.id) === "6763" || String(m.away?.id) === "6763"))
-          : (futve.matches || []);
-        const cards = list.map(renderStoredMatchCard).join("");
-        const standHtml = (futve.standings || []).map(grp => `
-          <div class="standings-group-title">${esc(grp.name)}</div>
-          <table class="standings-table">
-            <thead><tr><th>#</th><th>Club</th><th class="num">PJ</th><th class="num">DG</th><th class="num">PTS</th></tr></thead>
-            <tbody>
-              ${(grp.rows || []).map((r, i) => {
-                const isZ = String(r.id) === "6763";
-                return `<tr class="${isZ ? "is-barinas-row" : (i === 0 ? "is-top" : "")}">
-                  <td>${esc(r.rank)}</td>
-                  <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
-                  <td class="num">${esc(r.pj)}</td>
-                  <td class="num">${esc(r.dg)}</td>
-                  <td class="num"><strong>${esc(r.pts)}</strong></td>
-                </tr>`;
-              }).join("")}
-            </tbody>
-          </table>
-        `).join("");
-
-        return `
-          <div class="club-spotlight">
-            <div class="club-spot-id">
-              <img class="club-spot-crest" src="${esc(sp.logo || "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png")}" width="48" height="48" alt="Escudo oficial de Zamora FC" onerror="this.style.display='none'" />
-              <div>
-                <h3>${esc(sp.name || "Zamora FC · Barinas")}</h3>
-                <p>${esc(sp.subtitle || "Club activo de Barinas en la Primera División de Venezuela (Liga FUTVE) · Estadio La Carolina")}</p>
-              </div>
-            </div>
-            <div class="club-spot-stats">
-              <span class="spot-chip"><strong>Posición:</strong> ${esc(sp.standing || "Primera División")}</span>
-              <span class="spot-chip"><strong>Balance reciente:</strong> ${esc(sp.record || "2026")}</span>
-              <button type="button" class="zamora-filter-btn" data-toggle-zamora aria-pressed="${onlyZamora ? "true" : "false"}">${onlyZamora ? "✕ Ver toda la Liga FUTVE" : "⚽ Solo partidos del Zamora FC"}</button>
-            </div>
-          </div>
-          <div class="sports-split">
-            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos recientes disponibles.</div>'}</div>
-            <aside class="standings-panel">
-              <h3>Liga FUTVE <span>Posiciones</span></h3>
-              ${standHtml || '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla en actualización entre jornadas.</p>'}
-            </aside>
-          </div>
-        `;
-      }
-
-      function buildLvbpHtml(lvbp) {
-        if (!lvbp) return '<div class="sports-loading">Resultados de LVBP en actualización.</div>';
-        const cardsHtml = (lvbp.games || []).map((g, idx) => {
-          const isLive = g.state === "in";
-          const isPre = g.state === "pre";
-          const badgeCls = isLive ? "is-live" : (isPre ? "is-upcoming" : "");
-          const badgeTxt = isLive ? ("● " + (g.detail || "En Vivo")) : (isPre ? (fmtTimeVet(g.date) || "Programado") : (g.detail || "Final"));
-          const aScore = isPre ? "—" : g.away.score;
-          const hScore = isPre ? "—" : g.home.score;
-          const aWin = !isPre && Number(aScore) > Number(hScore);
-          const hWin = !isPre && Number(hScore) > Number(aScore);
-
-          return `
-            <article class="match-card" style="--i:${idx}">
-              <div class="match-head">
-                <span>LVBP · ${esc(fmtDateEs(g.date))}</span>
-                <span class="match-badge ${badgeCls}">${esc(badgeTxt)}</span>
-              </div>
-              <div class="match-teams">
-                <div class="match-row ${aWin ? "is-winner" : ""}">
-                  <div class="match-team-id">${lvbpSigil(g.away.name)}<span class="match-team-name">${esc(g.away.name)}</span></div>
-                  <span class="match-score">${esc(aScore)}</span>
+          host.innerHTML = picks.slice(0, 3).map(m => {
+            const hS = m.homeScore ?? "-";
+            const aS = m.awayScore ?? "-";
+            const hN = Number(hS), aN = Number(aS);
+            const hWin = m.state === "post" && !Number.isNaN(hN) && hN > aN;
+            const aWin = m.state === "post" && !Number.isNaN(aN) && aN > hN;
+            const row = (t, sc, win) => `
+              <div class="match-team">
+                <div class="match-team-id">
+                  ${t.logo ? `<img class="match-logo" src="${esc(t.logo)}" width="22" height="22" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}
+                  <span class="match-team-name ${win ? "is-winner" : ""}">${esc(t.name)}</span>
                 </div>
-                <div class="match-row ${hWin ? "is-winner" : ""}">
-                  <div class="match-team-id">${lvbpSigil(g.home.name)}<span class="match-team-name">${esc(g.home.name)}</span></div>
-                  <span class="match-score">${esc(hScore)}</span>
+                <span class="match-score ${win ? "is-winner" : ""}">${esc(sc)}</span>
+              </div>`;
+            const dest = m.isBarinas ? "./deportes.html?zamora=1" : (String(m.label).includes("Copa") ? "./deportes.html?liga=copa_venezuela" : "./deportes.html");
+            return `
+              <a href="${dest}" class="match-card match-card-link ${m.isBarinas ? "is-barinas" : ""}">
+                <div class="match-head">
+                  <span>${esc(m.label)} · ${esc(fmtDateShort(m.date))}</span>
+                  <span class="match-badge is-final">${esc(m.detail || "Final")}</span>
                 </div>
-              </div>
-            </article>
-          `;
-        }).join("");
-
-        const recs = lvbp.standings || [];
-        const standHtml = recs.length ? `
-          <table class="standings-table">
-            <thead><tr><th>#</th><th>Equipo</th><th class="num">G</th><th class="num">P</th><th class="num">AVE</th><th class="num">DIF</th></tr></thead>
-            <tbody>
-              ${recs.map((tr, i) => `
-                <tr class="${i < 4 ? "is-top" : ""}">
-                  <td>${esc(tr.rank)}</td>
-                  <td><div class="st-team-cell">${lvbpSigil(tr.name)}<span>${esc(tr.name)}</span></div></td>
-                  <td class="num">${esc(tr.w)}</td>
-                  <td class="num">${esc(tr.l)}</td>
-                  <td class="num">${esc(tr.pct)}</td>
-                  <td class="num">${esc(tr.gb)}</td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
-        ` : '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla LVBP disponible durante la temporada oficial.</p>';
-
-        return `
-          <div class="sports-split">
-            <div class="scores-grid">${cardsHtml || '<div class="sports-loading">No hay juegos programados en los últimos días de LVBP.</div>'}</div>
-            <aside class="standings-panel">
-              <h3>Tabla LVBP <span>${esc(lvbp.season || "Temporada Actual")}</span></h3>
-              ${standHtml}
-            </aside>
-          </div>
-        `;
-      }
-
-      async function fetchLiveLvbp() {
-        const now = new Date();
-        const fmtIso = d => d.toISOString().slice(0, 10);
-        const start = new Date(now.getTime() - 2 * 86400000);
-        const end = new Date(now.getTime() + 1 * 86400000);
-        const season = now.getUTCMonth() >= 8 ? now.getUTCFullYear() : now.getUTCFullYear() - 1;
-        const [sched, stand] = await Promise.all([
-          fetchJson(`https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=135&startDate=${fmtIso(start)}&endDate=${fmtIso(end)}&hydrate=team,linescore`),
-          fetchJson(`https://statsapi.mlb.com/api/v1/standings?leagueId=135&season=${season}&standingsTypes=regularSeason`).catch(() => ({ records: [] }))
-        ]);
-        const liveG = [], finalG = [], preG = [];
-        (sched.dates || []).forEach(dt => (dt.games || []).forEach(g => {
-          const stCode = (g.status && g.status.abstractGameState) || "Final";
-          const ls = g.linescore || {};
-          const item = {
-            date: g.gameDate || dt.date,
-            state: stCode === "Live" ? "in" : (stCode === "Preview" ? "pre" : "post"),
-            detail: stCode === "Live"
-              ? `${ls.inningHalf === "Bottom" ? "Baja" : "Alta"} ${ls.currentInningOrdinal || ""}`.trim()
-              : (stCode === "Preview" ? "Programado" : "Final"),
-            away: { name: normLvbpName(g.teams.away.team.name), score: stCode === "Preview" ? "—" : String(g.teams.away.score != null ? g.teams.away.score : "0") },
-            home: { name: normLvbpName(g.teams.home.team.name), score: stCode === "Preview" ? "—" : String(g.teams.home.score != null ? g.teams.home.score : "0") }
-          };
-          if (item.state === "in") liveG.push(item);
-          else if (item.state === "post") finalG.push(item);
-          else preG.push(item);
-        }));
-        finalG.reverse();
-        const recs = (stand.records && stand.records[0] && stand.records[0].teamRecords) || [];
-        return {
-          season: `${season}-${String(season + 1).slice(-2)}`,
-          games: liveG.concat(finalG.slice(0, 6), preG.slice(0, 2)).slice(0, 8),
-          standings: recs.map((tr, i) => ({
-            rank: tr.leagueRank || (i + 1),
-            name: normLvbpName(tr.team.name),
-            w: tr.wins,
-            l: tr.losses,
-            pct: tr.winningPercentage,
-            gb: tr.leagueGamesBack || tr.gamesBack || "-"
-          }))
-        };
-      }
-
-      function buildCopaHtml(copa) {
-        if (!copa) return '<div class="sports-loading">Resultados de Copa Venezuela en actualización.</div>';
-        const sp = copa.spotlight || {};
-        const allM = copa.matches || [];
-        const list = onlyZamora
-          ? allM.filter(m => m.isBarinas || (m.home?.name || "").toLowerCase().includes("zamora") || (m.away?.name || "").toLowerCase().includes("zamora"))
-          : allM;
-        const cards = list.map(renderStoredMatchCard).join("");
-        const rows = copa.summary || [];
-        const standHtml = rows.length ? `
-          <table class="standings-table">
-            <thead><tr><th>Instancia</th><th>Club</th><th>Detalle</th></tr></thead>
-            <tbody>
-              ${rows.map((r, i) => `
-                <tr class="${(r.fase || "").includes("Zamora") ? "is-barinas-row" : (i === 0 ? "is-top" : "")}">
-                  <td><strong>${esc(r.fase)}</strong></td>
-                  <td>${esc(r.equipo)}</td>
-                  <td>${esc(r.detalle)}</td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
-        ` : '';
-
-        return `
-          <div class="club-spotlight">
-            <div class="club-spot-id">
-              <img class="club-spot-crest" src="${esc(sp.logo || "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png")}" width="48" height="48" alt="Copa Venezuela · Zamora FC" onerror="this.style.display='none'" />
-              <div>
-                <h3>${esc(sp.name || "Copa Venezuela 2026")}</h3>
-                <p>${esc(sp.subtitle || "Torneo nacional FVF / Liga FUTVE")}</p>
-              </div>
-            </div>
-            <div class="club-spot-stats">
-              <span class="spot-chip"><strong>Campeón:</strong> ${esc(sp.champion || "Deportivo Táchira")}</span>
-              <button type="button" class="zamora-filter-btn" data-toggle-zamora aria-pressed="${onlyZamora ? "true" : "false"}">${onlyZamora ? "✕ Ver toda la Copa Venezuela" : "⚽ Solo partidos del Zamora FC"}</button>
-            </div>
-          </div>
-          <div class="sports-split">
-            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos de Copa Venezuela registrados.</div>'}</div>
-            <aside class="standings-panel">
-              <h3>Copa Venezuela <span>2026</span></h3>
-              ${standHtml}
-            </aside>
-          </div>
-        `;
-      }
-
-      function bindZamoraFilter() {
-        const zBtn = sportsBoardEl.querySelector("[data-toggle-zamora]");
-        if (zBtn) {
-          zBtn.addEventListener("click", () => {
-            onlyZamora = !onlyZamora;
-            renderSportsLeague(activeLeague, false);
-          });
-        }
-      }
-
-      function buildSpbHtml(spb) {
-        if (!spb) return '<div class="sports-loading">Resultados de la SPB Venezuela en actualización.</div>';
-        const sp = spb.spotlight || {};
-        const cards = (spb.matches || []).map(renderStoredMatchCard).join("");
-        const rows = spb.standings || [];
-        const standHtml = rows.length ? `
-          <table class="standings-table">
-            <thead><tr><th>#</th><th>Equipo</th><th class="num">G</th><th class="num">P</th><th class="num">PTS</th></tr></thead>
-            <tbody>
-              ${rows.map((r, i) => `
-                <tr class="${i < 4 ? "is-top" : ""}">
-                  <td>${esc(r.rank)}</td>
-                  <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
-                  <td class="num">${esc(r.w)}</td>
-                  <td class="num">${esc(r.l)}</td>
-                  <td class="num"><strong>${esc(r.pts)}</strong></td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
-        ` : '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla SPB en actualización.</p>';
-
-        return `
-          <div class="club-spotlight">
-            <div class="club-spot-id">
-              <span class="match-sigil" style="width:48px;height:48px;border-radius:12px;font-size:14px;background:linear-gradient(135deg,#E51925,#1E293B)" aria-hidden="true">SPB</span>
-              <div>
-                <h3>${esc(sp.name || "Superliga Profesional de Baloncesto (SPB)")}</h3>
-                <p>${esc(sp.subtitle || "Máxima liga profesional de baloncesto de Venezuela")}</p>
-              </div>
-            </div>
-            <div class="club-spot-stats">
-              <span class="spot-chip"><strong>Vigente:</strong> ${esc(sp.champion || "Marinos de Oriente")}</span>
-              <span class="spot-chip"><strong>Liga Mayor:</strong> ${esc(sp.clubs || "13 franquicias")}</span>
-            </div>
-          </div>
-          <div class="sports-split">
-            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos SPB registrados.</div>'}</div>
-            <aside class="standings-panel">
-              <h3>Tabla SPB <span>${esc(spb.season || "SPB 2026")}</span></h3>
-              ${standHtml}
-            </aside>
-          </div>
-        `;
-      }
-
-      let activeNatSport = "all";
-
-      function buildVinotintoHtml(vt, natSport) {
-        if (!vt) return '<div class="sports-loading">Resultados de Selecciones Nacionales en actualización.</div>';
-        const sp = vt.spotlight || {};
-        const bySport = vt.bySport || {};
-        const list = natSport === "futbol"
-          ? (bySport.futbol || [])
-          : natSport === "baloncesto"
-            ? (bySport.baloncesto || [])
-            : natSport === "beisbol"
-              ? (bySport.beisbol || [])
-              : natSport === "voleibol"
-                ? (bySport.voleibol || [])
-                : (vt.matches || []);
-        const cards = list.map(renderStoredMatchCard).join("");
-        const rows = vt.standings || [];
-        const standHtml = rows.length ? `
-          <table class="standings-table">
-            <thead><tr><th>#</th><th>Selección</th><th class="num">PJ</th><th class="num">DG</th><th class="num">PTS</th></tr></thead>
-            <tbody>
-              ${rows.map((r, i) => {
-                const isVen = String(r.id) === "213" || (r.name || "").toLowerCase().includes("venezuela");
-                return `<tr class="${isVen ? "is-barinas-row" : (i < 6 ? "is-top" : "")}">
-                  <td>${esc(r.rank)}</td>
-                  <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
-                  <td class="num">${esc(r.pj)}</td>
-                  <td class="num">${esc(r.dg)}</td>
-                  <td class="num"><strong>${esc(r.pts)}</strong></td>
-                </tr>`;
-              }).join("")}
-            </tbody>
-          </table>
-        ` : '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla CONMEBOL en actualización.</p>';
-
-        return `
-          <div class="club-spotlight">
-            <div class="club-spot-id">
-              <img class="club-spot-crest" src="${esc(sp.logo || "https://a.espncdn.com/i/teamlogos/countries/500/ven.png")}" width="48" height="48" alt="Bandera oficial de Venezuela" onerror="this.style.display='none'" />
-              <div>
-                <h3>${esc(sp.name || "Las Vinotintos · Selecciones Nacionales")}</h3>
-                <p>${esc(sp.subtitle || "Selecciones mayores de Venezuela: Fútbol (Masc. y Fem.), Baloncesto FIBA, Béisbol y Voleibol")}</p>
-              </div>
-            </div>
-            <div class="club-spot-stats">
-              <span class="spot-chip"><strong>Disciplinas:</strong> ${esc(sp.category || "Fútbol · Baloncesto · Béisbol · Voleibol")}</span>
-              <span class="spot-chip"><strong>Nivel:</strong> ${esc(sp.confed || "Solo Categoría Absoluta")}</span>
-            </div>
-          </div>
-          <div class="nat-subpills" role="tablist" aria-label="Filtrar selección nacional por deporte">
-            <button type="button" class="nat-subpill" data-nat-sport="all" role="tab" aria-selected="${natSport === "all"}">Todas las Vinotintos</button>
-            <button type="button" class="nat-subpill" data-nat-sport="futbol" role="tab" aria-selected="${natSport === "futbol"}">Fútbol</button>
-            <button type="button" class="nat-subpill" data-nat-sport="baloncesto" role="tab" aria-selected="${natSport === "baloncesto"}">Baloncesto</button>
-            <button type="button" class="nat-subpill" data-nat-sport="beisbol" role="tab" aria-selected="${natSport === "beisbol"}">Béisbol</button>
-            <button type="button" class="nat-subpill" data-nat-sport="voleibol" role="tab" aria-selected="${natSport === "voleibol"}">Voleibol</button>
-          </div>
-          <div class="sports-split">
-            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos recientes disponibles.</div>'}</div>
-            <aside class="standings-panel">
-              <h3>CONMEBOL <span>Selecciones</span></h3>
-              ${standHtml}
-            </aside>
-          </div>
-        `;
-      }
-
-      function bindNatSubpills(vtData) {
-        if (window.btvInitZeroShiftTabs) window.btvInitZeroShiftTabs(sportsBoardEl);
-        sportsBoardEl.querySelectorAll(".nat-subpill").forEach(btn => {
-          btn.addEventListener("click", () => {
-            activeNatSport = btn.dataset.natSport || "all";
-            sportsBoardEl.innerHTML = buildVinotintoHtml(vtData, activeNatSport);
-            bindNatSubpills(vtData);
-          });
-        });
-      }
-
-      async function ensureSportsFeed(forceRefresh) {
-        if (sportsFeedData && !forceRefresh) return sportsFeedData;
-        const bust = forceRefresh ? Date.now() : Math.floor(Date.now() / 600000);
-        sportsFeedData = await fetchJson(`./assets/data/deportes.json?v=${bust}`);
-        return sportsFeedData;
-      }
-
-      async function renderSportsLeague(leagueKey, forceRefresh) {
-        activeLeague = leagueKey;
-        if (window.btvCookies) window.btvCookies.setPref("btv_pref_league", leagueKey);
-        if (forceRefresh || !sportsFeedData) {
-          sportsBoardEl.innerHTML = buildSportsSkeleton();
-        }
-        try {
-          const feed = await ensureSportsFeed(forceRefresh);
-          if (activeLeague !== leagueKey) return;
-
-          if (leagueKey === "futve") {
-            sportsBoardEl.innerHTML = buildFutveHtml(feed.futve);
-            bindZamoraFilter();
-          } else if (leagueKey === "copa_venezuela") {
-            sportsBoardEl.innerHTML = buildCopaHtml(feed.copa_venezuela);
-            bindZamoraFilter();
-          } else if (leagueKey === "lvbp") {
-            const initialLvbp = (!forceRefresh && liveLvbpCache) ? liveLvbpCache : feed.lvbp;
-            sportsBoardEl.innerHTML = buildLvbpHtml(initialLvbp);
-            if (forceRefresh || !liveLvbpCache) {
-              fetchLiveLvbp().then(liveData => {
-                liveLvbpCache = liveData;
-                if (activeLeague === "lvbp") {
-                  sportsBoardEl.innerHTML = buildLvbpHtml(liveData);
-                }
-              }).catch(() => {});
-            }
-          } else if (leagueKey === "spb") {
-            sportsBoardEl.innerHTML = buildSpbHtml(feed.spb);
-          } else {
-            sportsBoardEl.innerHTML = buildVinotintoHtml(feed.vinotinto, activeNatSport);
-            bindNatSubpills(feed.vinotinto);
-          }
+                <div class="match-teams">
+                  ${row(m.home, hS, hWin)}
+                  ${row(m.away, aS, aWin)}
+                </div>
+              </a>`;
+          }).join("");
         } catch (_) {
-          if (activeLeague === leagueKey) {
-            sportsBoardEl.innerHTML = `
-              <div class="sports-error-card" role="alert">
-                <strong>No se pudo conectar al marcador oficial</strong>
-                <p>Verifica tu conexión a internet o reintenta la carga. Si estás en red móvil lenta, el botón volverá a consultar los datos sincronizados.</p>
-                <button type="button" id="sports-retry-inline" class="btn btn-white" style="min-height:40px;padding:0 16px;font-size:13.5px">↻ Reintentar ahora</button>
-              </div>
-            `;
-            const rBtn = document.getElementById("sports-retry-inline");
-            if (rBtn) rBtn.addEventListener("click", () => renderSportsLeague(activeLeague, true));
-          }
+          host.innerHTML = '<a href="./deportes.html" class="btn btn-glass">Abrir Centro Deportivo →</a>';
         }
       }
-
-      const savedLeague = window.btvCookies ? window.btvCookies.get("btv_pref_league") : "";
-      const initLeague = ["futve", "copa_venezuela", "lvbp", "spb", "vinotinto"].includes(savedLeague) ? savedLeague : "futve";
-      document.querySelectorAll("#deportes .league-tab").forEach(t => t.setAttribute("aria-selected", String(t.dataset.league === initLeague)));
-      renderSportsLeague(initLeague, false);
-
-      document.querySelectorAll("#deportes .league-tab").forEach(tab => {
-        tab.addEventListener("click", () => {
-          document.querySelectorAll("#deportes .league-tab").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
-          renderSportsLeague(tab.dataset.league, false);
-        });
-      });
-      if (sportsRefreshBtn) {
-        sportsRefreshBtn.addEventListener("click", () => renderSportsLeague(activeLeague, true));
-      }
-      const depShowBtn = document.getElementById("deportes-show-btn");
-      if (depShowBtn) {
-        depShowBtn.addEventListener("click", () => openVideo("p5JcFMVvhnQ", "Deporte Barinés", false, depShowBtn));
-      }
-
-      // ===== REAL-TIME VET PARRILLA (DYNAMIC DAY TITLE + NO FAKE 'EN VIVO' AT 2 AM OR FUTURE DAYS) =====
-      const DAY_TITLES = {
-        hoy: "Parrilla de Hoy · Canal 09",
-        lun: "Parrilla del Lunes · Canal 09",
-        mar: "Parrilla del Martes · Canal 09",
-        mie: "Parrilla del Miércoles · Canal 09"
-      };
-      const SCHEDULES = {
-        hoy: [
-          { hour: 18, time: "18:00", name: "Reporte Especial", vid: "ktxF9G_d5M4" },
-          { hour: 19, time: "19:00", name: "Panorama Informativo", vid: "PznvXG-OjyY", featured: true },
-          { hour: 20, time: "20:00", name: "Barinas Conecta", vid: "W0_hFCiNKkU" },
-          { hour: 21, time: "21:00", name: "Raíz y Folklore", vid: "QPxCPQFkX_8" },
-          { hour: 22, time: "22:00", name: "Deporte Barinés", vid: "p5JcFMVvhnQ" }
-        ],
-        lun: [
-          { hour: 18, time: "18:00", name: "Paradigma Comunal", vid: "KvFojnvB7J4" },
-          { hour: 19, time: "19:00", name: "Panorama Informativo", vid: "PznvXG-OjyY" },
-          { hour: 20, time: "20:00", name: "Gerencia 360", vid: "99SzCBQST8I" },
-          { hour: 21, time: "21:00", name: "Sin Filtro", vid: "TBv_3pw40W0" },
-          { hour: 22, time: "22:00", name: "Deporte Barinés", vid: "p5JcFMVvhnQ" }
-        ],
-        mar: [
-          { hour: 18, time: "18:00", name: "Reporte Especial", vid: "ktxF9G_d5M4" },
-          { hour: 19, time: "19:00", name: "Panorama Informativo", vid: "PznvXG-OjyY" },
-          { hour: 20, time: "20:00", name: "Barinas Conecta", vid: "W0_hFCiNKkU" },
-          { hour: 21, time: "21:00", name: "Gerencia 360", vid: "99SzCBQST8I" },
-          { hour: 22, time: "22:00", name: "Raíz y Folklore", vid: "QPxCPQFkX_8" }
-        ],
-        mie: [
-          { hour: 18, time: "18:00", name: "Paradigma Comunal", vid: "KvFojnvB7J4" },
-          { hour: 19, time: "19:00", name: "Panorama Informativo", vid: "PznvXG-OjyY" },
-          { hour: 20, time: "20:00", name: "Sin Filtro", vid: "TBv_3pw40W0" },
-          { hour: 21, time: "21:00", name: "Barinas Conecta", vid: "W0_hFCiNKkU" },
-          { hour: 22, time: "22:00", name: "Deporte Barinés", vid: "p5JcFMVvhnQ" }
-        ]
-      };
-
-      const parrillaHeading = document.getElementById("parrilla-heading");
-      const parrillaSub = document.getElementById("parrilla-sub");
-      const parrillaTrack = document.getElementById("parrilla-track");
-
-      function renderParrilla(day) {
-        const isToday = day === "hoy";
-        const currentVetH = getVetHour();
-        const slots = SCHEDULES[day] || SCHEDULES.hoy;
-        parrillaHeading.textContent = DAY_TITLES[day] || DAY_TITLES.hoy;
-
-        const liveMatch = isToday && IS_LIVE_ENABLED ? slots.find(s => s.hour === currentVetH) : null;
-        if (liveMatch) {
-          parrillaSub.textContent = `Emitiendo ahora (${liveMatch.time} VET): ${liveMatch.name} en Canal 09.`;
-        } else if (isToday && !IS_LIVE_ENABLED) {
-          parrillaSub.textContent = "Señal web temporalmente offline · Franja estelar de referencia en hora VET.";
-        } else if (isToday) {
-          parrillaSub.textContent = "Fuera de franja estelar en vivo (18:00–22:00 VET) · Pulsa cualquier bloque para ver su episodio reciente.";
-        } else {
-          parrillaSub.textContent = "Programación referencial en hora VET · Pulsa cualquier programa para ver un episodio oficial.";
-        }
-
-        parrillaTrack.innerHTML = slots.map(s => {
-          const isRealLive = Boolean(liveMatch && liveMatch.hour === s.hour);
-          const isHighlighted = isRealLive || (isToday && !liveMatch && s.featured);
-          const statusMarkup = isRealLive
-            ? '<span class="red-dot" aria-hidden="true"></span> EN VIVO'
-            : (isToday && s.featured ? `ESTELAR · ${s.time}` : s.time);
-
-          return `
-            <div class="slot-col ${isHighlighted ? "is-live" : ""}">
-              <div class="slot-axis">${s.time}</div>
-              <button type="button" class="slot-card" data-slot-live="${isRealLive}" data-vid="${s.vid}" data-title="${s.name}">
-                <span class="slot-status">${statusMarkup}</span>
-                <span class="slot-name">${s.name}</span>
-              </button>
-            </div>
-          `;
-        }).join("");
-
-        parrillaTrack.querySelectorAll(".slot-card").forEach(card => {
-          card.addEventListener("click", () => {
-            if (card.dataset.slotLive === "true") connectLiveStream();
-            else openVideo(card.dataset.vid, card.dataset.title, false, card);
-          });
-        });
-      }
-      renderParrilla("hoy");
-
-      const parrillaToggleBtn = document.getElementById("parrilla-toggle-btn");
-      const parrillaBody = document.getElementById("parrilla-body");
-      function setParrillaCollapsed(collapsed) {
-        if (!parrillaBody || !parrillaToggleBtn) return;
-        parrillaBody.hidden = collapsed;
-        parrillaToggleBtn.setAttribute("aria-expanded", String(!collapsed));
-        parrillaToggleBtn.textContent = collapsed ? "Mostrar parrilla ▾" : "Minimizar ▴";
-        if (window.btvCookies) window.btvCookies.setPref("btv_pref_parrilla", collapsed ? "min" : "open");
-      }
-      if (parrillaToggleBtn) {
-        if (window.btvCookies && window.btvCookies.get("btv_pref_parrilla") === "min") {
-          setParrillaCollapsed(true);
-        }
-        parrillaToggleBtn.addEventListener("click", () => {
-          setParrillaCollapsed(!parrillaBody.hidden);
-        });
-      }
-
-      document.querySelectorAll(".day-tab").forEach(tab => {
-        tab.addEventListener("click", () => {
-          document.querySelectorAll(".day-tab").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
-          if (parrillaBody && parrillaBody.hidden) setParrillaCollapsed(false);
-          if (window.btvCookies) window.btvCookies.setPref("btv_pref_day", tab.dataset.day);
-          renderParrilla(tab.dataset.day);
-        });
-      });
+      loadCompactSports();
 
       // ===== TIKTOK DIRECTO EN PANTALLA · @antoniomezabarinastv (AUTO-SYNC VIA assets/data/tiktok.json + LIVE WALL) =====
       let ANTONIO_TIKTOKS = [

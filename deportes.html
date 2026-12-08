@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="es-VE">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deportes · Liga FUTVE, Copa Venezuela, LVBP, SPB y Vinotinto — Barinas TV</title>
+  <meta name="description" content="Centro deportivo oficial de Barinas TV: Liga FUTVE con filtro de Zamora FC, Copa Venezuela, LVBP, SPB Venezuela y Selecciones Vinotinto." />
+  <meta name="theme-color" content="#08080A" />
+  <link rel="canonical" href="https://fdgsky.github.io/barinas-tv-web/deportes.html" />
+  <link rel="icon" href="./assets/btv_logo.webp" type="image/webp" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_VE" />
+  <meta property="og:site_name" content="Barinas TV" />
+  <meta property="og:title" content="Deportes · Centro Deportivo Nacional — Barinas TV" />
+  <meta property="og:description" content="Resultados y tablas de Liga FUTVE (Zamora FC), Copa Venezuela, LVBP, SPB y Las Vinotintos." />
+  <meta property="og:url" content="https://fdgsky.github.io/barinas-tv-web/deportes.html" />
+  <meta property="og:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/btv.css" />
+</head>
+<body>
+  <a href="#contenido" class="skip-link">Ir al contenido principal</a>
+  <header class="btv-header" id="btv-header">
+    <div class="nav-shell">
+      <a href="./index.html" class="brand-link" aria-label="Barinas TV — Inicio">
+        <img src="./assets/btv_logo.webp" width="44" height="31" class="brand-logo" alt="Logo oficial de Barinas TV" />
+        <span class="brand-name">Barinas TV</span>
+        <img src="./assets/bandera_barinas.svg" width="22" height="14" class="barinas-flag" alt="Bandera del Estado Barinas" />
+      </a>
+
+      <nav class="nav-pill" aria-label="Navegación principal">
+        <a href="./index.html">Inicio</a>
+        <a href="./tv.html">TV</a>
+        <a href="./deportes.html" aria-current="page">Deportes</a>
+        <a href="./index.html#tiktok-clips">TikTok</a>
+        <a href="./anunciate.html">Anúnciate</a>
+        <a href="./historia.html">Historia</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="live-capsule">
+          <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
+          <a href="./index.html#en-vivo" class="btn-live-nav is-offline" aria-label="Ir al monitor y archivo HD de Barinas TV"><span class="offline-dot" aria-hidden="true"></span><span>Canal 09</span></a>
+        </div>
+        <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="btv-drawer" class="btv-drawer" role="dialog" aria-modal="true" aria-label="Menú principal" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="brand-link"><img src="./assets/btv_logo.webp" width="44" height="31" class="brand-logo" alt="Logo oficial de Barinas TV" /><strong class="brand-name">Barinas TV</strong></span>
+      <button type="button" id="menu-close" class="modal-close" aria-label="Cerrar menú">✕</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Menú móvil">
+      <a href="./index.html">Inicio</a>
+      <a href="./tv.html">TV</a>
+      <a href="./deportes.html" aria-current="page">Deportes</a>
+      <a href="./index.html#tiktok-clips">TikTok</a>
+      <a href="./anunciate.html">Anúnciate</a>
+      <a href="./historia.html">Historia</a>
+    </nav>
+    <a href="./index.html#en-vivo" class="btn btn-white" style="width:100%">▶ Ir a Señal / Archivo HD</a>
+    <div class="drawer-clock"><span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas</div>
+  </aside>
+
+  <main id="contenido" style="padding-top: 84px">
+    <!-- DEPORTE BARINÉS · RESULTADOS EN VIVO DE LIGAS PROFESIONALES DE VENEZUELA (ACTUALIZACIÓN AUTOMÁTICA) -->
+    <section class="sec" id="deportes">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h1 class="sec-title">Deporte Profesional · Venezuela en Vivo</h1>
+            <p class="sec-sub">Resultados y tablas oficiales de las máximas categorías profesionales de Venezuela — solo equipos de Primera División y Selección Mayor.</p>
+          </div>
+          <div class="sports-head-actions">
+            <button type="button" id="sports-refresh-btn" class="btn btn-glass" style="min-height:40px;padding:0 16px;font-size:13px">↻ Actualizar</button>
+            <button type="button" id="deportes-show-btn" class="btn btn-glass" style="min-height:40px;padding:0 16px;font-size:13px">▶ Ver Deporte Barinés</button>
+          </div>
+        </div>
+
+        <div class="sports-toolbar">
+          <div class="filter-pills" role="tablist" aria-label="Seleccionar liga profesional de Venezuela">
+            <button type="button" class="filter-pill league-tab" data-league="futve" role="tab" aria-selected="true">Fútbol · Liga FUTVE</button>
+            <button type="button" class="filter-pill league-tab" data-league="copa_venezuela" role="tab" aria-selected="false">Copa Venezuela</button>
+            <button type="button" class="filter-pill league-tab" data-league="lvbp" role="tab" aria-selected="false">Béisbol · LVBP</button>
+            <button type="button" class="filter-pill league-tab" data-league="spb" role="tab" aria-selected="false">Baloncesto · SPB</button>
+            <button type="button" class="filter-pill league-tab" data-league="vinotinto" role="tab" aria-selected="false">Las Vinotintos · Selecciones</button>
+          </div>
+        </div>
+
+        <div id="sports-board" aria-live="polite">
+          <div class="sports-loading">Consultando resultados oficiales en tiempo real…</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="btv-footer">
+    <div class="wrap">
+      <div class="f-grid">
+        <div>
+          <a href="./index.html" class="brand-link" style="margin-bottom:14px">
+            <img src="./assets/btv_logo_full.webp" width="150" height="44" class="brand-logo-full" loading="lazy" alt="Barinas TV — Tu Televisora Regional" />
+          </a>
+          <p class="f-desc">Televisora regional del Estado Barinas transmitiendo desde Terrazas de Alto Barinas por Canal 09 (Red Inter) para los 12 municipios llaneros.</p>
+        </div>
+
+        <div>
+          <p class="f-h">Secciones</p>
+          <ul class="f-ul">
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./tv.html">TV · Programas y Parrilla</a></li>
+            <li><a href="./deportes.html">Deportes · Venezuela en Vivo</a></li>
+            <li><a href="./index.html#tiktok-clips">TikTok en Pantalla</a></li>
+            <li><a href="./historia.html">Historia y Estado Barinas</a></li>
+            <li><a href="./anunciate.html">Anúnciate en Barinas TV</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="f-h">Legal</p>
+          <ul class="f-ul">
+            <li><button type="button" data-legal="privacidad">Política de Privacidad</button></li>
+            <li><button type="button" data-legal="terminos">Términos de Uso</button></li>
+            <li><button type="button" data-legal="cookies">Política de Cookies</button></li>
+            <li><button type="button" data-legal="eliminacion">Eliminación de Datos</button></li>
+            <li><button type="button" data-legal="derechos">Derechos y Créditos</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="f-h">Canales Oficiales</p>
+          <ul class="f-ul">
+            <li><a href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer">YouTube Oficial</a></li>
+            <li><a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer">Instagram (@barinastvoficial)</a></li>
+            <li><a href="https://www.tiktok.com/@antoniomezabarinastv" target="_blank" rel="noopener noreferrer">TikTok (@antoniomezabarinastv)</a></li>
+            <li><a href="https://www.facebook.com/barinastv.tutelevisoraregional/" target="_blank" rel="noopener noreferrer">Facebook Regional</a></li>
+            <li><a href="https://x.com/barinastv_09" target="_blank" rel="noopener noreferrer">X (@barinastv_09)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="f-bot">
+        <span>© 2026 Barinas TV — Tu Televisora Regional (Canal 09 Red Inter).</span>
+        <button type="button" class="footer-cookie-btn" data-legal="cookies">Política de Cookies</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VIDEO MODAL -->
+  <div id="yt-modal" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="yt-title" aria-hidden="true">
+    <div class="modal-box" id="yt-modal-box">
+      <div class="modal-head">
+        <strong id="yt-title">Barinas TV</strong>
+        <button type="button" id="yt-close" class="modal-close" aria-label="Cerrar reproductor">✕</button>
+      </div>
+      <div id="yt-wrap" class="yt-wrap"></div>
+      <div style="margin-top:10px;text-align:right;flex-shrink:0">
+        <a id="yt-ext" href="https://www.youtube.com/@barinastv.tutelevisora8383" target="_blank" rel="noopener noreferrer" class="inline-link" style="font-size:13.5px">Ver en YouTube ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHARED LEGAL MODAL -->
+  <div id="legal-modal" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="legal-title" aria-hidden="true">
+    <div class="modal-box" style="max-width:600px">
+      <div class="modal-head">
+        <strong id="legal-title">Aviso Legal</strong>
+        <button type="button" id="legal-close" class="modal-close" aria-label="Cerrar aviso legal">✕</button>
+      </div>
+      <div id="legal-body" class="legal-body"></div>
+    </div>
+  </div>
+
+  <script src="./assets/btv-common.js"></script>
+  <script>
+    (function () {
+      // ===== VIDEO MODAL (BROADCAST EPISODES — FOCUS TRAP + ESCAPE) =====
+      const ytModal = document.getElementById("yt-modal");
+      const ytBox = document.getElementById("yt-modal-box");
+      const ytWrap = document.getElementById("yt-wrap");
+      const ytTitle = document.getElementById("yt-title");
+      const ytExt = document.getElementById("yt-ext");
+      const ytClose = document.getElementById("yt-close");
+      let lastYtTrigger = null;
+
+      function openVideo(vid, title, isVertical, trigger) {
+        lastYtTrigger = trigger || document.activeElement;
+        ytTitle.textContent = title;
+        ytBox.classList.toggle("vertical", !!isVertical);
+        ytWrap.classList.toggle("vertical", !!isVertical);
+        ytExt.href = `https://www.youtube.com/watch?v=${vid}`;
+        ytWrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="${title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+        ytModal.classList.add("open");
+        ytModal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+        setTimeout(() => ytClose.focus(), 30);
+      }
+
+      function closeYT() {
+        if (!ytModal.classList.contains("open")) return;
+        ytModal.classList.remove("open");
+        ytModal.setAttribute("aria-hidden", "true");
+        ytWrap.replaceChildren();
+        document.body.classList.remove("modal-open");
+        if (lastYtTrigger && typeof lastYtTrigger.focus === "function") lastYtTrigger.focus();
+      }
+
+      ytClose.addEventListener("click", closeYT);
+      ytModal.addEventListener("click", e => { if (e.target === ytModal) closeYT(); });
+      ytModal.addEventListener("keydown", e => {
+        if (e.key === "Escape") closeYT();
+        else if (window.btvTrapTab) window.btvTrapTab(e, ytModal);
+      });
+      document.addEventListener("keydown", e => { if (e.key === "Escape") closeYT(); });
+      // ===== DEPORTE BARINÉS · RESULTADOS EN VIVO DE PRIMERAS DIVISIONES (SAME-ORIGIN AUTO-SYNC + LIVE LVBP) =====
+      const sportsBoardEl = document.getElementById("sports-board");
+      const sportsSyncTxt = document.getElementById("sports-sync-txt");
+      const sportsRefreshBtn = document.getElementById("sports-refresh-btn");
+      let activeLeague = "futve";
+      let sportsFeedData = null;
+      let liveLvbpCache = null;
+
+      const LVBP_SIGILS = {
+        "Leones": { code: "LEO", bg: "linear-gradient(135deg,#B45309,#1C1917)" },
+        "Navegantes": { code: "MAG", bg: "linear-gradient(135deg,#1D4ED8,#0F172A)" },
+        "Cardenales": { code: "LAR", bg: "linear-gradient(135deg,#B91C1C,#1F1114)" },
+        "Tigres": { code: "ARA", bg: "linear-gradient(135deg,#1E3A8A,#991B1B)" },
+        "Tiburones": { code: "LAG", bg: "linear-gradient(135deg,#0369A1,#B91C1C)" },
+        "Caribes": { code: "ANZ", bg: "linear-gradient(135deg,#C2410C,#1E293B)" },
+        "Aguilas": { code: "ZUL", bg: "linear-gradient(135deg,#EA580C,#18181B)" },
+        "Águilas": { code: "ZUL", bg: "linear-gradient(135deg,#EA580C,#18181B)" },
+        "Bravos": { code: "MAR", bg: "linear-gradient(135deg,#0284C7,#CA8A04)" }
+      };
+
+      function lvbpSigil(teamName) {
+        const key = Object.keys(LVBP_SIGILS).find(k => (teamName || "").includes(k));
+        const cfg = LVBP_SIGILS[key] || { code: (teamName || "LV").slice(0, 3).toUpperCase(), bg: "#1E2028" };
+        return `<span class="match-sigil" style="background:${cfg.bg}" aria-hidden="true">${cfg.code}</span>`;
+      }
+
+      function normLvbpName(name) {
+        return String(name || "").replace("Aguilas", "Águilas").replace("Anzoategui", "Anzoátegui");
+      }
+
+      function esc(str) {
+        return String(str == null ? "" : str).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
+      }
+
+      function fmtDateEs(iso) {
+        try {
+          return new Intl.DateTimeFormat("es-VE", { timeZone: "America/Caracas", day: "2-digit", month: "short" }).format(new Date(iso));
+        } catch (_) { return (iso || "").slice(0, 10); }
+      }
+
+      function fmtTimeVet(iso) {
+        try {
+          return new Intl.DateTimeFormat("es-VE", { timeZone: "America/Caracas", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date(iso)) + " VET";
+        } catch (_) { return ""; }
+      }
+
+      function fmtSyncVet(iso) {
+        try {
+          const d = iso ? new Date(iso) : new Date();
+          return new Intl.DateTimeFormat("es-VE", {
+            timeZone: "America/Caracas", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit", hour12: false
+          }).format(d) + " VET";
+        } catch (_) { return "VET"; }
+      }
+
+      async function fetchJson(url) {
+        const opts = typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function"
+          ? { signal: AbortSignal.timeout(9000) }
+          : {};
+        const r = await fetch(url, opts);
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return await r.json();
+      }
+
+      function buildSportsSkeleton() {
+        return `
+          <div class="sk-box sk-spotlight" aria-hidden="true"></div>
+          <div class="sports-split" aria-busy="true" aria-label="Cargando marcadores oficiales">
+            <div class="scores-grid">
+              ${Array.from({ length: 6 }, () => '<div class="sk-box sk-card"></div>').join("")}
+            </div>
+            <div class="sk-box sk-table"></div>
+          </div>
+        `;
+      }
+
+      function renderStoredMatchCard(m, idx) {
+        const isLive = m.state === "in";
+        const isPre = m.state === "pre";
+        const badgeCls = isLive ? "is-live" : (isPre ? "is-upcoming" : "");
+        let badgeTxt = m.detail || "Final";
+        if (isLive) badgeTxt = "● " + badgeTxt;
+        else if (isPre) badgeTxt = fmtTimeVet(m.date) || badgeTxt;
+
+        const hScore = isPre ? "—" : (m.home && m.home.score != null ? String(m.home.score) : "—");
+        const aScore = isPre ? "—" : (m.away && m.away.score != null ? String(m.away.score) : "—");
+        const hNum = Number(hScore), aNum = Number(aScore);
+        const hWin = !isPre && !Number.isNaN(hNum) && !Number.isNaN(aNum) && hNum > aNum;
+        const aWin = !isPre && !Number.isNaN(hNum) && !Number.isNaN(aNum) && aNum > hNum;
+
+        function teamRow(side, score, win) {
+          const abbr = (side.abbr || side.name || "CL").slice(0, 3).toUpperCase();
+          const crestHtml = side.logo
+            ? `<img class="match-crest" src="${esc(side.logo)}" width="24" height="24" loading="lazy" alt="${esc(side.name)}" onerror="this.style.display='none'" />`
+            : `<span class="match-sigil" style="background:#1F212B" aria-hidden="true">${esc(abbr)}</span>`;
+          return `
+            <div class="match-row ${win ? "is-winner" : ""}">
+              <div class="match-team-id">${crestHtml}<span class="match-team-name">${esc(side.name)}</span></div>
+              <span class="match-score">${esc(score)}</span>
+            </div>
+          `;
+        }
+
+        return `
+          <article class="match-card ${m.isBarinas ? "is-barinas" : ""}" style="--i:${idx || 0}">
+            <div class="match-head">
+              <span>${esc(m.label)} · ${esc(fmtDateEs(m.date))}</span>
+              <span class="match-badge ${badgeCls}">${esc(badgeTxt)}</span>
+            </div>
+            <div class="match-teams">
+              ${teamRow(m.home, hScore, hWin)}
+              ${teamRow(m.away, aScore, aWin)}
+            </div>
+          </article>
+        `;
+      }
+
+      let onlyZamora = false;
+
+      function buildFutveHtml(futve) {
+        if (!futve) return '<div class="sports-loading">Resultados de Liga FUTVE en actualización.</div>';
+        const sp = futve.spotlight || {};
+        const list = onlyZamora
+          ? ((futve.zamoraMatches && futve.zamoraMatches.length)
+              ? futve.zamoraMatches
+              : (futve.matches || []).filter(m => m.isBarinas || String(m.home?.id) === "6763" || String(m.away?.id) === "6763"))
+          : (futve.matches || []);
+        const cards = list.map(renderStoredMatchCard).join("");
+        const standHtml = (futve.standings || []).map(grp => `
+          <div class="standings-group-title">${esc(grp.name)}</div>
+          <table class="standings-table">
+            <thead><tr><th>#</th><th>Club</th><th class="num">PJ</th><th class="num">DG</th><th class="num">PTS</th></tr></thead>
+            <tbody>
+              ${(grp.rows || []).map((r, i) => {
+                const isZ = String(r.id) === "6763";
+                return `<tr class="${isZ ? "is-barinas-row" : (i === 0 ? "is-top" : "")}">
+                  <td>${esc(r.rank)}</td>
+                  <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
+                  <td class="num">${esc(r.pj)}</td>
+                  <td class="num">${esc(r.dg)}</td>
+                  <td class="num"><strong>${esc(r.pts)}</strong></td>
+                </tr>`;
+              }).join("")}
+            </tbody>
+          </table>
+        `).join("");
+
+        return `
+          <div class="club-spotlight">
+            <div class="club-spot-id">
+              <img class="club-spot-crest" src="${esc(sp.logo || "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png")}" width="48" height="48" alt="Escudo oficial de Zamora FC" onerror="this.style.display='none'" />
+              <div>
+                <h3>${esc(sp.name || "Zamora FC · Barinas")}</h3>
+                <p>${esc(sp.subtitle || "Club activo de Barinas en la Primera División de Venezuela (Liga FUTVE) · Estadio La Carolina")}</p>
+              </div>
+            </div>
+            <div class="club-spot-stats">
+              <span class="spot-chip"><strong>Posición:</strong> ${esc(sp.standing || "Primera División")}</span>
+              <span class="spot-chip"><strong>Balance reciente:</strong> ${esc(sp.record || "2026")}</span>
+              <button type="button" class="zamora-filter-btn" data-toggle-zamora aria-pressed="${onlyZamora ? "true" : "false"}">${onlyZamora ? "✕ Ver toda la Liga FUTVE" : "⚽ Solo partidos del Zamora FC"}</button>
+            </div>
+          </div>
+          <div class="sports-split">
+            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos recientes disponibles.</div>'}</div>
+            <aside class="standings-panel">
+              <h3>Liga FUTVE <span>Posiciones</span></h3>
+              ${standHtml || '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla en actualización entre jornadas.</p>'}
+            </aside>
+          </div>
+        `;
+      }
+
+      function buildLvbpHtml(lvbp) {
+        if (!lvbp) return '<div class="sports-loading">Resultados de LVBP en actualización.</div>';
+        const cardsHtml = (lvbp.games || []).map((g, idx) => {
+          const isLive = g.state === "in";
+          const isPre = g.state === "pre";
+          const badgeCls = isLive ? "is-live" : (isPre ? "is-upcoming" : "");
+          const badgeTxt = isLive ? ("● " + (g.detail || "En Vivo")) : (isPre ? (fmtTimeVet(g.date) || "Programado") : (g.detail || "Final"));
+          const aScore = isPre ? "—" : g.away.score;
+          const hScore = isPre ? "—" : g.home.score;
+          const aWin = !isPre && Number(aScore) > Number(hScore);
+          const hWin = !isPre && Number(hScore) > Number(aScore);
+
+          return `
+            <article class="match-card" style="--i:${idx}">
+              <div class="match-head">
+                <span>LVBP · ${esc(fmtDateEs(g.date))}</span>
+                <span class="match-badge ${badgeCls}">${esc(badgeTxt)}</span>
+              </div>
+              <div class="match-teams">
+                <div class="match-row ${aWin ? "is-winner" : ""}">
+                  <div class="match-team-id">${lvbpSigil(g.away.name)}<span class="match-team-name">${esc(g.away.name)}</span></div>
+                  <span class="match-score">${esc(aScore)}</span>
+                </div>
+                <div class="match-row ${hWin ? "is-winner" : ""}">
+                  <div class="match-team-id">${lvbpSigil(g.home.name)}<span class="match-team-name">${esc(g.home.name)}</span></div>
+                  <span class="match-score">${esc(hScore)}</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        const recs = lvbp.standings || [];
+        const standHtml = recs.length ? `
+          <table class="standings-table">
+            <thead><tr><th>#</th><th>Equipo</th><th class="num">G</th><th class="num">P</th><th class="num">AVE</th><th class="num">DIF</th></tr></thead>
+            <tbody>
+              ${recs.map((tr, i) => `
+                <tr class="${i < 4 ? "is-top" : ""}">
+                  <td>${esc(tr.rank)}</td>
+                  <td><div class="st-team-cell">${lvbpSigil(tr.name)}<span>${esc(tr.name)}</span></div></td>
+                  <td class="num">${esc(tr.w)}</td>
+                  <td class="num">${esc(tr.l)}</td>
+                  <td class="num">${esc(tr.pct)}</td>
+                  <td class="num">${esc(tr.gb)}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        ` : '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla LVBP disponible durante la temporada oficial.</p>';
+
+        return `
+          <div class="sports-split">
+            <div class="scores-grid">${cardsHtml || '<div class="sports-loading">No hay juegos programados en los últimos días de LVBP.</div>'}</div>
+            <aside class="standings-panel">
+              <h3>Tabla LVBP <span>${esc(lvbp.season || "Temporada Actual")}</span></h3>
+              ${standHtml}
+            </aside>
+          </div>
+        `;
+      }
+
+      async function fetchLiveLvbp() {
+        const now = new Date();
+        const fmtIso = d => d.toISOString().slice(0, 10);
+        const start = new Date(now.getTime() - 2 * 86400000);
+        const end = new Date(now.getTime() + 1 * 86400000);
+        const season = now.getUTCMonth() >= 8 ? now.getUTCFullYear() : now.getUTCFullYear() - 1;
+        const [sched, stand] = await Promise.all([
+          fetchJson(`https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=135&startDate=${fmtIso(start)}&endDate=${fmtIso(end)}&hydrate=team,linescore`),
+          fetchJson(`https://statsapi.mlb.com/api/v1/standings?leagueId=135&season=${season}&standingsTypes=regularSeason`).catch(() => ({ records: [] }))
+        ]);
+        const liveG = [], finalG = [], preG = [];
+        (sched.dates || []).forEach(dt => (dt.games || []).forEach(g => {
+          const stCode = (g.status && g.status.abstractGameState) || "Final";
+          const ls = g.linescore || {};
+          const item = {
+            date: g.gameDate || dt.date,
+            state: stCode === "Live" ? "in" : (stCode === "Preview" ? "pre" : "post"),
+            detail: stCode === "Live"
+              ? `${ls.inningHalf === "Bottom" ? "Baja" : "Alta"} ${ls.currentInningOrdinal || ""}`.trim()
+              : (stCode === "Preview" ? "Programado" : "Final"),
+            away: { name: normLvbpName(g.teams.away.team.name), score: stCode === "Preview" ? "—" : String(g.teams.away.score != null ? g.teams.away.score : "0") },
+            home: { name: normLvbpName(g.teams.home.team.name), score: stCode === "Preview" ? "—" : String(g.teams.home.score != null ? g.teams.home.score : "0") }
+          };
+          if (item.state === "in") liveG.push(item);
+          else if (item.state === "post") finalG.push(item);
+          else preG.push(item);
+        }));
+        finalG.reverse();
+        const recs = (stand.records && stand.records[0] && stand.records[0].teamRecords) || [];
+        return {
+          season: `${season}-${String(season + 1).slice(-2)}`,
+          games: liveG.concat(finalG.slice(0, 6), preG.slice(0, 2)).slice(0, 8),
+          standings: recs.map((tr, i) => ({
+            rank: tr.leagueRank || (i + 1),
+            name: normLvbpName(tr.team.name),
+            w: tr.wins,
+            l: tr.losses,
+            pct: tr.winningPercentage,
+            gb: tr.leagueGamesBack || tr.gamesBack || "-"
+          }))
+        };
+      }
+
+      function buildCopaHtml(copa) {
+        if (!copa) return '<div class="sports-loading">Resultados de Copa Venezuela en actualización.</div>';
+        const sp = copa.spotlight || {};
+        const allM = copa.matches || [];
+        const list = onlyZamora
+          ? allM.filter(m => m.isBarinas || (m.home?.name || "").toLowerCase().includes("zamora") || (m.away?.name || "").toLowerCase().includes("zamora"))
+          : allM;
+        const cards = list.map(renderStoredMatchCard).join("");
+        const rows = copa.summary || [];
+        const standHtml = rows.length ? `
+          <table class="standings-table">
+            <thead><tr><th>Instancia</th><th>Club</th><th>Detalle</th></tr></thead>
+            <tbody>
+              ${rows.map((r, i) => `
+                <tr class="${(r.fase || "").includes("Zamora") ? "is-barinas-row" : (i === 0 ? "is-top" : "")}">
+                  <td><strong>${esc(r.fase)}</strong></td>
+                  <td>${esc(r.equipo)}</td>
+                  <td>${esc(r.detalle)}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        ` : '';
+
+        return `
+          <div class="club-spotlight">
+            <div class="club-spot-id">
+              <img class="club-spot-crest" src="${esc(sp.logo || "https://a.espncdn.com/i/teamlogos/soccer/500/6763.png")}" width="48" height="48" alt="Copa Venezuela · Zamora FC" onerror="this.style.display='none'" />
+              <div>
+                <h3>${esc(sp.name || "Copa Venezuela 2026")}</h3>
+                <p>${esc(sp.subtitle || "Torneo nacional FVF / Liga FUTVE")}</p>
+              </div>
+            </div>
+            <div class="club-spot-stats">
+              <span class="spot-chip"><strong>Campeón:</strong> ${esc(sp.champion || "Deportivo Táchira")}</span>
+              <button type="button" class="zamora-filter-btn" data-toggle-zamora aria-pressed="${onlyZamora ? "true" : "false"}">${onlyZamora ? "✕ Ver toda la Copa Venezuela" : "⚽ Solo partidos del Zamora FC"}</button>
+            </div>
+          </div>
+          <div class="sports-split">
+            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos de Copa Venezuela registrados.</div>'}</div>
+            <aside class="standings-panel">
+              <h3>Copa Venezuela <span>2026</span></h3>
+              ${standHtml}
+            </aside>
+          </div>
+        `;
+      }
+
+      function bindZamoraFilter() {
+        const zBtn = sportsBoardEl.querySelector("[data-toggle-zamora]");
+        if (zBtn) {
+          zBtn.addEventListener("click", () => {
+            onlyZamora = !onlyZamora;
+            renderSportsLeague(activeLeague, false);
+          });
+        }
+      }
+
+      function buildSpbHtml(spb) {
+        if (!spb) return '<div class="sports-loading">Resultados de la SPB Venezuela en actualización.</div>';
+        const sp = spb.spotlight || {};
+        const cards = (spb.matches || []).map(renderStoredMatchCard).join("");
+        const rows = spb.standings || [];
+        const standHtml = rows.length ? `
+          <table class="standings-table">
+            <thead><tr><th>#</th><th>Equipo</th><th class="num">G</th><th class="num">P</th><th class="num">PTS</th></tr></thead>
+            <tbody>
+              ${rows.map((r, i) => `
+                <tr class="${i < 4 ? "is-top" : ""}">
+                  <td>${esc(r.rank)}</td>
+                  <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
+                  <td class="num">${esc(r.w)}</td>
+                  <td class="num">${esc(r.l)}</td>
+                  <td class="num"><strong>${esc(r.pts)}</strong></td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        ` : '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla SPB en actualización.</p>';
+
+        return `
+          <div class="club-spotlight">
+            <div class="club-spot-id">
+              <span class="match-sigil" style="width:48px;height:48px;border-radius:12px;font-size:14px;background:linear-gradient(135deg,#E51925,#1E293B)" aria-hidden="true">SPB</span>
+              <div>
+                <h3>${esc(sp.name || "Superliga Profesional de Baloncesto (SPB)")}</h3>
+                <p>${esc(sp.subtitle || "Máxima liga profesional de baloncesto de Venezuela")}</p>
+              </div>
+            </div>
+            <div class="club-spot-stats">
+              <span class="spot-chip"><strong>Vigente:</strong> ${esc(sp.champion || "Marinos de Oriente")}</span>
+              <span class="spot-chip"><strong>Liga Mayor:</strong> ${esc(sp.clubs || "13 franquicias")}</span>
+            </div>
+          </div>
+          <div class="sports-split">
+            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos SPB registrados.</div>'}</div>
+            <aside class="standings-panel">
+              <h3>Tabla SPB <span>${esc(spb.season || "SPB 2026")}</span></h3>
+              ${standHtml}
+            </aside>
+          </div>
+        `;
+      }
+
+      let activeNatSport = "all";
+
+      function buildVinotintoHtml(vt, natSport) {
+        if (!vt) return '<div class="sports-loading">Resultados de Selecciones Nacionales en actualización.</div>';
+        const sp = vt.spotlight || {};
+        const bySport = vt.bySport || {};
+        const list = natSport === "futbol"
+          ? (bySport.futbol || [])
+          : natSport === "baloncesto"
+            ? (bySport.baloncesto || [])
+            : natSport === "beisbol"
+              ? (bySport.beisbol || [])
+              : natSport === "voleibol"
+                ? (bySport.voleibol || [])
+                : (vt.matches || []);
+        const cards = list.map(renderStoredMatchCard).join("");
+        const rows = vt.standings || [];
+        const standHtml = rows.length ? `
+          <table class="standings-table">
+            <thead><tr><th>#</th><th>Selección</th><th class="num">PJ</th><th class="num">DG</th><th class="num">PTS</th></tr></thead>
+            <tbody>
+              ${rows.map((r, i) => {
+                const isVen = String(r.id) === "213" || (r.name || "").toLowerCase().includes("venezuela");
+                return `<tr class="${isVen ? "is-barinas-row" : (i < 6 ? "is-top" : "")}">
+                  <td>${esc(r.rank)}</td>
+                  <td><div class="st-team-cell">${r.logo ? `<img src="${esc(r.logo)}" width="18" height="18" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}<span>${esc(r.name)}</span></div></td>
+                  <td class="num">${esc(r.pj)}</td>
+                  <td class="num">${esc(r.dg)}</td>
+                  <td class="num"><strong>${esc(r.pts)}</strong></td>
+                </tr>`;
+              }).join("")}
+            </tbody>
+          </table>
+        ` : '<p style="margin:0;color:var(--muted);font-size:13.5px">Tabla CONMEBOL en actualización.</p>';
+
+        return `
+          <div class="club-spotlight">
+            <div class="club-spot-id">
+              <img class="club-spot-crest" src="${esc(sp.logo || "https://a.espncdn.com/i/teamlogos/countries/500/ven.png")}" width="48" height="48" alt="Bandera oficial de Venezuela" onerror="this.style.display='none'" />
+              <div>
+                <h3>${esc(sp.name || "Las Vinotintos · Selecciones Nacionales")}</h3>
+                <p>${esc(sp.subtitle || "Selecciones mayores de Venezuela: Fútbol (Masc. y Fem.), Baloncesto FIBA, Béisbol y Voleibol")}</p>
+              </div>
+            </div>
+            <div class="club-spot-stats">
+              <span class="spot-chip"><strong>Disciplinas:</strong> ${esc(sp.category || "Fútbol · Baloncesto · Béisbol · Voleibol")}</span>
+              <span class="spot-chip"><strong>Nivel:</strong> ${esc(sp.confed || "Solo Categoría Absoluta")}</span>
+            </div>
+          </div>
+          <div class="nat-subpills" role="tablist" aria-label="Filtrar selección nacional por deporte">
+            <button type="button" class="nat-subpill" data-nat-sport="all" role="tab" aria-selected="${natSport === "all"}">Todas las Vinotintos</button>
+            <button type="button" class="nat-subpill" data-nat-sport="futbol" role="tab" aria-selected="${natSport === "futbol"}">Fútbol</button>
+            <button type="button" class="nat-subpill" data-nat-sport="baloncesto" role="tab" aria-selected="${natSport === "baloncesto"}">Baloncesto</button>
+            <button type="button" class="nat-subpill" data-nat-sport="beisbol" role="tab" aria-selected="${natSport === "beisbol"}">Béisbol</button>
+            <button type="button" class="nat-subpill" data-nat-sport="voleibol" role="tab" aria-selected="${natSport === "voleibol"}">Voleibol</button>
+          </div>
+          <div class="sports-split">
+            <div class="scores-grid">${cards || '<div class="sports-loading">Sin partidos recientes disponibles.</div>'}</div>
+            <aside class="standings-panel">
+              <h3>CONMEBOL <span>Selecciones</span></h3>
+              ${standHtml}
+            </aside>
+          </div>
+        `;
+      }
+
+      function bindNatSubpills(vtData) {
+        if (window.btvInitZeroShiftTabs) window.btvInitZeroShiftTabs(sportsBoardEl);
+        sportsBoardEl.querySelectorAll(".nat-subpill").forEach(btn => {
+          btn.addEventListener("click", () => {
+            activeNatSport = btn.dataset.natSport || "all";
+            sportsBoardEl.innerHTML = buildVinotintoHtml(vtData, activeNatSport);
+            bindNatSubpills(vtData);
+          });
+        });
+      }
+
+      async function ensureSportsFeed(forceRefresh) {
+        if (sportsFeedData && !forceRefresh) return sportsFeedData;
+        const bust = forceRefresh ? Date.now() : Math.floor(Date.now() / 600000);
+        sportsFeedData = await fetchJson(`./assets/data/deportes.json?v=${bust}`);
+        return sportsFeedData;
+      }
+
+      async function renderSportsLeague(leagueKey, forceRefresh) {
+        activeLeague = leagueKey;
+        if (window.btvCookies) window.btvCookies.setPref("btv_pref_league", leagueKey);
+        if (forceRefresh || !sportsFeedData) {
+          sportsBoardEl.innerHTML = buildSportsSkeleton();
+        }
+        try {
+          const feed = await ensureSportsFeed(forceRefresh);
+          if (activeLeague !== leagueKey) return;
+
+          if (leagueKey === "futve") {
+            sportsBoardEl.innerHTML = buildFutveHtml(feed.futve);
+            bindZamoraFilter();
+          } else if (leagueKey === "copa_venezuela") {
+            sportsBoardEl.innerHTML = buildCopaHtml(feed.copa_venezuela);
+            bindZamoraFilter();
+          } else if (leagueKey === "lvbp") {
+            const initialLvbp = (!forceRefresh && liveLvbpCache) ? liveLvbpCache : feed.lvbp;
+            sportsBoardEl.innerHTML = buildLvbpHtml(initialLvbp);
+            if (forceRefresh || !liveLvbpCache) {
+              fetchLiveLvbp().then(liveData => {
+                liveLvbpCache = liveData;
+                if (activeLeague === "lvbp") {
+                  sportsBoardEl.innerHTML = buildLvbpHtml(liveData);
+                }
+              }).catch(() => {});
+            }
+          } else if (leagueKey === "spb") {
+            sportsBoardEl.innerHTML = buildSpbHtml(feed.spb);
+          } else {
+            sportsBoardEl.innerHTML = buildVinotintoHtml(feed.vinotinto, activeNatSport);
+            bindNatSubpills(feed.vinotinto);
+          }
+        } catch (_) {
+          if (activeLeague === leagueKey) {
+            sportsBoardEl.innerHTML = `
+              <div class="sports-error-card" role="alert">
+                <strong>No se pudo conectar al marcador oficial</strong>
+                <p>Verifica tu conexión a internet o reintenta la carga. Si estás en red móvil lenta, el botón volverá a consultar los datos sincronizados.</p>
+                <button type="button" id="sports-retry-inline" class="btn btn-white" style="min-height:40px;padding:0 16px;font-size:13.5px">↻ Reintentar ahora</button>
+              </div>
+            `;
+            const rBtn = document.getElementById("sports-retry-inline");
+            if (rBtn) rBtn.addEventListener("click", () => renderSportsLeague(activeLeague, true));
+          }
+        }
+      }
+
+      const qs = new URLSearchParams(window.location.search);
+      const qLeague = qs.get("liga") || "";
+      if (qs.get("zamora") === "1") onlyZamora = true;
+      const savedLeague = qLeague || (window.btvCookies ? window.btvCookies.get("btv_pref_league") : "");
+      const initLeague = ["futve", "copa_venezuela", "lvbp", "spb", "vinotinto"].includes(savedLeague) ? savedLeague : "futve";
+      document.querySelectorAll("#deportes .league-tab").forEach(t => t.setAttribute("aria-selected", String(t.dataset.league === initLeague)));
+      renderSportsLeague(initLeague, false);
+
+      document.querySelectorAll("#deportes .league-tab").forEach(tab => {
+        tab.addEventListener("click", () => {
+          document.querySelectorAll("#deportes .league-tab").forEach(t => t.setAttribute("aria-selected", String(t === tab)));
+          renderSportsLeague(tab.dataset.league, false);
+        });
+      });
+      if (sportsRefreshBtn) {
+        sportsRefreshBtn.addEventListener("click", () => renderSportsLeague(activeLeague, true));
+      }
+      const depShowBtn = document.getElementById("deportes-show-btn");
+      if (depShowBtn) {
+        depShowBtn.addEventListener("click", () => openVideo("p5JcFMVvhnQ", "Deporte Barinés", false, depShowBtn));
+      }
+    })();
+  </script>
+</body>
+</html>

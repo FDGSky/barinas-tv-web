@@ -2698,3 +2698,69 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .reel-player-layer.swipe-up, .reel-player-layer.swipe-down { animation: none !important; }
 }
+
+/* ===== MULTI-PAGE SUB-HERO & COMPACT SPORTS PREVIEW ===== */
+.sub-hero-btv {
+  padding: 112px 0 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: radial-gradient(60% 100% at 50% 0%, rgba(229, 25, 37, 0.12) 0%, rgba(8, 8, 10, 0) 70%);
+}
+.sub-hero-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.sub-kicker { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: 0.14em; color: var(--red, #E51925); margin-bottom: 8px; }
+.sub-title { margin: 0 0 8px; font-size: clamp(28px, 4vw, 44px); font-weight: 800; letter-spacing: -0.025em; color: #FFFFFF; line-height: 1.08; }
+.sub-lead { margin: 0; font-size: 15.5px; color: var(--muted, #A1A7B5); max-width: 600px; }
+.sub-hero-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.dep-compact-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.dep-zamora-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(229, 25, 37, 0.42);
+  background: rgba(229, 25, 37, 0.10);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 13.5px;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+.dep-zamora-pill:hover { background: rgba(229, 25, 37, 0.20); border-color: rgba(229, 25, 37, 0.72); }
+.dep-league-chips { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.dep-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+.dep-chip:hover { background: var(--glass-hover); color: #FFFFFF; }
+.dep-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.match-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+.match-card-link:hover { transform: translateY(-2px); border-color: rgba(255, 255, 255, 0.30); }
+@media (max-width: 900px) {
+  .dep-preview-grid { grid-template-columns: 1fr; }
+}

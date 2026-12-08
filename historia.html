@@ -38,29 +38,26 @@
 
   <!-- SHARED FLOATING FROSTED-GLASS NAVBAR -->
   <header class="btv-header" id="btv-header">
-    <div class="wrap nav-row">
+    <div class="nav-shell">
       <a href="./index.html" class="brand-link" aria-label="Barinas TV — Inicio">
-        <img src="./assets/btv_logo.webp" width="50" height="35" class="brand-logo" alt="Logo oficial de Barinas TV" />
+        <img src="./assets/btv_logo.webp" width="44" height="31" class="brand-logo" alt="Logo oficial de Barinas TV" />
         <span class="brand-name">Barinas TV</span>
-        <img src="./assets/bandera_barinas.svg" width="22" height="15" class="brand-flag" alt="Bandera del Estado Barinas" />
+        <img src="./assets/bandera_barinas.svg" width="22" height="14" class="barinas-flag" alt="Bandera del Estado Barinas" />
       </a>
 
       <nav class="nav-pill" aria-label="Navegación principal">
-        <a href="./index.html#en-vivo">Señal</a>
-        <a href="./index.html#programas">Programas</a>
-        <a href="./index.html#deportes">Deportes</a>
-        <a href="./index.html#parrilla">Parrilla</a>
+        <a href="./index.html">Inicio</a>
+        <a href="./tv.html">TV</a>
+        <a href="./deportes.html">Deportes</a>
         <a href="./index.html#tiktok-clips">TikTok</a>
         <a href="./anunciate.html">Anúnciate</a>
+        <a href="./historia.html" aria-current="page">Historia</a>
       </nav>
 
       <div class="nav-right">
         <div class="live-capsule">
           <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
-          <a href="./index.html#en-vivo" class="btn-live-nav is-offline">
-            <span class="offline-dot" aria-hidden="true"></span>
-            Offline
-          </a>
+          <a href="./index.html#en-vivo" class="btn-live-nav is-offline" aria-label="Ir al monitor y archivo HD de Barinas TV"><span class="offline-dot" aria-hidden="true"></span><span>Canal 09</span></a>
         </div>
         <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
@@ -76,15 +73,14 @@
       <button type="button" id="menu-close" class="modal-close" aria-label="Cerrar menú">✕</button>
     </div>
     <nav class="drawer-nav" aria-label="Menú móvil">
-      <a href="./index.html#en-vivo">Señal y Monitor</a>
-      <a href="./index.html#programas">Programas y Emisiones</a>
-      <a href="./index.html#deportes">Resultados Deportivos (En Vivo)</a>
-      <a href="./index.html#parrilla">Parrilla de Canal 09</a>
-      <a href="./index.html#tiktok-clips">TikTok en Pantalla</a>
-      <a href="./historia.html" aria-current="page">Historia y Estado Barinas</a>
-      <a href="./anunciate.html">Anúnciate en Barinas TV</a>
+      <a href="./index.html">Inicio</a>
+      <a href="./tv.html">TV</a>
+      <a href="./deportes.html">Deportes</a>
+      <a href="./index.html#tiktok-clips">TikTok</a>
+      <a href="./anunciate.html">Anúnciate</a>
+      <a href="./historia.html" aria-current="page">Historia</a>
     </nav>
-    <a href="./index.html#en-vivo" class="btn btn-white" style="width:100%">▶ Ir al Monitor / Archivo HD</a>
+    <a href="./index.html#en-vivo" class="btn btn-white" style="width:100%">▶ Ir a Señal / Archivo HD</a>
     <div class="drawer-clock"><span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas</div>
   </aside>
 
@@ -171,25 +167,23 @@
   <!-- SHARED OBSIDIAN FOOTER -->
   <footer class="btv-footer">
     <div class="wrap">
-      <div class="footer-grid">
+      <div class="f-grid">
         <div>
-          <a href="./index.html" class="brand-link" aria-label="Barinas TV — Inicio">
-            <img src="./assets/btv_logo_full.webp" width="112" height="88" loading="lazy" class="footer-logo-full" alt="Logo oficial de Barinas TV" />
+          <a href="./index.html" class="brand-link" style="margin-bottom:14px">
+            <img src="./assets/btv_logo_full.webp" width="150" height="44" class="brand-logo-full" loading="lazy" alt="Barinas TV — Tu Televisora Regional" />
           </a>
-          <p class="footer-desc">Tu Televisora Regional desde 2008. Educar, Informar y Entretener para los 12 municipios del Estado Barinas.</p>
-          <p class="footer-address">Urb. Terrazas de Alto Barinas, Calle 8, Casa 18 PP · Barinas, Venezuela.</p>
+          <p class="f-desc">Televisora regional del Estado Barinas transmitiendo desde Terrazas de Alto Barinas por Canal 09 (Red Inter) para los 12 municipios llaneros.</p>
         </div>
 
         <div>
           <p class="f-h">Secciones</p>
           <ul class="f-ul">
-            <li><a href="./index.html#en-vivo">Señal y Monitor</a></li>
-            <li><a href="./index.html#programas">Programas y Emisiones</a></li>
-            <li><a href="./index.html#deportes">Resultados Deportivos</a></li>
-            <li><a href="./index.html#parrilla">Parrilla de Canal 09</a></li>
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./tv.html">TV · Programas y Parrilla</a></li>
+            <li><a href="./deportes.html">Deportes · Venezuela en Vivo</a></li>
             <li><a href="./index.html#tiktok-clips">TikTok en Pantalla</a></li>
             <li><a href="./historia.html">Historia y Estado Barinas</a></li>
-            <li><a href="./anunciate.html">Anúnciate</a></li>
+            <li><a href="./anunciate.html">Anúnciate en Barinas TV</a></li>
           </ul>
         </div>
 
