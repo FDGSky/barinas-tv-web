@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:52:58Z",
+  "updatedAt": "2026-12-10T08:42:52Z",
   "futve": {
     "spotlight": {
       "name": "Zamora FC · Barinas (Primera División)",
@@ -231,6 +231,32 @@
     "season": "2026-27",
     "games": [
       {
+        "date": "2026-12-09T23:00:00Z",
+        "state": "post",
+        "detail": "Final",
+        "away": {
+          "name": "Cardenales de Lara",
+          "score": "1"
+        },
+        "home": {
+          "name": "Tigres de Aragua",
+          "score": "10"
+        }
+      },
+      {
+        "date": "2026-12-09T23:00:00Z",
+        "state": "post",
+        "detail": "Final",
+        "away": {
+          "name": "Leones del Caracas",
+          "score": "1"
+        },
+        "home": {
+          "name": "Caribes de Anzoátegui",
+          "score": "10"
+        }
+      },
+      {
         "date": "2026-12-08T23:00:00Z",
         "state": "post",
         "detail": "Final",
@@ -270,20 +296,7 @@
         }
       },
       {
-        "date": "2026-12-07T23:00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "away": {
-          "name": "Tiburones de La Guaira",
-          "score": "3"
-        },
-        "home": {
-          "name": "Bravos de Margarita",
-          "score": "2"
-        }
-      },
-      {
-        "date": "2026-12-09T23:00:00Z",
+        "date": "2026-12-10T23:00:00Z",
         "state": "pre",
         "detail": "Programado",
         "away": {
@@ -291,20 +304,20 @@
           "score": "—"
         },
         "home": {
-          "name": "Caribes de Anzoátegui",
+          "name": "Bravos de Margarita",
           "score": "—"
         }
       },
       {
-        "date": "2026-12-09T23:00:00Z",
+        "date": "2026-12-10T23:00:00Z",
         "state": "pre",
         "detail": "Programado",
         "away": {
-          "name": "Cardenales de Lara",
+          "name": "Tiburones de La Guaira",
           "score": "—"
         },
         "home": {
-          "name": "Tigres de Aragua",
+          "name": "Caribes de Anzoátegui",
           "score": "—"
         }
       }
@@ -314,24 +327,24 @@
         "rank": "1",
         "name": "Leones",
         "w": 26,
-        "l": 16,
-        "pct": ".619",
+        "l": 17,
+        "pct": ".605",
         "gb": "-"
       },
       {
         "rank": "2",
         "name": "Tigres",
-        "w": 25,
+        "w": 26,
         "l": 17,
-        "pct": ".595",
-        "gb": "1.0"
+        "pct": ".605",
+        "gb": "-"
       },
       {
         "rank": "3",
         "name": "Cardenales",
         "w": 23,
-        "l": 19,
-        "pct": ".548",
+        "l": 20,
+        "pct": ".535",
         "gb": "3.0"
       },
       {
@@ -340,7 +353,7 @@
         "w": 23,
         "l": 21,
         "pct": ".523",
-        "gb": "4.0"
+        "gb": "3.5"
       },
       {
         "rank": "5",
@@ -348,15 +361,15 @@
         "w": 21,
         "l": 22,
         "pct": ".488",
-        "gb": "5.5"
+        "gb": "5.0"
       },
       {
         "rank": "6",
         "name": "Caribes",
-        "w": 19,
+        "w": 20,
         "l": 22,
-        "pct": ".463",
-        "gb": "6.5"
+        "pct": ".476",
+        "gb": "5.5"
       },
       {
         "rank": "7",
@@ -364,7 +377,7 @@
         "w": 18,
         "l": 26,
         "pct": ".409",
-        "gb": "9.0"
+        "gb": "8.5"
       },
       {
         "rank": "8",
@@ -372,7 +385,7 @@
         "w": 16,
         "l": 28,
         "pct": ".364",
-        "gb": "11.0"
+        "gb": "10.5"
       }
     ]
   },
