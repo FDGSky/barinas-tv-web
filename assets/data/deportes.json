@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:41:41Z",
+  "updatedAt": "2026-12-13T03:49:06Z",
   "futve": {
     "spotlight": {
       "name": "Zamora FC · Barinas (Primera División)",
@@ -13,22 +13,22 @@
         "id": "401937634",
         "date": "2026-12-12T21:30Z",
         "label": "Liga FUTVE · Primera División",
-        "state": "pre",
-        "detail": "Scheduled",
+        "state": "post",
+        "detail": "Final",
         "isBarinas": false,
         "home": {
           "id": "6037",
           "name": "Carabobo",
           "abbr": "CAR",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6037.png",
-          "score": "—"
+          "score": "1"
         },
         "away": {
           "id": "4818",
           "name": "Táchira",
           "abbr": "TAC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4818.png",
-          "score": "—"
+          "score": "1"
         }
       },
       {
@@ -231,6 +231,58 @@
     "season": "2026-27",
     "games": [
       {
+        "date": "2026-12-13T00:00:00Z",
+        "state": "post",
+        "detail": "Final",
+        "away": {
+          "name": "Cardenales de Lara",
+          "score": "7"
+        },
+        "home": {
+          "name": "Navegantes del Magallanes",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-12T23:00:00Z",
+        "state": "post",
+        "detail": "Final",
+        "away": {
+          "name": "Caribes de Anzoátegui",
+          "score": "1"
+        },
+        "home": {
+          "name": "Bravos de Margarita",
+          "score": "5"
+        }
+      },
+      {
+        "date": "2026-12-12T22:00:00Z",
+        "state": "post",
+        "detail": "Final",
+        "away": {
+          "name": "Tiburones de La Guaira",
+          "score": "5"
+        },
+        "home": {
+          "name": "Leones del Caracas",
+          "score": "6"
+        }
+      },
+      {
+        "date": "2026-12-12T20:00:00Z",
+        "state": "post",
+        "detail": "Final",
+        "away": {
+          "name": "Águilas del Zulia",
+          "score": "5"
+        },
+        "home": {
+          "name": "Tigres de Aragua",
+          "score": "3"
+        }
+      },
+      {
         "date": "2026-12-11T23:00:00Z",
         "state": "post",
         "detail": "Final",
@@ -257,72 +309,20 @@
         }
       },
       {
-        "date": "2026-12-11T23:00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "away": {
-          "name": "Leones del Caracas",
-          "score": "4"
-        },
-        "home": {
-          "name": "Bravos de Margarita",
-          "score": "1"
-        }
-      },
-      {
-        "date": "2026-12-11T23:00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "away": {
-          "name": "Navegantes del Magallanes",
-          "score": "9"
-        },
-        "home": {
-          "name": "Cardenales de Lara",
-          "score": "6"
-        }
-      },
-      {
-        "date": "2026-12-10T23:00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "away": {
-          "name": "Tigres de Aragua",
-          "score": "3"
-        },
-        "home": {
-          "name": "Cardenales de Lara",
-          "score": "8"
-        }
-      },
-      {
-        "date": "2026-12-10T23:00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "away": {
-          "name": "Tiburones de La Guaira",
-          "score": "16"
-        },
-        "home": {
-          "name": "Caribes de Anzoátegui",
-          "score": "2"
-        }
-      },
-      {
-        "date": "2026-12-12T20:00:00Z",
+        "date": "2026-12-13T19:00:00Z",
         "state": "pre",
         "detail": "Programado",
         "away": {
-          "name": "Águilas del Zulia",
+          "name": "Leones del Caracas",
           "score": "—"
         },
         "home": {
-          "name": "Tigres de Aragua",
+          "name": "Tiburones de La Guaira",
           "score": "—"
         }
       },
       {
-        "date": "2026-12-12T22:00:00Z",
+        "date": "2026-12-13T21:00:00Z",
         "state": "pre",
         "detail": "Programado",
         "away": {
@@ -339,65 +339,65 @@
       {
         "rank": "1",
         "name": "Leones",
-        "w": 28,
+        "w": 29,
         "l": 17,
-        "pct": ".622",
+        "pct": ".630",
         "gb": "-"
       },
       {
         "rank": "2",
         "name": "Tigres",
         "w": 26,
-        "l": 19,
-        "pct": ".578",
-        "gb": "2.0"
+        "l": 20,
+        "pct": ".565",
+        "gb": "3.0"
       },
       {
         "rank": "3",
         "name": "Cardenales",
-        "w": 24,
+        "w": 25,
         "l": 21,
-        "pct": ".533",
+        "pct": ".543",
         "gb": "4.0"
       },
       {
         "rank": "4",
         "name": "Tiburones",
         "w": 24,
-        "l": 22,
-        "pct": ".522",
-        "gb": "4.5"
+        "l": 23,
+        "pct": ".511",
+        "gb": "5.5"
       },
       {
         "rank": "5",
         "name": "Navegantes",
         "w": 22,
-        "l": 22,
-        "pct": ".500",
-        "gb": "5.5"
+        "l": 23,
+        "pct": ".489",
+        "gb": "6.5"
       },
       {
         "rank": "6",
         "name": "Caribes",
         "w": 21,
-        "l": 23,
-        "pct": ".477",
-        "gb": "6.5"
+        "l": 24,
+        "pct": ".467",
+        "gb": "7.5"
       },
       {
         "rank": "7",
         "name": "Águilas",
-        "w": 19,
+        "w": 20,
         "l": 26,
-        "pct": ".422",
+        "pct": ".435",
         "gb": "9.0"
       },
       {
         "rank": "8",
         "name": "Bravos",
-        "w": 16,
+        "w": 17,
         "l": 30,
-        "pct": ".348",
+        "pct": ".362",
         "gb": "12.5"
       }
     ]
