@@ -3,28 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Barinas TV — Señal Regional, Programas y Parrilla · Canal 09</title>
-  <meta name="description" content="Barinas TV (Canal 09 HD). Noticias de Barinas, entrevistas en estudio, análisis económico, cultura llanera, deportes y archivo oficial desde Alto Barinas." />
+  <title>Barinas TV — Tu Televisora Regional · Programas, Deportes y TikTok</title>
+  <meta name="description" content="Barinas TV, Tu Televisora Regional. Noticias de Barinas, entrevistas en estudio, análisis económico, cultura llanera, deportes y archivo oficial HD." />
   <link rel="canonical" href="https://fdgsky.github.io/barinas-tv-web/" />
   <link rel="icon" href="./assets/btv_logo.webp" type="image/webp" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_VE" />
   <meta property="og:site_name" content="Barinas TV" />
-  <meta property="og:title" content="Barinas TV — Canal 09 HD · Tu Televisora Regional" />
+  <meta property="og:title" content="Barinas TV — Tu Televisora Regional" />
   <meta property="og:description" content="Panorama Informativo, Barinas Conecta, Raíz y Folklore Llanero, Deporte Barinés y emisiones oficiales desde Barinas." />
   <meta property="og:url" content="https://fdgsky.github.io/barinas-tv-web/" />
   <meta property="og:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Barinas TV — Canal 09 HD" />
+  <meta name="twitter:title" content="Barinas TV" />
   <meta name="twitter:description" content="Noticias de Barinas, entrevistas en estudio, cultura llanera y deportes." />
   <meta name="twitter:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BroadcastService",
-    "name": "Barinas TV (Canal 09)",
+    "name": "Barinas TV",
     "broadcastDisplayName": "Barinas TV · Tu Televisora Regional",
     "url": "https://fdgsky.github.io/barinas-tv-web/",
     "areaServed": { "@type": "AdministrativeArea", "name": "Estado Barinas, Venezuela" },
@@ -39,7 +39,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/btv.css" />
   <link rel="stylesheet" href="./assets/marquee.css">
   <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.5.15/dist/hls.min.js" integrity="sha384-oJR5PTkR0gvqJ/UnX1IkFQgxg6BByX7jPWmgSSY5dz0+Yc7O3mloo717zZpF/xpb" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
@@ -68,7 +68,7 @@
       <div class="nav-right">
         <div class="live-capsule">
           <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
-          <button type="button" id="nav-live-btn" class="btn-live-nav is-offline" aria-label="Estado de señal web: Offline. Abrir monitor y archivo HD"><span class="offline-dot" id="nav-live-dot" aria-hidden="true"></span><span id="nav-live-label">Offline</span></button>
+          <button type="button" id="nav-live-btn" class="btn-live-nav" aria-label="Abrir archivo HD de Barinas TV"><span id="nav-live-label">Archivo HD</span></button>
         </div>
         <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
@@ -92,7 +92,7 @@
       <a href="./historia.html">Historia</a>
     </nav>
     <button type="button" id="drawer-live-btn" class="btn btn-white" style="width:100%">▶ Abrir Monitor / Archivo HD</button>
-    <div class="drawer-clock"><span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas</div>
+    <div class="drawer-clock"><span data-vet-clock>VET</span> · Alto Barinas, Venezuela</div>
   </aside>
 
   <main id="contenido">
@@ -105,23 +105,19 @@
 
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <div class="hero-badge" id="hero-badge">
-            <span class="offline-dot" id="hero-badge-dot" aria-hidden="true"></span>
-            <span id="hero-badge-txt">SEÑAL WEB OFFLINE · CANAL 09 HD</span>
-          </div>
           <h1 class="hero-h1" id="hero-title">Panorama <br />Informativo</h1>
-          <p class="hero-desc" id="hero-desc">Noticias de Barinas, entrevistas en estudio, análisis económico y cultura llanera en señal regional abierta por Canal 09 (Red Inter).</p>
+          <p class="hero-desc" id="hero-desc">Noticias de Barinas, entrevistas en estudio, análisis económico y cultura llanera desde nuestros estudios en Alto Barinas.</p>
           <div class="hero-actions">
             <button type="button" id="hero-live-btn" class="btn btn-white">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
               <span id="hero-primary-txt">Ver Emisión Reciente</span>
             </button>
-            <a href="./tv.html" class="btn btn-glass">TV y Parrilla →</a>
+            <a href="./tv.html" class="hero-text-link">Explorar programas y parrilla →</a>
           </div>
         </div>
 
         <!-- FLOATING 4-EMISSION FROSTED GLASS DOCK -->
-        <div class="hero-dock" role="tablist" aria-label="Espacios destacados de Canal 09">
+        <div class="hero-dock" role="tablist" aria-label="Espacios destacados de Barinas TV">
           <button type="button" class="dock-card" data-dock="0" role="tab" aria-selected="true">
             <img src="./assets/hero_studio_glass.webp" width="1376" height="768" alt="" />
             <span class="dock-meta">
@@ -157,15 +153,14 @@
           <div class="theater-bar">
             <div class="source-tabs" role="tablist" aria-label="Fuente del reproductor">
               <button type="button" class="source-tab" id="tab-hls-live" role="tab" aria-selected="false">
-                <span class="offline-dot" id="tab-live-dot" aria-hidden="true"></span>
-                <span id="tab-live-label">Señal Web (Offline)</span>
+                <span id="tab-live-label">Monitor</span>
               </button>
               <button type="button" class="source-tab" id="tab-archive-hd" role="tab" aria-selected="true">
                 ▶ Emisión Reciente (Archivo HD)
               </button>
             </div>
             <div class="theater-right">
-              <span class="signal-status" id="signal-status">Offline · Archivo HD disponible</span>
+              <span class="signal-status" id="signal-status">Archivo Oficial HD</span>
               <button type="button" id="close-theater" class="modal-close" aria-label="Ocultar reproductor">✕</button>
             </div>
           </div>
@@ -173,8 +168,8 @@
           <div class="player-viewport">
             <div id="player-mount" class="player-mount" aria-live="polite"></div>
             <div id="player-notice" class="player-notice" role="status" aria-live="polite">
-              <h2 id="notice-heading">Señal web en vivo temporalmente Offline</h2>
-              <p id="notice-desc">La transmisión en vivo por internet se encuentra fuera de línea mientras conectamos el nuevo servidor de streaming de Barinas TV. Sintonízanos en Barinas por Canal 09 (Red Inter) o mira nuestras emisiones grabadas en HD aquí mismo.</p>
+              <h2 id="notice-heading">Archivo Oficial HD de Barinas TV</h2>
+              <p id="notice-desc">Explora nuestras emisiones grabadas, entrevistas en estudio y programas completos en HD directamente aquí.</p>
               <div class="notice-actions">
                 <button type="button" id="switch-archive-btn" class="btn btn-white">Ver emisión reciente (Archivo HD)</button>
                 <button type="button" id="retry-live-btn" class="btn btn-glass" hidden>Reintentar conexión en vivo</button>
@@ -184,7 +179,7 @@
 
           <div class="theater-foot">
             <span id="player-caption-text"><strong>Monitor Barinas TV</strong> · Señal en vivo en espera de servidor streaming · Archivo HD disponible.</span>
-            <span>Canal 09 · Red Inter · Alto Barinas</span>
+            <span>Barinas TV · Alto Barinas</span>
           </div>
         </div>
       </div>
@@ -333,7 +328,7 @@
         <div class="sec-head" style="justify-content:center;text-align:center">
           <div>
             <h2 class="sec-title">Anúnciate en Barinas TV</h2>
-            <p class="sec-sub" style="margin-inline:auto">Impulsa tu negocio en TikTok, redes sociales y señal regional abierta de Canal 09.</p>
+            <p class="sec-sub" style="margin-inline:auto">Impulsa tu negocio en TikTok, redes sociales y televisión regional en Barinas.</p>
           </div>
         </div>
 
@@ -358,7 +353,7 @@
                 <label for="ad-format">Formato de interés</label>
                 <select id="ad-format">
                   <option value="TikTok y Redes Sociales (Mención / Clip Vertical)">TikTok y Redes Sociales (Mención / Clip Vertical)</option>
-                  <option value="Cuña en TV (Canal 09)">Cuña en TV (Canal 09)</option>
+                  <option value="Cuña en TV Regional">Cuña en TV Regional</option>
                   <option value="Entrevista en Barinas Conecta / Gerencia 360">Entrevista en Barinas Conecta / Gerencia 360</option>
                   <option value="Cobertura Especial / Deporte Barinés">Cobertura Especial / Deporte Barinés</option>
                 </select>
@@ -394,16 +389,16 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>¿Por qué la señal web aparece Offline temporalmente? <span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-body">Estamos migrando la transmisión web directa a un nuevo servidor de streaming con certificado HTTPS propio para transmitir directamente desde esta página. Mientras tanto, puedes sintonizarnos en Barinas por <strong>Canal 09 (Red Inter)</strong> y ver todas nuestras emisiones completas en el archivo oficial HD aquí mismo.</div>
+            <summary>¿Dónde puedo ver los programas y emisiones recientes de Barinas TV? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body">Todas nuestras emisiones, entrevistas y programas completos están disponibles en la sección <a href="./tv.html" class="inline-link">TV · Programas y Parrilla</a> y en nuestro canal oficial de YouTube.</div>
           </details>
           <details class="faq-item">
-            <summary>¿En qué canal se sintoniza Barinas TV por cable? <span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-body">Barinas TV transmite en señal regional abierta por <strong>Canal 09 de Red Inter</strong> desde nuestra sede en Terrazas de Alto Barinas, Estado Barinas.</div>
+            <summary>¿Cómo puedo anunciar mi negocio o marca en Barinas TV? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body">Completa el formulario de <a href="#anunciate" class="inline-link">Anúnciate en Barinas TV</a> o visita la <a href="./anunciate.html" class="inline-link">página comercial</a> para coordinar pautas en TikTok, redes sociales y televisión regional.</div>
           </details>
           <details class="faq-item">
-            <summary>¿Cómo puedo anunciar mi negocio o marca en el canal? <span class="faq-icon" aria-hidden="true">+</span></summary>
-            <div class="faq-body">Completa el formulario de <a href="#anunciate" class="inline-link">Anúnciate en Barinas TV</a> o visita la <a href="./anunciate.html" class="inline-link">página comercial</a> para preparar tu consulta al equipo de ventas.</div>
+            <summary>¿Dónde consulto los resultados deportivos de Zamora FC y ligas venezolanas? <span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body">En nuestra sección <a href="./deportes.html" class="inline-link">Deportes</a> puedes consultar Liga FUTVE (con filtro directo de Zamora FC), Copa Venezuela, LVBP, SPB y Las Vinotintos.</div>
           </details>
           <details class="faq-item">
             <summary>¿Dónde consulto la historia de Barinas TV y sus 12 municipios? <span class="faq-icon" aria-hidden="true">+</span></summary>
@@ -497,7 +492,7 @@
       </div>
 
       <div class="f-bot">
-        <span>© 2026 Barinas TV — Tu Televisora Regional (Canal 09 Red Inter).</span>
+        <span>© 2026 Barinas TV — Tu Televisora Regional.</span>
         <button type="button" class="footer-cookie-btn" data-legal="cookies">Política de Cookies</button>
       </div>
     </div>
@@ -556,12 +551,12 @@
       const navLiveBtn = document.getElementById("nav-live-btn");
       const navLiveDot = document.getElementById("nav-live-dot");
       const navLiveLabel = document.getElementById("nav-live-label");
-      const heroBadgeDot = document.getElementById("hero-badge-dot");
+      const heroBadgeDot = null;
       const tabLiveDot = document.getElementById("tab-live-dot");
       const tabLiveLabel = document.getElementById("tab-live-label");
       const retryBtn = document.getElementById("retry-live-btn");
 
-      if (IS_LIVE_ENABLED) {
+      if (false) {
         navLiveBtn.classList.remove("is-offline");
         navLiveDot.className = "live-dot";
         navLiveLabel.textContent = "En Vivo";
@@ -580,9 +575,9 @@
         {
           img: "./assets/hero_studio_glass.webp",
           alt: "Estudio principal de Panorama Informativo en Barinas TV",
-          badge: IS_LIVE_ENABLED ? "EN VIVO · CANAL 09 HD" : "SEÑAL WEB OFFLINE · CANAL 09 HD",
+          badge: "",
           title: "Panorama <br />Informativo",
-          desc: "Noticias de Barinas, entrevistas en estudio, análisis económico y cultura llanera en señal regional abierta por Canal 09 (Red Inter).",
+          desc: "Noticias de Barinas, entrevistas en estudio, análisis económico y cultura llanera desde nuestros estudios en Alto Barinas.",
           cta: IS_LIVE_ENABLED ? "Ver Señal en Vivo" : "Ver Emisión Reciente",
           mode: IS_LIVE_ENABLED ? "live" : "archive",
           vid: "PznvXG-OjyY"
@@ -621,7 +616,7 @@
 
       let curDock = 0;
       const heroImg = document.getElementById("hero-img");
-      const heroBadgeTxt = document.getElementById("hero-badge-txt");
+      const heroBadgeTxt = null;
       const heroTitle = document.getElementById("hero-title");
       const heroDesc = document.getElementById("hero-desc");
       const heroPrimaryTxt = document.getElementById("hero-primary-txt");
@@ -632,7 +627,7 @@
         document.querySelectorAll(".dock-card").forEach((b, i) => b.setAttribute("aria-selected", String(i === curDock)));
         heroImg.src = s.img;
         heroImg.alt = s.alt;
-        heroBadgeTxt.textContent = s.badge;
+        if (heroBadgeTxt) heroBadgeTxt.textContent = s.badge;
         heroTitle.innerHTML = s.title;
         heroDesc.textContent = s.desc;
         heroPrimaryTxt.textContent = s.cta;
@@ -668,10 +663,10 @@
         setPlayerTabs("live");
         destroyPlayer();
         notice.classList.add("show");
-        signalStatus.textContent = "Señal Web Offline";
+        signalStatus.textContent = "Archivo Oficial HD";
         document.getElementById("notice-desc").textContent = customMsg ||
-          "La transmisión en vivo por internet se encuentra temporalmente fuera de línea mientras conectamos el nuevo servidor de streaming de Barinas TV. Sintonízanos en Barinas por Canal 09 (Red Inter) o mira nuestras emisiones grabadas en HD aquí mismo.";
-        captionEl.innerHTML = "<strong>Señal Web Offline</strong> · Canal 09 activo en Red Inter · Archivo HD disponible.";
+          "Explora nuestras emisiones grabadas en HD directamente aquí.";
+        captionEl.innerHTML = "<strong>Archivo Oficial HD</strong> · Emisiones recientes de Barinas TV.";
         theater.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
 
@@ -711,7 +706,7 @@
           hlsInstance.attachMedia(video);
           hlsInstance.on(window.Hls.Events.MANIFEST_PARSED, () => {
             signalStatus.textContent = "● En Vivo · HLS";
-            captionEl.innerHTML = "<strong>Señal En Vivo Directa · Canal 09</strong> · Streaming HLS integrado.";
+            captionEl.innerHTML = "<strong>Emisión en Vivo · Barinas TV</strong> · Streaming HD.";
             video.play().catch(() => {});
           });
           hlsInstance.on(window.Hls.Events.ERROR, (_, data) => {

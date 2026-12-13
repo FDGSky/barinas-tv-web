@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TV · Programas y Parrilla de Canal 09 — Barinas TV</title>
-  <meta name="description" content="Programas, emisiones oficiales HD y Parrilla de Hoy en Canal 09 (Red Inter) de Barinas TV." />
+  <title>TV · Programas y Parrilla — Barinas TV</title>
+  <meta name="description" content="Programas, emisiones oficiales HD y programación diaria de Barinas TV." />
   <meta name="theme-color" content="#08080A" />
   <link rel="canonical" href="https://fdgsky.github.io/barinas-tv-web/tv.html" />
   <link rel="icon" href="./assets/btv_logo.webp" type="image/webp" />
@@ -12,12 +12,12 @@
   <meta property="og:locale" content="es_VE" />
   <meta property="og:site_name" content="Barinas TV" />
   <meta property="og:title" content="TV · Programas y Parrilla — Barinas TV" />
-  <meta property="og:description" content="Explora todos los programas y la parrilla horaria de Barinas TV (Canal 09 Red Inter)." />
+  <meta property="og:description" content="Explora todos los programas y la parrilla horaria de Barinas TV." />
   <meta property="og:url" content="https://fdgsky.github.io/barinas-tv-web/tv.html" />
   <meta property="og:image" content="https://fdgsky.github.io/barinas-tv-web/og-preview.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/btv.css" />
 </head>
 <body>
@@ -42,7 +42,7 @@
       <div class="nav-right">
         <div class="live-capsule">
           <span class="vet-clock" data-vet-clock aria-label="Hora local de Venezuela">VET</span>
-          <a href="./index.html#en-vivo" class="btn-live-nav is-offline" aria-label="Ir al monitor y archivo HD de Barinas TV"><span class="offline-dot" aria-hidden="true"></span><span>Canal 09</span></a>
+          <a href="./tv.html" class="btn-live-nav" aria-label="Ver programas y archivo HD de Barinas TV"><span>Archivo HD</span></a>
         </div>
         <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
@@ -66,7 +66,7 @@
       <a href="./historia.html">Historia</a>
     </nav>
     <a href="./index.html#en-vivo" class="btn btn-white" style="width:100%">▶ Ir a Señal / Archivo HD</a>
-    <div class="drawer-clock"><span data-vet-clock>VET</span> · Canal 09 Red Inter · Alto Barinas</div>
+    <div class="drawer-clock"><span data-vet-clock>VET</span> · Alto Barinas, Venezuela</div>
   </aside>
 
   <main id="contenido">
@@ -74,7 +74,6 @@
       <div class="wrap">
         <div class="sub-hero-row">
           <div>
-            <span class="sub-kicker">CANAL 09 · RED INTER · BARINAS</span>
             <h1 class="sub-title">TV · Programas y Parrilla</h1>
             <p class="sub-lead">Consulta todas las emisiones oficiales de Barinas TV y la programación horaria en hora VET.</p>
           </div>
@@ -167,8 +166,8 @@
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <h2 class="sec-title" id="parrilla-heading">Parrilla de Hoy · Canal 09</h2>
-            <p class="sec-sub" id="parrilla-sub">Señal web actualmente offline · Franja estelar de referencia en hora VET.</p>
+            <h2 class="sec-title" id="parrilla-heading">Parrilla de Hoy · Barinas TV</h2>
+            <p class="sec-sub" id="parrilla-sub">Franja estelar de referencia en hora VET · Pulsa cualquier bloque para ver su episodio.</p>
           </div>
           <div class="parrilla-controls">
             <div class="day-pill-bar" role="tablist" aria-label="Seleccionar día de programación">
@@ -183,7 +182,7 @@
 
         <div id="parrilla-body" class="parrilla-body">
           <div id="parrilla-track" class="parrilla-track"></div>
-          <p class="slot-note">Bloques de referencia de Canal 09 (Red Inter · Hora VET). Cambios o coberturas especiales se anuncian diariamente en <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="inline-link">@barinastvoficial</a>.</p>
+          <p class="slot-note">Bloques horarios de referencia en hora VET. Cambios o coberturas especiales se anuncian diariamente en <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="inline-link">@barinastvoficial</a>.</p>
         </div>
       </div>
     </section>
@@ -236,7 +235,7 @@
       </div>
 
       <div class="f-bot">
-        <span>© 2026 Barinas TV — Tu Televisora Regional (Canal 09 Red Inter).</span>
+        <span>© 2026 Barinas TV — Tu Televisora Regional.</span>
         <button type="button" class="footer-cookie-btn" data-legal="cookies">Política de Cookies</button>
       </div>
     </div>
@@ -375,10 +374,10 @@
       });
       // ===== REAL-TIME VET PARRILLA (DYNAMIC DAY TITLE + NO FAKE 'EN VIVO' AT 2 AM OR FUTURE DAYS) =====
       const DAY_TITLES = {
-        hoy: "Parrilla de Hoy · Canal 09",
-        lun: "Parrilla del Lunes · Canal 09",
-        mar: "Parrilla del Martes · Canal 09",
-        mie: "Parrilla del Miércoles · Canal 09"
+        hoy: "Parrilla de Hoy · Barinas TV",
+        lun: "Parrilla del Lunes · Barinas TV",
+        mar: "Parrilla del Martes · Barinas TV",
+        mie: "Parrilla del Miércoles · Barinas TV"
       };
       const SCHEDULES = {
         hoy: [
@@ -423,9 +422,9 @@
 
         const liveMatch = isToday && IS_LIVE_ENABLED ? slots.find(s => s.hour === currentVetH) : null;
         if (liveMatch) {
-          parrillaSub.textContent = `Emitiendo ahora (${liveMatch.time} VET): ${liveMatch.name} en Canal 09.`;
+          parrillaSub.textContent = `Emitiendo ahora (${liveMatch.time} VET): ${liveMatch.name} en Barinas TV.`;
         } else if (isToday && !IS_LIVE_ENABLED) {
-          parrillaSub.textContent = "Señal web temporalmente offline · Franja estelar de referencia en hora VET.";
+          parrillaSub.textContent = "Franja estelar de referencia en hora VET · Pulsa cualquier bloque para ver su episodio.";
         } else if (isToday) {
           parrillaSub.textContent = "Fuera de franja estelar en vivo (18:00–22:00 VET) · Pulsa cualquier bloque para ver su episodio reciente.";
         } else {

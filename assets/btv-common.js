@@ -94,7 +94,7 @@
     privacidad: {
       title: "Política de Privacidad",
       body: [
-        "Barinas TV (Tu Televisora Regional, Canal 09) utiliza los datos enviados en el formulario comercial exclusivamente para responder cotizaciones publicitarias y coordinar pautas.",
+        "Barinas TV (Tu Televisora Regional) utiliza los datos enviados en el formulario comercial exclusivamente para responder cotizaciones publicitarias y coordinar pautas.",
         "Este portal estático no comercializa datos personales con terceros."
       ]
     },
