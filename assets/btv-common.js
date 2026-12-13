@@ -401,4 +401,59 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initCookieBanner);
   else initCookieBanner();
 
+  // ===== LIQUID GLASS SPECULAR TRACKING & ROLLING KPI COUNTERS =====
+  function initBtvMicroMotion() {
+    const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduceMotion && window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      document.querySelectorAll(".glass-panel, .partner-card, .btv-kpi-card").forEach(card => {
+        card.addEventListener("pointermove", e => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty("--mx", `${(e.clientX - rect.left).toFixed(1)}px`);
+          card.style.setProperty("--my", `${(e.clientY - rect.top).toFixed(1)}px`);
+        }, { passive: true });
+      });
+    }
+
+    const counters = Array.from(document.querySelectorAll("[data-count-to]"));
+    if (!counters.length) return;
+    const renderFinal = el => {
+      const target = Number(el.dataset.countTo || 0);
+      const prefix = el.dataset.countPrefix || "";
+      const suffix = el.dataset.countSuffix || "";
+      const pad = Number(el.dataset.countPad || 0);
+      const formatted = pad > 0 ? String(target).padStart(pad, "0") : target.toLocaleString("es-VE");
+      el.textContent = `${prefix}${formatted}${suffix}`;
+    };
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      counters.forEach(renderFinal);
+      return;
+    }
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        io.unobserve(el);
+        const target = Number(el.dataset.countTo || 0);
+        const prefix = el.dataset.countPrefix || "";
+        const suffix = el.dataset.countSuffix || "";
+        const pad = Number(el.dataset.countPad || 0);
+        const start = performance.now();
+        const duration = 680;
+        const step = now => {
+          const t = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - t, 3);
+          const val = Math.round(target * eased);
+          const formatted = pad > 0 ? String(val).padStart(pad, "0") : val.toLocaleString("es-VE");
+          el.textContent = `${prefix}${formatted}${suffix}`;
+          if (t < 1) requestAnimationFrame(step);
+          else renderFinal(el);
+        };
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.25 });
+    counters.forEach(el => io.observe(el));
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initBtvMicroMotion);
+  else initBtvMicroMotion();
+
 })();

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fdgsky.github.io/barinas-tv-web/sitemap.xml
