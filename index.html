@@ -40,7 +40,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./assets/btv.css?v=20261214" />
+  <link rel="stylesheet" href="./assets/btv.css?v=20261214b" />
   <link rel="stylesheet" href="./assets/marquee.css?v=20261214">
   <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.5.15/dist/hls.min.js" integrity="sha384-oJR5PTkR0gvqJ/UnX1IkFQgxg6BByX7jPWmgSSY5dz0+Yc7O3mloo717zZpF/xpb" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -291,44 +291,13 @@
       </div>
     </section>
 
-    <!-- DEPORTE PROFESIONAL · RESUMEN COMPACTO (ENLACE AL CENTRO DEPORTIVO COMPLETO) -->
-    <section class="sec" id="deportes-resumen" aria-labelledby="dep-home-title">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <h2 class="sec-title" id="dep-home-title">Deporte Profesional · Venezuela</h2>
-            <p class="sec-sub">Resumen rápido de marcadores. Abre Deportes para ver tablas, Copa Venezuela, LVBP, SPB y Las Vinotintos.</p>
-          </div>
-          <a href="./deportes.html" class="btn btn-white" style="min-height:42px;padding:0 18px;font-size:13.5px">Ver todos los deportes →</a>
-        </div>
-
-        <div class="dep-compact-bar">
-          <a href="./deportes.html?zamora=1" class="dep-zamora-pill">
-            <img src="https://a.espncdn.com/i/teamlogos/soccer/500/6763.png" width="24" height="24" loading="lazy" alt="Escudo Zamora FC" onerror="this.style.display='none'" />
-            <span><strong>Zamora FC · Barinas</strong> — Ver solo sus partidos →</span>
-          </a>
-          <div class="dep-league-chips">
-            <a href="./deportes.html?liga=futve" class="dep-chip">Liga FUTVE</a>
-            <a href="./deportes.html?liga=copa_venezuela" class="dep-chip">Copa Venezuela</a>
-            <a href="./deportes.html?liga=lvbp" class="dep-chip">LVBP</a>
-            <a href="./deportes.html?liga=spb" class="dep-chip">SPB</a>
-            <a href="./deportes.html?liga=vinotinto" class="dep-chip">Las Vinotintos</a>
-          </div>
-        </div>
-
-        <div id="home-sports-preview" class="dep-preview-grid" aria-live="polite">
-          <div class="sports-loading">Cargando marcadores recientes…</div>
-        </div>
-      </div>
-    </section>
-
     <!-- ANÚNCIATE + 4 COMERCIOS ALIADOS (ALL 4 DARK-HARMONIZED) -->
     <section class="sec" id="anunciate">
       <div class="wrap">
-        <div class="sec-head">
+        <div class="sec-head" style="justify-content:center;text-align:center">
           <div>
             <h2 class="sec-title">Anúnciate en Barinas TV</h2>
-            <p class="sec-sub">Impulsa tu negocio en TikTok, redes sociales y televisión regional en Barinas.</p>
+            <p class="sec-sub" style="margin-inline:auto">Impulsa tu negocio en TikTok, redes sociales y televisión regional en Barinas.</p>
           </div>
         </div>
 
@@ -383,7 +352,7 @@
     <!-- FAQ -->
     <section class="sec" id="faq">
       <div class="wrap faq-wrap">
-        <div class="sec-head">
+        <div class="sec-head" style="justify-content:center;text-align:center">
           <h2 class="sec-title">Preguntas Frecuentes</h2>
         </div>
 
@@ -411,10 +380,10 @@
     <!-- REDES OFICIALES (5 EQUILIBRADAS, PARIDAD 100% CON FOOTER, CERO FLECHAS HUÉRFANAS) -->
     <section class="sec" id="redes">
       <div class="wrap">
-        <div class="sec-head">
+        <div class="sec-head" style="justify-content:center;text-align:center">
           <div>
             <h2 class="sec-title">Canales Oficiales</h2>
-            <p class="sec-sub">Sigue las emisiones diarias, entrevistas y clips oficiales desde Barinas.</p>
+            <p class="sec-sub" style="margin-inline:auto">Sigue las emisiones diarias, entrevistas y clips oficiales desde Barinas.</p>
           </div>
         </div>
 
@@ -758,65 +727,10 @@
         theater.hidden = true;
       });
 
-      // ===== COMPACT SPORTS PREVIEW (3 LATEST MATCHES -> ./deportes.html) =====
       function esc(str) {
         return String(str == null ? "" : str)
           .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       }
-      function fmtDateShort(iso) {
-        if (!iso) return "";
-        try {
-          return new Intl.DateTimeFormat("es-VE", { timeZone: "America/Caracas", day: "2-digit", month: "short" }).format(new Date(iso));
-        } catch (_) { return ""; }
-      }
-      async function loadCompactSports() {
-        const host = document.getElementById("home-sports-preview");
-        if (!host) return;
-        try {
-          const res = await fetch("./assets/data/deportes.json", { signal: AbortSignal.timeout(9000) });
-          if (!res.ok) throw new Error();
-          const feed = await res.json();
-          const futve = (feed.futve && feed.futve.matches) || [];
-          const copa = (feed.copa_venezuela && feed.copa_venezuela.matches) || [];
-          const zam = (feed.futve && feed.futve.zamoraMatches && feed.futve.zamoraMatches[0]) || null;
-          const picks = [];
-          if (copa[0]) picks.push(copa[0]);
-          if (futve[0]) picks.push(futve[0]);
-          if (zam) picks.push(zam);
-          else if (futve[1]) picks.push(futve[1]);
-
-          host.innerHTML = picks.slice(0, 3).map(m => {
-            const hS = (m.home && m.home.score) ?? m.homeScore ?? "-";
-            const aS = (m.away && m.away.score) ?? m.awayScore ?? "-";
-            const hN = Number(hS), aN = Number(aS);
-            const hWin = m.state === "post" && !Number.isNaN(hN) && hN > aN;
-            const aWin = m.state === "post" && !Number.isNaN(aN) && aN > hN;
-            const row = (t, sc, win) => `
-              <div class="match-row ${win ? "is-winner" : ""}">
-                <div class="match-team-id">
-                  ${t.logo ? `<img class="match-crest" src="${esc(t.logo)}" width="22" height="22" loading="lazy" alt="" onerror="this.style.display='none'" />` : ""}
-                  <span class="match-team-name">${esc(t.name)}</span>
-                </div>
-                <span class="match-score">${esc(sc)}</span>
-              </div>`;
-            const dest = m.isBarinas ? "./deportes.html?zamora=1" : (String(m.label).includes("Copa") ? "./deportes.html?liga=copa_venezuela" : "./deportes.html");
-            return `
-              <a href="${dest}" class="match-card match-card-link ${m.isBarinas ? "is-barinas" : ""}">
-                <div class="match-head">
-                  <span>${esc(m.label)} · ${esc(fmtDateShort(m.date))}</span>
-                  <span class="match-badge is-final">${esc(m.detail || "Final")}</span>
-                </div>
-                <div class="match-teams">
-                  ${row(m.home, hS, hWin)}
-                  ${row(m.away, aS, aWin)}
-                </div>
-              </a>`;
-          }).join("");
-        } catch (_) {
-          host.innerHTML = '<a href="./deportes.html" class="btn btn-glass">Abrir Centro Deportivo →</a>';
-        }
-      }
-      loadCompactSports();
 
       // ===== TIKTOK DIRECTO EN PANTALLA · @antoniomezabarinastv (AUTO-SYNC VIA assets/data/tiktok.json + LIVE WALL) =====
       let ANTONIO_TIKTOKS = [
