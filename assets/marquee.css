@@ -37,9 +37,12 @@
 }
 .mq-item { flex-shrink: 0; }
 .mq-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
+  min-width: 88px;
+  max-width: 148px;
   height: 44px;
   color: inherit;
   text-decoration: none;
@@ -48,7 +51,7 @@
   transition: opacity 0.2s ease, filter 0.2s ease, transform 0.2s ease;
 }
 a.mq-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-.mq-logo { display: block; height: 44px; object-fit: contain; } /* ancho = atributo width → CLS 0 aunque no haya cargado */
+.mq-logo { display: block; height: auto; max-height: 38px; width: auto; max-width: 132px; object-fit: contain; } /* dimensiones equilibradas entre iconos y logos horizontales */
 .mq-mono {
   display: grid;
   place-items: center;
