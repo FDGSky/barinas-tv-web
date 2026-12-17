@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:51:25Z",
+  "updatedAt": "2026-12-17T04:26:06Z",
   "futve": {
     "spotlight": {
       "name": "Zamora FC · Barinas (Primera División)",
@@ -232,28 +232,28 @@
     "games": [
       {
         "date": "2026-12-16T23:00:00Z",
-        "state": "in",
-        "detail": "Alta 1st",
+        "state": "post",
+        "detail": "Final",
         "away": {
-          "name": "Cardenales de Lara",
-          "score": "0"
+          "name": "Tigres de Aragua",
+          "score": "2"
         },
         "home": {
-          "name": "Caribes de Anzoátegui",
-          "score": "0"
+          "name": "Águilas del Zulia",
+          "score": "5"
         }
       },
       {
         "date": "2026-12-16T23:00:00Z",
-        "state": "in",
-        "detail": "Alta 1st",
+        "state": "post",
+        "detail": "Final",
         "away": {
-          "name": "Tigres de Aragua",
-          "score": "0"
+          "name": "Cardenales de Lara",
+          "score": "14"
         },
         "home": {
-          "name": "Águilas del Zulia",
-          "score": "0"
+          "name": "Caribes de Anzoátegui",
+          "score": "7"
         }
       },
       {
@@ -296,19 +296,6 @@
         }
       },
       {
-        "date": "2026-12-14T23:00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "away": {
-          "name": "Navegantes del Magallanes",
-          "score": "6"
-        },
-        "home": {
-          "name": "Tiburones de La Guaira",
-          "score": "7"
-        }
-      },
-      {
         "date": "2026-12-17T23:00:00Z",
         "state": "pre",
         "detail": "Programado",
@@ -318,6 +305,19 @@
         },
         "home": {
           "name": "Navegantes del Magallanes",
+          "score": "—"
+        }
+      },
+      {
+        "date": "2026-12-18T23:00:00Z",
+        "state": "pre",
+        "detail": "Programado",
+        "away": {
+          "name": "Navegantes del Magallanes",
+          "score": "—"
+        },
+        "home": {
+          "name": "Águilas del Zulia",
           "score": "—"
         }
       }
@@ -334,18 +334,18 @@
       {
         "rank": "2",
         "name": "Cardenales",
-        "w": 27,
+        "w": 28,
         "l": 21,
-        "pct": ".563",
-        "gb": "3.0"
+        "pct": ".571",
+        "gb": "2.5"
       },
       {
         "rank": "3",
         "name": "Tigres",
         "w": 26,
-        "l": 22,
-        "pct": ".542",
-        "gb": "4.0"
+        "l": 23,
+        "pct": ".531",
+        "gb": "4.5"
       },
       {
         "rank": "4",
@@ -367,17 +367,17 @@
         "rank": "6",
         "name": "Caribes",
         "w": 22,
-        "l": 25,
-        "pct": ".468",
-        "gb": "7.5"
+        "l": 26,
+        "pct": ".458",
+        "gb": "8.0"
       },
       {
         "rank": "7",
         "name": "Águilas",
-        "w": 21,
+        "w": 22,
         "l": 27,
-        "pct": ".438",
-        "gb": "9.0"
+        "pct": ".449",
+        "gb": "8.5"
       },
       {
         "rank": "8",
