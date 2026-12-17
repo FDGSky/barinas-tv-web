@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:15:46Z",
+  "updatedAt": "2026-12-17T18:48:40Z",
   "futve": {
     "spotlight": {
       "name": "Zamora FC · Barinas (Primera División)",
@@ -309,15 +309,15 @@
         }
       },
       {
-        "date": "2026-12-18T23:00:00Z",
+        "date": "2026-12-18T18:00:00Z",
         "state": "pre",
         "detail": "Programado",
         "away": {
-          "name": "Navegantes del Magallanes",
+          "name": "Leones del Caracas",
           "score": "—"
         },
         "home": {
-          "name": "Águilas del Zulia",
+          "name": "Tigres de Aragua",
           "score": "—"
         }
       }
