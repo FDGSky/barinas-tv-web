@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:31:35Z",
+  "updatedAt": "2026-12-19T00:59:39Z",
   "futve": {
     "spotlight": {
       "name": "Zamora FC · Barinas (Primera División)",
@@ -231,6 +231,58 @@
     "season": "2026-27",
     "games": [
       {
+        "date": "2026-12-18T23:00:00Z",
+        "state": "in",
+        "detail": "Alta 5th",
+        "away": {
+          "name": "Navegantes del Magallanes",
+          "score": "0"
+        },
+        "home": {
+          "name": "Águilas del Zulia",
+          "score": "4"
+        }
+      },
+      {
+        "date": "2026-12-18T23:00:00Z",
+        "state": "in",
+        "detail": "Baja 6th",
+        "away": {
+          "name": "Bravos de Margarita",
+          "score": "3"
+        },
+        "home": {
+          "name": "Cardenales de Lara",
+          "score": "7"
+        }
+      },
+      {
+        "date": "2026-12-18T23:00:00Z",
+        "state": "in",
+        "detail": "Alta 6th",
+        "away": {
+          "name": "Caribes de Anzoátegui",
+          "score": "0"
+        },
+        "home": {
+          "name": "Tiburones de La Guaira",
+          "score": "5"
+        }
+      },
+      {
+        "date": "2026-12-18T23:00:00Z",
+        "state": "in",
+        "detail": "Baja 4th",
+        "away": {
+          "name": "Leones del Caracas",
+          "score": "6"
+        },
+        "home": {
+          "name": "Tigres de Aragua",
+          "score": "5"
+        }
+      },
+      {
         "date": "2026-12-17T23:00:00Z",
         "state": "post",
         "detail": "Final",
@@ -244,33 +296,7 @@
         }
       },
       {
-        "date": "2026-12-16T23:00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "away": {
-          "name": "Tigres de Aragua",
-          "score": "2"
-        },
-        "home": {
-          "name": "Águilas del Zulia",
-          "score": "5"
-        }
-      },
-      {
-        "date": "2026-12-16T23:00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "away": {
-          "name": "Cardenales de Lara",
-          "score": "14"
-        },
-        "home": {
-          "name": "Caribes de Anzoátegui",
-          "score": "7"
-        }
-      },
-      {
-        "date": "2026-12-18T23:00:00Z",
+        "date": "2026-12-19T17:00:00Z",
         "state": "pre",
         "detail": "Programado",
         "away": {
@@ -283,7 +309,7 @@
         }
       },
       {
-        "date": "2026-12-18T23:00:00Z",
+        "date": "2026-12-19T22:00:00Z",
         "state": "pre",
         "detail": "Programado",
         "away": {
@@ -291,7 +317,7 @@
           "score": "—"
         },
         "home": {
-          "name": "Cardenales de Lara",
+          "name": "Tiburones de La Guaira",
           "score": "—"
         }
       }
