@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:22:17Z",
+  "updatedAt": "2026-12-19T18:01:40Z",
   "futve": {
     "spotlight": {
       "name": "Zamora FC · Barinas (Primera División)",
@@ -231,6 +231,19 @@
     "season": "2026-27",
     "games": [
       {
+        "date": "2026-12-19T17:00:00Z",
+        "state": "in",
+        "detail": "Alta 4th",
+        "away": {
+          "name": "Navegantes del Magallanes",
+          "score": "0"
+        },
+        "home": {
+          "name": "Águilas del Zulia",
+          "score": "0"
+        }
+      },
+      {
         "date": "2026-12-18T23:00:00Z",
         "state": "post",
         "detail": "Final",
@@ -296,19 +309,6 @@
         }
       },
       {
-        "date": "2026-12-19T17:00:00Z",
-        "state": "pre",
-        "detail": "Programado",
-        "away": {
-          "name": "Navegantes del Magallanes",
-          "score": "—"
-        },
-        "home": {
-          "name": "Águilas del Zulia",
-          "score": "—"
-        }
-      },
-      {
         "date": "2026-12-19T22:00:00Z",
         "state": "pre",
         "detail": "Programado",
@@ -318,6 +318,19 @@
         },
         "home": {
           "name": "Tiburones de La Guaira",
+          "score": "—"
+        }
+      },
+      {
+        "date": "2026-12-19T22:00:00Z",
+        "state": "pre",
+        "detail": "Programado",
+        "away": {
+          "name": "Caribes de Anzoátegui",
+          "score": "—"
+        },
+        "home": {
+          "name": "Tigres de Aragua",
           "score": "—"
         }
       }
