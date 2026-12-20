@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:24:07Z",
+  "updatedAt": "2026-12-20T09:52:49Z",
   "futve": {
     "spotlight": {
       "name": "Zamora FC · Barinas (Primera División)",
@@ -232,8 +232,8 @@
     "games": [
       {
         "date": "2026-12-20T00:00:00Z",
-        "state": "in",
-        "detail": "Alta 9th",
+        "state": "post",
+        "detail": "Final",
         "away": {
           "name": "Leones del Caracas",
           "score": "4"
@@ -309,19 +309,6 @@
         }
       },
       {
-        "date": "2026-12-18T23:00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "away": {
-          "name": "Bravos de Margarita",
-          "score": "3"
-        },
-        "home": {
-          "name": "Cardenales de Lara",
-          "score": "9"
-        }
-      },
-      {
         "date": "2026-12-20T18:00:00Z",
         "state": "pre",
         "detail": "Programado",
@@ -333,6 +320,19 @@
           "name": "Cardenales de Lara",
           "score": "—"
         }
+      },
+      {
+        "date": "2026-12-20T21:00:00Z",
+        "state": "pre",
+        "detail": "Programado",
+        "away": {
+          "name": "Bravos de Margarita",
+          "score": "—"
+        },
+        "home": {
+          "name": "Tigres de Aragua",
+          "score": "—"
+        }
       }
     ],
     "standings": [
@@ -340,17 +340,17 @@
         "rank": "1",
         "name": "Leones",
         "w": 31,
-        "l": 19,
-        "pct": ".620",
+        "l": 20,
+        "pct": ".608",
         "gb": "-"
       },
       {
         "rank": "2",
         "name": "Cardenales",
-        "w": 29,
+        "w": 30,
         "l": 21,
-        "pct": ".580",
-        "gb": "2.0"
+        "pct": ".588",
+        "gb": "1.0"
       },
       {
         "rank": "3",
@@ -358,7 +358,7 @@
         "w": 27,
         "l": 24,
         "pct": ".529",
-        "gb": "4.5"
+        "gb": "4.0"
       },
       {
         "rank": "4",
@@ -366,7 +366,7 @@
         "w": 26,
         "l": 25,
         "pct": ".510",
-        "gb": "5.5"
+        "gb": "5.0"
       },
       {
         "rank": "5",
@@ -374,7 +374,7 @@
         "w": 25,
         "l": 26,
         "pct": ".490",
-        "gb": "6.5"
+        "gb": "6.0"
       },
       {
         "rank": "6",
@@ -382,7 +382,7 @@
         "w": 24,
         "l": 27,
         "pct": ".471",
-        "gb": "7.5"
+        "gb": "7.0"
       },
       {
         "rank": "7",
@@ -390,7 +390,7 @@
         "w": 22,
         "l": 28,
         "pct": ".440",
-        "gb": "9.0"
+        "gb": "8.5"
       },
       {
         "rank": "8",
@@ -398,7 +398,7 @@
         "w": 18,
         "l": 32,
         "pct": ".360",
-        "gb": "13.0"
+        "gb": "12.5"
       }
     ]
   },
