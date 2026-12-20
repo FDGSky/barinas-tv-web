@@ -3099,132 +3099,113 @@ h1, h2, h3, .hero-title, .sec-title, .sub-title, .bento-title, .btv-kpi-num, .mq
   font-variant-numeric: tabular-nums;
 }
 
-/* Commercial Pauta Formats (2x2 structured grid) */
+/* Tall Vertical 3-Column Commercial Plan Cards (Proton-style clean layout, zero numbering/tags) */
 .formats-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
 }
-.format-card {
+.plan-card {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 24px;
+  padding: 32px 24px 24px;
   border-radius: var(--r-lg);
   background: var(--bg-elev);
   border: 1px solid var(--glass-border);
   transition: background-color 80ms ease-out, border-color 80ms ease-out;
 }
-.format-card:hover {
+.plan-card:hover {
   background: var(--surface-hover);
   border-color: var(--glass-border-strong);
 }
-.format-card.is-featured {
-  border-color: rgba(229, 25, 37, 0.42);
+.plan-card.is-featured {
+  border-color: rgba(229, 25, 37, 0.58);
+  background: #14161D;
 }
-.format-top {
-  display: flex;
+.plan-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--glass-border);
+  color: var(--white);
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  justify-content: center;
   margin-bottom: 16px;
 }
-.format-num {
-  font-family: var(--font-display);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  color: var(--muted);
-  font-variant-numeric: tabular-nums;
+.plan-card.is-featured .plan-icon {
+  background: rgba(229, 25, 37, 0.14);
+  border-color: rgba(229, 25, 37, 0.36);
+  color: #FF7B83;
 }
-.format-tag {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #FF8A91;
-}
-.format-card h3 {
+.plan-card h3 {
   margin: 0 0 8px;
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 700;
   color: var(--white);
   line-height: 1.2;
 }
-.format-card p {
-  margin: 0 0 16px;
-  font-size: 14.5px;
-  line-height: 1.55;
+.plan-scope {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.plan-cta {
+  width: 100%;
+  min-height: 46px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+.plan-subnote {
+  margin: 0 0 24px;
+  text-align: center;
+  font-size: 12.5px;
   color: var(--muted);
 }
-.format-list {
-  margin: 0;
+.plan-lead {
+  margin: 0 0 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--glass-border);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1.4;
+}
+.plan-list {
+  margin: 0 0 24px;
   padding: 0;
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 12px;
+  flex: 1;
 }
-.format-list li {
-  position: relative;
-  padding-left: 16px;
-  font-size: 13.5px;
+.plan-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
   line-height: 1.45;
   color: var(--ink-soft);
 }
-.format-list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 8px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--red);
+.plan-check {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #4ADE80;
 }
-.format-cta {
-  width: 100%;
-  min-height: 44px;
-  justify-content: center;
-}
-
-/* 3-Step Pauta Workflow Strip */
-.steps-strip {
-  margin-top: 24px;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-.step-tile {
-  padding: 24px;
-  border-radius: var(--r-md);
-  background: var(--bg-elev);
-  border: 1px solid var(--glass-border);
-}
-.step-k {
-  display: block;
-  margin-bottom: 8px;
-  font-family: var(--font-display);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #FF8A91;
-  font-variant-numeric: tabular-nums;
-}
-.step-tile strong {
-  display: block;
-  margin-bottom: 8px;
-  font-family: var(--font-display);
-  font-size: 16px;
-  color: var(--white);
-}
-.step-tile p {
-  margin: 0;
-  font-size: 13.5px;
-  line-height: 1.5;
+.plan-foot {
+  margin: auto 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--glass-border);
+  font-size: 12.5px;
+  line-height: 1.45;
   color: var(--muted);
+  text-align: center;
 }
 
 /* Client Showcase Directory (#marcas) */
@@ -3340,11 +3321,12 @@ h1, h2, h3, .hero-title, .sec-title, .sub-title, .bento-title, .btv-kpi-num, .mq
 }
 
 @media (max-width: 960px) {
+  .formats-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
   .brands-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .steps-strip {
-    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 768px) {

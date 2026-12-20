@@ -123,7 +123,7 @@
     derechos: {
       title: "Derechos y Créditos",
       body: [
-        "Contenido audiovisual, presentaciones comerciales y entrevistas realizadas por José Antonio Meza (Antonio Barinas TV). Los logotipos y nombres comerciales pertenecen a cada negocio aliado."
+        "Contenido audiovisual y presentaciones comerciales realizadas por José Antonio Meza (Antonio Barinas TV). Los logotipos y nombres comerciales pertenecen a cada negocio aliado."
       ]
     }
   };
@@ -432,7 +432,7 @@
   function initBtvMicroMotion() {
     const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!reduceMotion && window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-      document.querySelectorAll(".glass-panel, .partner-card, .btv-kpi-card, .format-card").forEach(card => {
+      document.querySelectorAll(".glass-panel, .partner-card, .btv-kpi-card, .plan-card").forEach(card => {
         card.addEventListener("pointermove", e => {
           const rect = card.getBoundingClientRect();
           card.style.setProperty("--mx", `${(e.clientX - rect.left).toFixed(1)}px`);
