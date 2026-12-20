@@ -7,7 +7,7 @@
       const res = await fetch('./assets/data/aliados.json', { signal: AbortSignal.timeout(9000) });
       if (!res.ok) return;
       const data = await res.json();
-      items = (data.aliados || []).filter(a => a && a.activo === true && a.logo && a.enlace);
+      items = (data.aliados || []).filter(a => a && (a.marquee === true || (a.marquee === undefined && a.activo === true)) && a.logo && a.enlace);
     } catch (_) {
       return;
     }

@@ -90,8 +90,8 @@ a.mq-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; 
   .mq-item { scroll-snap-align: center; }
 }
 
-/* ---- Tema Barinas TV · Obsidian Glass (#08080A) ---- */
-.allies-marquee { padding: 64px 0 18px; }
+/* ---- Tema Antonio Barinas TV · Obsidian Studio (#090A0D) ---- */
+.allies-marquee { padding: 48px 0 16px; }
 .allies-marquee .mq-head {
   display: flex;
   flex-direction: column;
@@ -103,22 +103,22 @@ a.mq-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; 
 }
 .allies-marquee .mq-title {
   margin: 0;
-  font-size: clamp(24px, 3.2vw, 38px);
-  font-weight: 800;
+  font-size: clamp(20px, 2.4vw, 28px);
+  font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: #FFFFFF;
-  line-height: 1.15;
+  line-height: 1.18;
   text-align: center;
 }
 .allies-marquee .mq-rows {
-  background: rgba(255, 255, 255, 0.03);
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.025);
+  border-top: 1px solid rgba(255, 255, 255, 0.085);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.085);
 }
-.allies-marquee .marquee { color: #FFFFFF; padding-block: 22px; }
-.allies-marquee .mq-link { opacity: 0.78; padding-inline: 6px; }
-.allies-marquee .mq-logo { filter: grayscale(0.45) brightness(1.12); transition: filter 0.22s ease, transform 0.22s ease; max-height: 44px; width: auto; }
+.allies-marquee .marquee { color: #FFFFFF; padding-block: 24px; }
+.allies-marquee .mq-link { opacity: 0.78; padding-inline: 8px; }
+.allies-marquee .mq-logo { filter: grayscale(0.45) brightness(1.12); transition: filter 0.2s ease, transform 0.2s ease; max-height: 36px; max-width: 128px; width: auto; }
 .allies-marquee .mq-link:hover,
 .allies-marquee .mq-link:focus-visible { opacity: 1; }
 .allies-marquee .mq-link:hover .mq-logo,

@@ -1,5 +1,5 @@
 {
-  "_guia": "Solo los aliados con activo=true, logo y enlace se muestran en el cintillo. Los demás quedan en standby listos para activar.",
+  "_guia": "Antonio Barinas TV — Directorio de marcas y comercios aliados. marquee=true aparece en el cintillo superior; los comercios con avatar aparecen en el catálogo visual #marcas.",
   "aliados": [
     {
       "id": "acualba",
@@ -13,7 +13,10 @@
       "enlace": "https://www.instagram.com/acualbaoficial/",
       "instagram": "@acualbaoficial",
       "descripcion": "Agua potable y distribución comercial en Barinas.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/acualba.webp",
+      "grupo": "Bodegones y Alimentos"
     },
     {
       "id": "rt110",
@@ -27,7 +30,10 @@
       "enlace": "https://www.instagram.com/multiserviciosrt110/",
       "instagram": "@multiserviciosrt110",
       "descripcion": "Servicios automotrices integrales en Barinas.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/rt110.webp",
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "toro",
@@ -41,7 +47,10 @@
       "enlace": "https://www.instagram.com/motostorobarinas/",
       "instagram": "@motostorobarinas",
       "descripcion": "Concesionario oficial Motos Toro en Barinas.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/toro.webp",
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "padel",
@@ -55,7 +64,10 @@
       "enlace": "https://www.instagram.com/padelsportbarinas/",
       "instagram": "@padelsportbarinas",
       "descripcion": "Canchas y club deportivo de pádel en Barinas.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/padel.webp",
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "ifab",
@@ -69,7 +81,10 @@
       "enlace": "https://ifabbarinas.com/",
       "instagram": "@ifabbarinas",
       "descripcion": "Instituto de Formación Andrés Bello · Cursos de diseño, idiomas y oficios.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/ifab.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "tiquemax",
@@ -83,7 +98,10 @@
       "enlace": "https://www.tiquemax.com/",
       "instagram": "@tiquemax",
       "descripcion": "Entradas y boletería digital para conciertos y eventos.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/tiquemax.svg",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "cashea",
@@ -97,7 +115,10 @@
       "enlace": "https://www.cashea.app/",
       "instagram": "@somoscashea",
       "descripcion": "Compra hoy y paga en cuotas sin interés.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/cashea.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "maxsport",
@@ -111,7 +132,10 @@
       "enlace": "https://maxsportvzla.com/",
       "instagram": "@maxsport.barinas",
       "descripcion": "Zapatería y calzado deportivo en C.C. El Dorado y Centro de Barinas.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/maxsport.webp",
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "dino",
@@ -125,7 +149,10 @@
       "enlace": "https://fdgsky.github.io/dino-drivers-web/",
       "instagram": "@dinodriversapp",
       "descripcion": "App de traslados en carro y moto en Barinas y Maracay.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/dino.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "rappi",
@@ -139,7 +166,10 @@
       "enlace": "https://fdgsky.github.io/rappi-drivers-web/",
       "instagram": "@rappidrivers_ve",
       "descripcion": "Delivery, mandaditos y envíos en Barinas.",
-      "activo": true
+      "activo": true,
+      "marquee": true,
+      "avatar": "./assets/allies/rappi.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "creditotal",
@@ -152,7 +182,9 @@
       "instagram": "",
       "descripcion": "Plataforma de financiamiento en Venezuela.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "bancaamiga",
@@ -165,7 +197,9 @@
       "instagram": "",
       "descripcion": "Banco / servicios financieros en Venezuela.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "landes-credilandes",
@@ -178,7 +212,9 @@
       "instagram": "",
       "descripcion": "Crédito comercial para trabajadores en Venezuela.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "pizzeria-hermanos-mendoza",
@@ -191,7 +227,10 @@
       "instagram": "@hermanosmendoza.pizzeria",
       "descripcion": "Pizzería y pollo a la broaster en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_pizzeria_hermanos_mendoza.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "el-patio-bistro-barinas",
@@ -204,7 +243,10 @@
       "instagram": "@elpatiobistrobarinas",
       "descripcion": "Restaurante / hamburguesas, pepitos, shawarma en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_el_patio_bistro_barinas.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "carniceria-karnivora",
@@ -217,7 +259,10 @@
       "instagram": "@carniceriakarnivora",
       "descripcion": "Carnicería / distribuidora de carnes, pollo y cerdo en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_carniceria_karnivora.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "burger-park",
@@ -230,7 +275,10 @@
       "instagram": "@burgerparkbarinas",
       "descripcion": "Comida rápida / hamburguesas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_burger_park.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "flor-de-oro",
@@ -243,7 +291,10 @@
       "instagram": "@flordeoro.ve",
       "descripcion": "Floristería, papelería y globos en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_flor_de_oro.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "m3-motors",
@@ -256,7 +307,10 @@
       "instagram": "@m3motors.ve",
       "descripcion": "Repuestos y taller de motos en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_m3_motors.webp",
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "la-cinquena-hamburguesas",
@@ -269,7 +323,9 @@
       "instagram": "",
       "descripcion": "Comida rápida / hamburguesas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "pan-colombia",
@@ -282,7 +338,9 @@
       "instagram": "",
       "descripcion": "Panadería / abasto en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "todo-en-abby",
@@ -291,11 +349,14 @@
       "categoria": "Panadería y Víveres",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@todoenabby",
+      "instagram": "@todoenabby",
       "descripcion": "Víveres / abasto / alimentos en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_todo_en_abby.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "mostri-food",
@@ -308,7 +369,9 @@
       "instagram": "",
       "descripcion": "Comida rápida / empanadas operadas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "rico-pollo",
@@ -321,7 +384,9 @@
       "instagram": "@ricopollovzla",
       "descripcion": "Avícola / pollos y comida (Barinas y Socopó) en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "restobar-el-barco",
@@ -334,7 +399,9 @@
       "instagram": "@elbarcorest_24",
       "descripcion": "Restobar, comida y entretenimiento (piscina/cuatrimotos) en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "kamilo-s-grill-barinas",
@@ -347,7 +414,9 @@
       "instagram": "@kamilosgrillbarinas",
       "descripcion": "Comida rápida y parrilla en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "chinaven",
@@ -360,7 +429,9 @@
       "instagram": "@chinaven3",
       "descripcion": "Comida china en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "paq-pocho-locos-por-el-asado",
@@ -373,7 +444,10 @@
       "instagram": "@paquepocho19",
       "descripcion": "Pollo asado / asador en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_paq_pocho_locos_por_el_asado.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "genesis-grill",
@@ -386,7 +460,9 @@
       "instagram": "",
       "descripcion": "Restaurante / parrilla en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "brio-chef",
@@ -399,7 +475,9 @@
       "instagram": "@briochef74",
       "descripcion": "Restaurante (Calle Ancha de La Cinqueña) en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "la-esquina-criolla",
@@ -412,7 +490,9 @@
       "instagram": "",
       "descripcion": "Comida criolla y arroz chino en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "rest-casa-green",
@@ -422,10 +502,12 @@
       "ciudad": "Barinas",
       "logo": "",
       "enlace": "https://www.tiktok.com/@Rest.",
-      "instagram": "@Rest.",
+      "instagram": "",
       "descripcion": "Restaurante en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "albizu-burger",
@@ -435,10 +517,13 @@
       "ciudad": "Barinas",
       "logo": "",
       "enlace": "https://www.tiktok.com/@ALBIZU",
-      "instagram": "@ALBIZU",
+      "instagram": "",
       "descripcion": "Hamburguesas y pizzas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_albizu_burger.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "avocados-sushi",
@@ -451,7 +536,9 @@
       "instagram": "",
       "descripcion": "Sushi en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "tierra-dorada",
@@ -464,7 +551,9 @@
       "instagram": "",
       "descripcion": "Comida mexicana en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "el-golfito-punto-gourmet",
@@ -477,7 +566,9 @@
       "instagram": "",
       "descripcion": "Complejo gastronómico / restaurante en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "imprudente",
@@ -490,7 +581,9 @@
       "instagram": "",
       "descripcion": "Perros calientes en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "papa-upa",
@@ -500,10 +593,12 @@
       "ciudad": "Barinas",
       "logo": "",
       "enlace": "https://www.tiktok.com/@PAPAUPA",
-      "instagram": "@PAPAUPA",
+      "instagram": "",
       "descripcion": "Patacones en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "king-pastel",
@@ -516,7 +611,9 @@
       "instagram": "",
       "descripcion": "Pasteles / comida rápida en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "el-tio-coctel-de-mariscos",
@@ -529,7 +626,9 @@
       "instagram": "",
       "descripcion": "Mariscos / comida rápida en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "chacao-restaurant",
@@ -538,11 +637,14 @@
       "categoria": "Comida y Pizzerías",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@chacao.restaurant",
+      "instagram": "@chacao.restaurant",
       "descripcion": "Pizzas, parrillas y menú ejecutivo en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_chacao_restaurant.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "relampago-burger",
@@ -552,10 +654,12 @@
       "ciudad": "Barinas",
       "logo": "",
       "enlace": "https://www.tiktok.com/@Relampagoburger",
-      "instagram": "@Relampagoburger",
+      "instagram": "",
       "descripcion": "Perros calientes y hamburguesas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "la-cascada",
@@ -568,7 +672,9 @@
       "instagram": "",
       "descripcion": "Pizzería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "los-gorditos",
@@ -578,10 +684,12 @@
       "ciudad": "Barinas",
       "logo": "",
       "enlace": "https://www.tiktok.com/@Los",
-      "instagram": "@Los",
+      "instagram": "",
       "descripcion": "Ceviche / restaurante en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "la-curva-criolla",
@@ -594,7 +702,9 @@
       "instagram": "",
       "descripcion": "Comida y postres en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "el-fogon-de-luciano",
@@ -603,11 +713,14 @@
       "categoria": "Comida y Pizzerías",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@elfogondeluciano",
+      "instagram": "@elfogondeluciano",
       "descripcion": "Sopas, carne y cochino al barril en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_el_fogon_de_luciano.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "super-doggies",
@@ -620,7 +733,9 @@
       "instagram": "",
       "descripcion": "Comida rápida en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "barril-grill",
@@ -629,11 +744,14 @@
       "categoria": "Comida y Pizzerías",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@barrilgrillbarinas",
+      "instagram": "@barrilgrillbarinas",
       "descripcion": "Cerdo al barril en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_barril_grill.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "pizzas-express-barinas",
@@ -643,10 +761,12 @@
       "ciudad": "Barinas",
       "logo": "",
       "enlace": "https://www.tiktok.com/@Pizzas",
-      "instagram": "@Pizzas",
+      "instagram": "",
       "descripcion": "Pizzería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "avila-food",
@@ -659,7 +779,9 @@
       "instagram": "",
       "descripcion": "Restaurante / comida (Don Samuel) en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "hermanos-colmenarez",
@@ -672,7 +794,9 @@
       "instagram": "",
       "descripcion": "Restaurante en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "maracumango",
@@ -681,11 +805,14 @@
       "categoria": "Comida y Pizzerías",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@maracumango_barinas",
+      "instagram": "@maracumango_barinas",
       "descripcion": "Bebidas y desgranado en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_maracumango.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "parrillera-el-toro-gordito",
@@ -698,7 +825,9 @@
       "instagram": "",
       "descripcion": "Parrillera en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "los-perros-de-sandrita",
@@ -711,7 +840,9 @@
       "instagram": "",
       "descripcion": "Perros calientes en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "bravo-cafeteria",
@@ -724,7 +855,9 @@
       "instagram": "",
       "descripcion": "Cafetería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "panaderia-los-gochos",
@@ -733,11 +866,14 @@
       "categoria": "Panadería y Víveres",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@panaderialosgochos",
+      "instagram": "@panaderialosgochos",
       "descripcion": "Panadería y cafetería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_panaderia_los_gochos.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "trigo-dorado",
@@ -750,7 +886,9 @@
       "instagram": "",
       "descripcion": "Panadería y cafetería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "panaderos-express",
@@ -763,7 +901,10 @@
       "instagram": "@Panaderosexpress",
       "descripcion": "Panadería, pastelería y donas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_panaderos_express.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "yommy-heladeria",
@@ -776,7 +917,10 @@
       "instagram": "@yommyheladeria",
       "descripcion": "Heladería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_yommy_heladeria.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "mantk2",
@@ -789,7 +933,9 @@
       "instagram": "",
       "descripcion": "Heladería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "mr-churro",
@@ -799,10 +945,12 @@
       "ciudad": "Barinas",
       "logo": "",
       "enlace": "https://www.tiktok.com/@Mr.Churro",
-      "instagram": "@Mr.Churro",
+      "instagram": "",
       "descripcion": "Churrería / postres en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "monkey-churros",
@@ -815,7 +963,9 @@
       "instagram": "@monkey.churros",
       "descripcion": "Churrería / postres en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "chio-s-cookies",
@@ -824,11 +974,14 @@
       "categoria": "Postres y Heladerías",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@chios.cookies",
+      "instagram": "@chios.cookies",
       "descripcion": "Repostería / galletas rellenas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_chio_s_cookies.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "donushots-barinas",
@@ -837,11 +990,14 @@
       "categoria": "Postres y Heladerías",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@donushots",
+      "instagram": "@donushots",
       "descripcion": "Donas artesanales en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_donushots_barinas.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "alimentos-los-llanos",
@@ -854,7 +1010,10 @@
       "instagram": "@alimentoslosllanos",
       "descripcion": "Productora / distribuidora de alimentos y proteínas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_alimentos_los_llanos.webp",
+      "grupo": "Bodegones y Alimentos"
     },
     {
       "id": "bodegon-la-dinastia",
@@ -867,7 +1026,10 @@
       "instagram": "@bodegonladinastia",
       "descripcion": "Bodegón, víveres y carnicería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_bodegon_la_dinastia.webp",
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "distribuidora-kc-grupo-kc",
@@ -880,7 +1042,10 @@
       "instagram": "@kcgrupo",
       "descripcion": "Mayorista / distribuidora en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_distribuidora_kc_grupo_kc.webp",
+      "grupo": "Bodegones y Alimentos"
     },
     {
       "id": "trago-express",
@@ -893,7 +1058,9 @@
       "instagram": "",
       "descripcion": "Licorería / punto gastronómico en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Bodegones y Alimentos"
     },
     {
       "id": "papas-del-campo",
@@ -906,7 +1073,10 @@
       "instagram": "@papasdelcampo.ve",
       "descripcion": "Papas pre-fritas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_papas_del_campo.webp",
+      "grupo": "Bodegones y Alimentos"
     },
     {
       "id": "distribuidora-maxiembutidos-c-a",
@@ -919,7 +1089,9 @@
       "instagram": "@distribuidoramaxiembutidosc.a",
       "descripcion": "Distribuidora de embutidos en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Bodegones y Alimentos"
     },
     {
       "id": "donde-cristian",
@@ -932,7 +1104,9 @@
       "instagram": "",
       "descripcion": "Abasto y pollos en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Restaurantes y Café"
     },
     {
       "id": "distribuidora-mozuki",
@@ -945,7 +1119,9 @@
       "instagram": "",
       "descripcion": "Distribuidora comercial en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Bodegones y Alimentos"
     },
     {
       "id": "abelardo-roa-tocineta",
@@ -958,7 +1134,9 @@
       "instagram": "",
       "descripcion": "Charcutería al mayor y detal en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Bodegones y Alimentos"
     },
     {
       "id": "aguila-real",
@@ -971,7 +1149,9 @@
       "instagram": "",
       "descripcion": "Frigorífico / supermercado en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Bodegones y Alimentos"
     },
     {
       "id": "mercantil-mariana",
@@ -984,7 +1164,9 @@
       "instagram": "",
       "descripcion": "Comercio / mercantil en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "shayer-motor-shayer-motors",
@@ -997,7 +1179,9 @@
       "instagram": "",
       "descripcion": "Venta de motos, cascos, cauchera y mecánica en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "servimotos-yunio",
@@ -1010,7 +1194,9 @@
       "instagram": "",
       "descripcion": "Venta de motos en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "la-vizcaina",
@@ -1023,7 +1209,9 @@
       "instagram": "",
       "descripcion": "Comercio / comunidad motera en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "sinotruk",
@@ -1036,7 +1224,9 @@
       "instagram": "",
       "descripcion": "Camiones / transporte pesado en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "ferreagro-el-maracucho",
@@ -1049,7 +1239,9 @@
       "instagram": "@ferreagroelmaracucho.ca",
       "descripcion": "Ferretería y agropecuaria en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "ferreagro-delgadillo",
@@ -1062,7 +1254,9 @@
       "instagram": "",
       "descripcion": "Ferreagro / ferretería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "ferreadcesa",
@@ -1071,11 +1265,14 @@
       "categoria": "Motos, Auto y Ferretería",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@ferreadcesa",
+      "instagram": "@ferreadcesa",
       "descripcion": "Ferretería y materiales de construcción en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_ferreadcesa.webp",
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "pinturas-jam",
@@ -1084,11 +1281,14 @@
       "categoria": "Motos, Auto y Ferretería",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@pinturasjambarinas",
+      "instagram": "@pinturasjambarinas",
       "descripcion": "Pinturas / ferretería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_pinturas_jam.webp",
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "ortec-house-antonio-meza-ortec",
@@ -1101,7 +1301,10 @@
       "instagram": "@ortec_house.ve",
       "descripcion": "Bienes raíces / construcción en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_ortec_house_antonio_meza_ortec.webp",
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "mundo-elec",
@@ -1110,11 +1313,14 @@
       "categoria": "Tecnología y Hogar",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@mundoelec.ve",
+      "instagram": "@mundoelec.ve",
       "descripcion": "Electrodomésticos en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_mundo_elec.webp",
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "candal-tech",
@@ -1127,7 +1333,10 @@
       "instagram": "@candaltech.ve",
       "descripcion": "Celulares y financiamiento en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_candal_tech.webp",
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "cloud-store",
@@ -1140,20 +1349,25 @@
       "instagram": "",
       "descripcion": "Electrónica / tecnología (mini UPS) en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "driftzero",
-      "nombre": "DRIFTZERO \\",
+      "nombre": "DRIFTZERO Studio",
       "rubro": "`@DRIFTZERO \\",
       "categoria": "Servicios y Otros",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@driftzerostudio",
+      "instagram": "@driftzerostudio",
       "descripcion": "`@DRIFTZERO \\ en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_driftzero.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "zafiro",
@@ -1163,10 +1377,12 @@
       "ciudad": "Barinas",
       "logo": "",
       "enlace": "https://www.tiktok.com/@Zafiro",
-      "instagram": "@Zafiro",
+      "instagram": "",
       "descripcion": "Ropa, perfumes y cosméticos en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "tikitaka",
@@ -1179,7 +1395,9 @@
       "instagram": "",
       "descripcion": "Tienda deportiva / franelas en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "imperium",
@@ -1188,11 +1406,14 @@
       "categoria": "Moda, Belleza y Deporte",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@imperium.barinas",
+      "instagram": "@imperium.barinas",
       "descripcion": "Tienda de ropa en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_imperium.webp",
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "tienda-de-lentes-y-gorras-mano-tengo-fe",
@@ -1205,7 +1426,9 @@
       "instagram": "",
       "descripcion": "Lentes de sol, gorras y accesorios (Centro) en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "ruanos",
@@ -1214,11 +1437,14 @@
       "categoria": "Moda, Belleza y Deporte",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@ruanos.barberia",
+      "instagram": "@ruanos.barberia",
       "descripcion": "Barbería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_ruanos.webp",
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "ok-barber",
@@ -1231,7 +1457,9 @@
       "instagram": "",
       "descripcion": "Barbería en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "titan-fitness-gym",
@@ -1244,7 +1472,9 @@
       "instagram": "@titan.fitnessgym",
       "descripcion": "Gimnasio en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "avila-gym",
@@ -1257,7 +1487,10 @@
       "instagram": "@Avilagym.ve",
       "descripcion": "Gimnasio en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_avila_gym.webp",
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "academia-kelly-cardenas",
@@ -1270,7 +1503,9 @@
       "instagram": "",
       "descripcion": "Academia de baloncesto en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "el-poblado",
@@ -1283,7 +1518,10 @@
       "instagram": "@elpoblado.ve",
       "descripcion": "Club nocturno / eventos (C.C. Catador) en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_el_poblado.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "new-reality",
@@ -1292,11 +1530,14 @@
       "categoria": "Tecnología y Hogar",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@newrealitybarinas",
+      "instagram": "@newrealitybarinas",
       "descripcion": "Simulador de realidad virtual en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_new_reality.webp",
+      "grupo": "Moda, Deporte y Tech"
     },
     {
       "id": "hotel-kactus-c-a",
@@ -1305,11 +1546,14 @@
       "categoria": "Servicios y Otros",
       "ciudad": "Barinas",
       "logo": "",
-      "enlace": "",
-      "instagram": "",
+      "enlace": "https://www.tiktok.com/@hotelkactus1",
+      "instagram": "@hotelkactus1",
       "descripcion": "Hotel / hospedaje en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_hotel_kactus_c_a.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "veterinaria-ana-martinez",
@@ -1322,7 +1566,9 @@
       "instagram": "",
       "descripcion": "Veterinaria / salud animal en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "retratos-venezuela",
@@ -1335,7 +1581,9 @@
       "instagram": "@retratosvzlaa",
       "descripcion": "Arte / retratos personalizados en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "gerson-devia",
@@ -1348,7 +1596,9 @@
       "instagram": "",
       "descripcion": "Electricista e instalador de aires en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Motos y Ferretería"
     },
     {
       "id": "c-c-los-corrales",
@@ -1361,7 +1611,10 @@
       "instagram": "@cc.loscorrales",
       "descripcion": "Centro comercial en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_c_c_los_corrales.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "jelions",
@@ -1374,7 +1627,9 @@
       "instagram": "",
       "descripcion": "Producto / marca comercial en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "radio-popular-94-7-fm",
@@ -1387,7 +1642,9 @@
       "instagram": "",
       "descripcion": "Medio / portal regional en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "noticias-varyna",
@@ -1400,7 +1657,9 @@
       "instagram": "@noticias_varyna",
       "descripcion": "Medio / portal regional en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "epa-barinas",
@@ -1413,7 +1672,10 @@
       "instagram": "@epabarinas",
       "descripcion": "Medio / portal regional en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_epa_barinas.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "barinas-tendencias",
@@ -1426,7 +1688,10 @@
       "instagram": "@barinas.tendencias",
       "descripcion": "Medio / portal regional en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_barinas_tendencias.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "el-chiguirito-ve",
@@ -1439,7 +1704,10 @@
       "instagram": "@elchiguiritove",
       "descripcion": "Medio / portal regional en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_el_chiguirito_ve.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "soy-barinas",
@@ -1452,7 +1720,10 @@
       "instagram": "@soybarinass",
       "descripcion": "Medio / portal regional en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_soy_barinas.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "lo-vendes-facil",
@@ -1465,11 +1736,13 @@
       "instagram": "@lovendesfacilbarinas",
       "descripcion": "Medio / portal regional en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "c-c-cima",
-      "nombre": "** C.C. Cima",
+      "nombre": "C.C. Cima",
       "rubro": "Centro comercial",
       "categoria": "Centros Comerciales",
       "ciudad": "Barinas",
@@ -1478,7 +1751,10 @@
       "instagram": "@cccimabarinas",
       "descripcion": "Centro comercial en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_c_c_cima.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "c-c-el-dorado",
@@ -1491,7 +1767,10 @@
       "instagram": "@ccdoradobarinas",
       "descripcion": "Centro comercial en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "avatar": "./assets/allies/ig_c_c_el_dorado.webp",
+      "grupo": "Servicios y Eventos"
     },
     {
       "id": "c-c-catador",
@@ -1504,7 +1783,9 @@
       "instagram": "",
       "descripcion": "Centro comercial en Barinas.",
       "activo": false,
-      "estado": "standby"
+      "estado": "standby",
+      "marquee": false,
+      "grupo": "Servicios y Eventos"
     }
   ]
 }

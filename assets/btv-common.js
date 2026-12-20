@@ -1,11 +1,13 @@
-/* Barinas TV — Shared Interactive Behavior (Header Clock, Accessible Drawer, Legal Modals, Ad Form) */
+/* Antonio Barinas TV — Shared Interactive Behavior (VET Clock, Accessible Drawer, Legal Modals, Pauta Form, Cookies) */
 (function () {
-  // Configura aquí el correo oficial de Barinas TV para recibir notificaciones automáticas
-  // de consultas publicitarias sin servidor (vía FormSubmit.co).
+  // Configura aquí el WhatsApp o correo comercial de José Antonio Meza ("Antonio Barinas TV")
+  // Ejemplo WhatsApp: "584140000000" (solo dígitos con código de país). Si está vacío, prepara y copia el mensaje para @antoniomezabarinastv.
   window.BTV_NOTIFY_EMAIL = window.BTV_NOTIFY_EMAIL || "";
   window.BTV_WHATSAPP = window.BTV_WHATSAPP || "";
+  const ANTONIO_IG_HANDLE = "@antoniomezabarinastv";
+  const ANTONIO_IG_URL = "https://www.instagram.com/antoniomezabarinastv/";
 
-  // Live VET Clock (Venezuela — 24h format matching 19:15 VET capsule + smartphone status bar)
+  // Live VET Clock (Venezuela — 24h format matching navbar capsule + smartphone status bar)
   function tickClock() {
     const els = document.querySelectorAll("[data-vet-clock]");
     const hmEls = document.querySelectorAll("[data-vet-hm]");
@@ -29,7 +31,7 @@
 
   const hdr = document.getElementById("btv-header");
   if (hdr) {
-    const onScroll = () => hdr.classList.toggle("scrolled", window.scrollY > 24);
+    const onScroll = () => hdr.classList.toggle("scrolled", window.scrollY > 16);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   }
@@ -89,39 +91,39 @@
     });
   }
 
-  // Shared Legal Modal (identical on index.html, historia.html, anunciate.html)
+  // Shared Legal Modal (Antonio Barinas TV)
   const LEGAL = {
     privacidad: {
       title: "Política de Privacidad",
       body: [
-        "Barinas TV (Tu Televisora Regional) utiliza los datos enviados en el formulario comercial exclusivamente para responder cotizaciones publicitarias y coordinar pautas.",
-        "Este portal estático no comercializa datos personales con terceros."
+        "Antonio Barinas TV (José Antonio Meza · @antoniomezabarinastv) utiliza los datos ingresados en el formulario de cotización exclusivamente para preparar tu propuesta de pauta comercial y coordinar grabaciones o menciones.",
+        "Este portal estático no almacena bases de datos de clientes ni comparte información personal con terceros."
       ]
     },
     terminos: {
-      title: "Términos de Uso",
+      title: "Términos de Uso y Pautas",
       body: [
-        "El acceso a la señal regional y a los episodios publicados de Barinas TV es público y gratuito.",
-        "Las marcas, programas y logotipos pertenecen a Barinas TV y a sus respectivos titulares."
+        "Las cotizaciones generadas en este portal son referenciales y quedan sujetas a disponibilidad de agenda en Barinas y confirmación directa por el canal oficial @antoniomezabarinastv.",
+        "Los videos, marcas comerciales y logotipos mostrados en el portafolio pertenecen a sus respectivos comercios y titulares."
       ]
     },
     cookies: {
       title: "Política de Cookies",
       body: [
-        "Barinas TV utiliza cookies propias funcionales y de preferencias (btv_cookie_consent, btv_pref_league, btv_pref_day y btv_pref_parrilla) para recordar tu liga deportiva activa, el estado minimizado/expandido de la parrilla y tus ajustes de navegación.",
-        "Puedes elegir entre aceptar cookies de preferencias o mantener únicamente las esenciales. Los reproductores externos (YouTube y TikTok) solo se cargan bajo demanda cuando pulsas reproducir."
+        "Antonio Barinas TV utiliza únicamente una cookie propia funcional (btv_cookie_consent) para recordar tu elección sobre el aviso de cookies y preferencias locales de navegación.",
+        "Los reproductores externos de TikTok solo se cargan bajo demanda cuando pulsas reproducir o cambias al Muro Oficial."
       ]
     },
     eliminacion: {
       title: "Eliminación de Datos",
       body: [
-        "Para solicitar la eliminación de una consulta comercial enviada, escribe al correo oficial o por mensaje directo a @barinastvoficial en Instagram indicando el nombre de tu empresa y teléfono."
+        "Si deseas retirar una marca del portafolio o eliminar una consulta enviada, escribe por mensaje directo a @antoniomezabarinastv en Instagram indicando el nombre de tu comercio."
       ]
     },
     derechos: {
-      title: "Derechos y Créditos del Contenido",
+      title: "Derechos y Créditos",
       body: [
-        "Las emisiones, programas y logotipos de Barinas TV pertenecen a la televisora y sus productores asociados. Los logotipos de comercios aliados pertenecen a sus respectivos propietarios."
+        "Contenido audiovisual, presentaciones comerciales y entrevistas realizadas por José Antonio Meza (Antonio Barinas TV). Los logotipos y nombres comerciales pertenecen a cada negocio aliado."
       ]
     }
   };
@@ -174,14 +176,36 @@
 
   // Reserve bold width on tabs so selecting an active pill causes 0px layout shift
   function initZeroShiftTabs(root) {
-    (root || document).querySelectorAll(".filter-pill, .day-tab, .tt-mode-tab, .nat-subpill").forEach(el => {
+    (root || document).querySelectorAll(".filter-pill, .tt-mode-tab").forEach(el => {
       if (!el.dataset.text) el.dataset.text = (el.textContent || "").trim();
     });
   }
   initZeroShiftTabs(document);
   window.btvInitZeroShiftTabs = initZeroShiftTabs;
 
-  // Shared Commercial Form (works identically on index.html AND anunciate.html)
+  // Format card -> preselect exact option in commercial form and scroll smoothly
+  document.querySelectorAll("[data-select-format]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const targetFormat = btn.dataset.selectFormat || "";
+      const selectEl = document.getElementById("ad-format");
+      const targetSec = document.getElementById("cotizar") || document.getElementById("anunciate");
+      if (selectEl && targetFormat) {
+        const match = Array.from(selectEl.options).find(opt => opt.value === targetFormat);
+        if (match) {
+          selectEl.value = targetFormat;
+          selectEl.classList.add("is-picked");
+          setTimeout(() => selectEl.classList.remove("is-picked"), 1600);
+        }
+      }
+      if (targetSec) {
+        targetSec.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      const nameInput = document.getElementById("ad-name");
+      if (nameInput) setTimeout(() => nameInput.focus({ preventScroll: true }), 420);
+    });
+  });
+
+  // Shared Commercial Pauta Form (works identically on index.html AND anunciate.html)
   function escapeHtml(str) {
     return str.replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
   }
@@ -192,15 +216,15 @@
   if (adForm) {
     const submitBtn = adForm.querySelector('button[type="submit"]');
     const modeHint = document.getElementById("ad-mode-hint");
-    if (window.BTV_NOTIFY_EMAIL) {
-      if (submitBtn) submitBtn.textContent = "Enviar consulta al correo oficial →";
-      if (modeHint) modeHint.textContent = "Tu consulta llegará directamente como notificación al correo oficial de ventas de Barinas TV.";
-    } else if (window.BTV_WHATSAPP) {
-      if (submitBtn) submitBtn.textContent = "Enviar consulta por WhatsApp →";
-      if (modeHint) modeHint.textContent = "Abre WhatsApp con tu solicitud lista para el equipo de pauta comercial.";
+    if (window.BTV_WHATSAPP) {
+      if (submitBtn) submitBtn.textContent = "Enviar cotización por WhatsApp →";
+      if (modeHint) modeHint.textContent = "Abre WhatsApp con tu solicitud lista para coordinar directamente con Antonio Barinas TV.";
+    } else if (window.BTV_NOTIFY_EMAIL) {
+      if (submitBtn) submitBtn.textContent = "Enviar cotización al correo comercial →";
+      if (modeHint) modeHint.textContent = "Tu solicitud llegará directamente al correo de pautas de Antonio Barinas TV.";
     } else {
-      if (submitBtn) submitBtn.textContent = "Preparar consulta para @barinastvoficial →";
-      if (modeHint) modeHint.textContent = "Genera y copia tu solicitud estructurada lista para enviar al Instagram oficial @barinastvoficial.";
+      if (submitBtn) submitBtn.textContent = `Preparar cotización para ${ANTONIO_IG_HANDLE} →`;
+      if (modeHint) modeHint.textContent = `Genera y copia tu solicitud lista para enviarla por mensaje directo a ${ANTONIO_IG_HANDLE} en Instagram.`;
     }
 
     function ensureFieldErr(el) {
@@ -246,6 +270,7 @@
       const st = document.getElementById("btv-ad-status");
       const nameEl = document.getElementById("ad-name");
       const phoneEl = document.getElementById("ad-phone");
+      const zoneEl = document.getElementById("ad-zone");
       const formatEl = document.getElementById("ad-format");
       const msgEl = document.getElementById("ad-msg");
       const consentEl = document.getElementById("ad-consent");
@@ -256,13 +281,14 @@
 
       const name = nameEl.value.trim();
       const phone = phoneEl.value.trim();
+      const zone = zoneEl ? zoneEl.value.trim() : "";
       const format = formatEl.value;
       const msg = msgEl.value.trim();
       const phoneDigits = phone.replace(/\D/g, "");
 
       let firstInvalid = null;
       if (!name) {
-        setFieldError(nameEl, "Escribe el nombre de tu empresa, marca o negocio.");
+        setFieldError(nameEl, "Escribe el nombre de tu negocio, marca o emprendimiento.");
         firstInvalid = firstInvalid || nameEl;
       }
       if (!phone || phoneDigits.length < 7) {
@@ -270,11 +296,11 @@
         firstInvalid = firstInvalid || phoneEl;
       }
       if (!msg || msg.length < 8) {
-        setFieldError(msgEl, "Cuéntanos brevemente qué producto, evento o servicio quieres pautar.");
+        setFieldError(msgEl, "Cuéntanos brevemente qué producto, promoción o evento deseas pautar.");
         firstInvalid = firstInvalid || msgEl;
       }
       if (!consentEl.checked) {
-        setFieldError(consentEl, "Marca la casilla para autorizar la gestión de esta consulta.");
+        setFieldError(consentEl, "Marca la casilla para autorizar la gestión de esta cotización.");
         firstInvalid = firstInvalid || consentEl;
       }
 
@@ -285,54 +311,56 @@
         return;
       }
 
-      const summary = `Hola Barinas TV, solicito información de pauta comercial:\n• Empresa/Marca: ${name}\n• Teléfono/WhatsApp: ${phone}\n• Formato de interés: ${format}\n• Objetivo: ${msg}`;
+      const zoneLine = zone ? `\n• Zona en Barinas: ${zone}` : "";
+      const summary = `Hola Antonio Barinas TV, quiero cotizar una pauta comercial:\n• Negocio/Marca: ${name}\n• Teléfono/WhatsApp: ${phone}${zoneLine}\n• Formato de interés: ${format}\n• Objetivo: ${msg}`;
+
+      if (window.BTV_WHATSAPP) {
+        window.open(`https://wa.me/${window.BTV_WHATSAPP}?text=${encodeURIComponent(summary)}`, "_blank", "noopener,noreferrer");
+        st.className = "form-status ok";
+        st.innerHTML = `<div class="btv-success-head">${SUCCESS_TICK_SVG}<strong>Abriendo WhatsApp con tu cotización lista para Antonio.</strong></div>`;
+        return;
+      }
 
       if (window.BTV_NOTIFY_EMAIL) {
-        if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = "Enviando consulta…"; }
+        if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = "Enviando cotización…"; }
         st.className = "form-status ok";
-        st.textContent = "Enviando notificación al correo oficial de Barinas TV…";
+        st.textContent = "Enviando solicitud al correo comercial de Antonio Barinas TV…";
         try {
           const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(window.BTV_NOTIFY_EMAIL)}`, {
             method: "POST",
             headers: { "Content-Type": "application/json", "Accept": "application/json" },
             body: JSON.stringify({
-              _subject: `Nueva consulta publicitaria Barinas TV — ${name}`,
+              _subject: `Nueva cotización de pauta — Antonio Barinas TV (${name})`,
               _template: "table",
               _captcha: "false",
-              Empresa: name,
+              Negocio: name,
               Telefono_WhatsApp: phone,
+              Zona: zone || "Barinas",
               Formato: format,
               Objetivo: msg
             })
           });
           if (!res.ok) throw new Error("HTTP " + res.status);
           st.className = "form-status ok";
-          st.innerHTML = `<div class="btv-success-head">${SUCCESS_TICK_SVG}<strong>¡Consulta enviada al correo oficial!</strong></div>Recibimos tu solicitud de pauta para <em>${escapeHtml(name)}</em> y te responderemos pronto.`;
+          st.innerHTML = `<div class="btv-success-head">${SUCCESS_TICK_SVG}<strong>¡Cotización enviada!</strong></div>Recibimos la solicitud de pauta para <em>${escapeHtml(name)}</em>.`;
           adForm.reset();
         } catch (_) {
           st.className = "form-status ok";
           st.innerHTML = `<strong>No se pudo conectar en este momento. Aquí tienes tu mensaje listo para enviar:</strong><div class="ad-summary-pre">${escapeHtml(summary)}</div>`;
         } finally {
-          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "Enviar consulta al correo oficial →"; }
+          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "Enviar cotización al correo comercial →"; }
         }
-        return;
-      }
-
-      if (window.BTV_WHATSAPP) {
-        window.open(`https://wa.me/${window.BTV_WHATSAPP}?text=${encodeURIComponent(summary)}`, "_blank", "noopener,noreferrer");
-        st.className = "form-status ok";
-        st.innerHTML = `<div class="btv-success-head">${SUCCESS_TICK_SVG}<strong>Abriendo WhatsApp con tu consulta comercial lista para enviar.</strong></div>`;
         return;
       }
 
       if (navigator.clipboard) navigator.clipboard.writeText(summary).catch(() => {});
       st.className = "form-status ok";
       st.innerHTML = `
-        <div class="btv-success-head">${SUCCESS_TICK_SVG}<strong>Resumen listo y copiado al portapapeles</strong></div>
+        <div class="btv-success-head">${SUCCESS_TICK_SVG}<strong>Cotización lista y copiada al portapapeles</strong></div>
         <div class="ad-summary-pre">${escapeHtml(summary)}</div>
         <div class="ad-summary-actions">
-          <button type="button" id="copy-ad-again" class="btn btn-glass" style="min-height:38px;padding:0 16px;font-size:13px">Copiar de nuevo</button>
-          <a href="https://www.instagram.com/barinastvoficial/" target="_blank" rel="noopener noreferrer" class="btn btn-red" style="min-height:38px;padding:0 16px;font-size:13px">Abrir @barinastvoficial ↗</a>
+          <button type="button" id="copy-ad-again" class="btn btn-glass" style="min-height:44px;padding:0 16px;font-size:13px">Copiar de nuevo</button>
+          <a href="${ANTONIO_IG_URL}" target="_blank" rel="noopener noreferrer" class="btn btn-red" style="min-height:44px;padding:0 16px;font-size:13px">Abrir ${ANTONIO_IG_HANDLE} ↗</a>
         </div>
       `;
       const copyBtn = document.getElementById("copy-ad-again");
@@ -346,10 +374,9 @@
     });
   }
 
-  // Expose trap helper for index video modal
   window.btvTrapTab = trapTabKey;
 
-  // ===== FIRST-PARTY FUNCTIONAL & PREFERENCE COOKIES =====
+  // ===== FIRST-PARTY FUNCTIONAL COOKIES =====
   function setCookie(name, value, days) {
     const maxAge = (days || 180) * 86400;
     document.cookie = `${encodeURIComponent(name)}=${encodeURIComponent(value)}; Max-Age=${maxAge}; Path=/; SameSite=Lax`;
@@ -376,9 +403,9 @@
     bar.setAttribute("aria-label", "Preferencias de cookies");
     bar.innerHTML = `
       <strong>Cookies de preferencias</strong>
-      <p>Usamos cookies propias para recordar tu liga deportiva, el estado de la parrilla y tus preferencias en Barinas TV.</p>
+      <p>Usamos cookies propias mínimas para recordar tus ajustes en Antonio Barinas TV.</p>
       <div class="btv-cookie-actions">
-        <button type="button" class="btv-cookie-accept" data-ck="all">Aceptar cookies</button>
+        <button type="button" class="btv-cookie-accept" data-ck="all">Aceptar</button>
         <button type="button" class="btv-cookie-ess" data-ck="essential">Solo esenciales</button>
         <button type="button" class="btv-cookie-policy" data-legal="cookies">Política</button>
       </div>
@@ -401,11 +428,11 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initCookieBanner);
   else initCookieBanner();
 
-  // ===== LIQUID GLASS SPECULAR TRACKING & ROLLING KPI COUNTERS =====
+  // ===== SPECULAR POINTER TRACKING =====
   function initBtvMicroMotion() {
     const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!reduceMotion && window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-      document.querySelectorAll(".glass-panel, .partner-card, .btv-kpi-card").forEach(card => {
+      document.querySelectorAll(".glass-panel, .partner-card, .btv-kpi-card, .format-card").forEach(card => {
         card.addEventListener("pointermove", e => {
           const rect = card.getBoundingClientRect();
           card.style.setProperty("--mx", `${(e.clientX - rect.left).toFixed(1)}px`);
@@ -413,47 +440,7 @@
         }, { passive: true });
       });
     }
-
-    const counters = Array.from(document.querySelectorAll("[data-count-to]"));
-    if (!counters.length) return;
-    const renderFinal = el => {
-      const target = Number(el.dataset.countTo || 0);
-      const prefix = el.dataset.countPrefix || "";
-      const suffix = el.dataset.countSuffix || "";
-      const pad = Number(el.dataset.countPad || 0);
-      const formatted = pad > 0 ? String(target).padStart(pad, "0") : target.toLocaleString("es-VE");
-      el.textContent = `${prefix}${formatted}${suffix}`;
-    };
-    if (reduceMotion || !("IntersectionObserver" in window)) {
-      counters.forEach(renderFinal);
-      return;
-    }
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        const el = entry.target;
-        io.unobserve(el);
-        const target = Number(el.dataset.countTo || 0);
-        const prefix = el.dataset.countPrefix || "";
-        const suffix = el.dataset.countSuffix || "";
-        const pad = Number(el.dataset.countPad || 0);
-        const start = performance.now();
-        const duration = 680;
-        const step = now => {
-          const t = Math.min(1, (now - start) / duration);
-          const eased = 1 - Math.pow(1 - t, 3);
-          const val = Math.round(target * eased);
-          const formatted = pad > 0 ? String(val).padStart(pad, "0") : val.toLocaleString("es-VE");
-          el.textContent = `${prefix}${formatted}${suffix}`;
-          if (t < 1) requestAnimationFrame(step);
-          else renderFinal(el);
-        };
-        requestAnimationFrame(step);
-      });
-    }, { threshold: 0.25 });
-    counters.forEach(el => io.observe(el));
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initBtvMicroMotion);
   else initBtvMicroMotion();
-
 })();

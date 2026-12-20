@@ -577,12 +577,15 @@ def sync_tiktok() -> None:
     state = json.loads(m.group(1))
     raw_videos = []
     followers = None
+    likes = None
 
     def walk(obj):
-        nonlocal followers
+        nonlocal followers, likes
         if isinstance(obj, dict):
             if "followerCount" in obj and followers is None:
                 followers = obj.get("followerCount")
+            if "heartCount" in obj and likes is None:
+                likes = obj.get("heartCount")
             if "id" in obj and "desc" in obj and ("originCoverUrl" in obj or "coverUrl" in obj):
                 vid_id = str(obj["id"])
                 if vid_id.isdigit() and len(vid_id) >= 18:
@@ -638,15 +641,15 @@ def sync_tiktok() -> None:
 
     payload = {
         "handle": handle,
-        "followers": fmt_n(followers) or "46.9K",
+        "followers": fmt_n(followers) or "47.7K",
+        "likes": fmt_n(likes) or "486.8K",
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "clips": clips,
     }
     with open(os.path.join(DATA_DIR, "tiktok.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"Synced {len(clips)} newest TikToks -> assets/data/tiktok.json")
+    print(f"Synced {len(clips)} newest TikToks ({payload['followers']} followers, {payload['likes']} likes) -> assets/data/tiktok.json")
 
 
 if __name__ == "__main__":
-    sync_sports()
     sync_tiktok()
