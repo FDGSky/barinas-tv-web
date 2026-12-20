@@ -3212,7 +3212,7 @@ h1, h2, h3, .hero-title, .sec-title, .sub-title, .bento-title, .btv-kpi-num, .mq
   line-height: 1.4;
 }
 .plan-list {
-  margin: 0 0 24px;
+  margin: 0;
   padding: 0;
   list-style: none;
   display: flex;
@@ -3234,15 +3234,6 @@ h1, h2, h3, .hero-title, .sec-title, .sub-title, .bento-title, .btv-kpi-num, .mq
   flex-shrink: 0;
   margin-top: 3px;
   color: #4ADE80;
-}
-.plan-foot {
-  margin: auto 0 0;
-  padding-top: 16px;
-  border-top: 1px solid var(--glass-border);
-  font-size: 12.5px;
-  line-height: 1.45;
-  color: var(--muted);
-  text-align: center;
 }
 
 /* Client Showcase Directory (#marcas) */

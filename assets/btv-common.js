@@ -4,6 +4,7 @@
   // Ejemplo WhatsApp: "584140000000" (solo dígitos con código de país). Si está vacío, prepara y copia el mensaje para @antoniomezabarinastv.
   window.BTV_NOTIFY_EMAIL = window.BTV_NOTIFY_EMAIL || "";
   window.BTV_WHATSAPP = window.BTV_WHATSAPP || "";
+  window.BTV_CALENDLY_URL = window.BTV_CALENDLY_URL || ""; // Ej. "https://calendly.com/antoniobarinastv/pauta"
   const ANTONIO_IG_HANDLE = "@antoniomezabarinastv";
   const ANTONIO_IG_URL = "https://www.instagram.com/antoniomezabarinastv/";
 
