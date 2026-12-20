@@ -1,4 +1,4 @@
-/* Antonio Barinas TV — Shared Interactive Behavior (VET Clock, Accessible Drawer, Legal Modals, Pauta Form, Cookies) */
+/* Antonio Barinas TV — Shared Interactive Behavior (Accessible Drawer, Legal Modals, Pauta Form, Cookies) */
 (function () {
   // Configura aquí el WhatsApp o correo comercial de José Antonio Meza ("Antonio Barinas TV")
   // Ejemplo WhatsApp: "584140000000" (solo dígitos con código de país). Si está vacío, prepara y copia el mensaje para @antoniomezabarinastv.
@@ -6,28 +6,6 @@
   window.BTV_WHATSAPP = window.BTV_WHATSAPP || "";
   const ANTONIO_IG_HANDLE = "@antoniomezabarinastv";
   const ANTONIO_IG_URL = "https://www.instagram.com/antoniomezabarinastv/";
-
-  // Live VET Clock (Venezuela — 24h format matching navbar capsule + smartphone status bar)
-  function tickClock() {
-    const els = document.querySelectorAll("[data-vet-clock]");
-    const hmEls = document.querySelectorAll("[data-vet-hm]");
-    if (!els.length && !hmEls.length) return;
-    let hm = "19:15";
-    let txt = "BARINAS VET";
-    try {
-      hm = new Intl.DateTimeFormat("es-VE", {
-        timeZone: "America/Caracas",
-        hour: "2-digit",
-        minute: "2-digit",
-        hour12: false
-      }).format(new Date());
-      txt = `${hm} VET`;
-    } catch (_) {}
-    els.forEach(el => { el.textContent = txt; });
-    hmEls.forEach(el => { el.textContent = hm; });
-  }
-  tickClock();
-  setInterval(tickClock, 15000);
 
   const hdr = document.getElementById("btv-header");
   if (hdr) {
@@ -173,15 +151,6 @@
       if (legalModal && legalModal.classList.contains("open")) closeLegal();
     }
   });
-
-  // Reserve bold width on tabs so selecting an active pill causes 0px layout shift
-  function initZeroShiftTabs(root) {
-    (root || document).querySelectorAll(".filter-pill, .tt-mode-tab").forEach(el => {
-      if (!el.dataset.text) el.dataset.text = (el.textContent || "").trim();
-    });
-  }
-  initZeroShiftTabs(document);
-  window.btvInitZeroShiftTabs = initZeroShiftTabs;
 
   // Format card -> preselect exact option in commercial form and scroll smoothly
   document.querySelectorAll("[data-select-format]").forEach(btn => {

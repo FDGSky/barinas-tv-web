@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./assets/btv.css?v=20261220b" />
+  <link rel="stylesheet" href="./assets/btv.css?v=20261220c" />
 </head>
 <body>
   <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
@@ -48,17 +48,14 @@
 
       <nav class="nav-pill" aria-label="Navegación principal">
         <a href="./index.html">Inicio</a>
-        <a href="./index.html#formatos">Pautas</a>
         <a href="./index.html#tiktok-clips">TikTok</a>
+        <a href="./index.html#formatos">Planes</a>
         <a href="./index.html#marcas">Marcas</a>
         <a href="./anunciate.html" aria-current="page">Media Kit</a>
       </nav>
 
       <div class="nav-right">
-        <div class="live-capsule">
-          <span class="vet-clock" data-vet-clock aria-label="Hora local de Barinas, Venezuela">VET</span>
-          <a href="#cotizar" class="btn-live-nav"><span>Cotizar Pauta</span></a>
-        </div>
+        <a href="#cotizar" class="btn-live-nav">Cotizar Pauta</a>
         <button type="button" id="menu-open" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="btv-drawer">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
@@ -77,13 +74,13 @@
     </div>
     <nav class="drawer-nav" aria-label="Menú móvil">
       <a href="./index.html">Inicio</a>
-      <a href="./index.html#formatos">Planes de Pauta</a>
       <a href="./index.html#tiktok-clips">Trabajo Reciente</a>
+      <a href="./index.html#formatos">Planes de Pauta</a>
       <a href="./index.html#marcas">Marcas Aliadas</a>
       <a href="./anunciate.html" aria-current="page">Media Kit</a>
     </nav>
     <a href="#cotizar" class="btn btn-white" style="width:100%">Cotizar mi pauta →</a>
-    <div class="drawer-clock"><span data-vet-clock>VET</span> · Barinas, Venezuela</div>
+    <div class="drawer-clock">Barinas, Venezuela · @antoniomezabarinastv</div>
   </aside>
 
   <main id="contenido">
@@ -238,8 +235,8 @@
           <p class="f-h">Navegación</p>
           <ul class="f-ul">
             <li><a href="./index.html">Inicio</a></li>
-            <li><a href="./index.html#formatos">Planes de Pauta</a></li>
             <li><a href="./index.html#tiktok-clips">Trabajo Reciente</a></li>
+            <li><a href="./index.html#formatos">Planes de Pauta</a></li>
             <li><a href="./index.html#marcas">Marcas Aliadas</a></li>
             <li><a href="./anunciate.html">Media Kit</a></li>
           </ul>
@@ -284,7 +281,7 @@
     </div>
   </div>
 
-  <script src="./assets/btv-common.js?v=20261220b"></script>
+  <script src="./assets/btv-common.js?v=20261220c"></script>
   <script>
     fetch("./assets/data/tiktok.json?v=" + Math.floor(Date.now() / 3600000))
       .then(r => (r.ok ? r.json() : null))

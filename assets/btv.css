@@ -2413,26 +2413,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
   transform: translateX(1.5px);
 }
 
-/* 3. Zero-layout-shift bold tabs (reserve bold width in grid-area 1/1) */
+/* 3. Strict optical & geometric centering for all pill buttons and tabs */
 .filter-pill,
 .day-tab,
 .tt-mode-tab,
 .nat-subpill {
-  display: inline-grid;
-  place-items: center;
-}
-.filter-pill::after,
-.day-tab::after,
-.tt-mode-tab::after,
-.nat-subpill::after {
-  content: attr(data-text);
-  font-weight: 700;
-  height: 0;
-  overflow: hidden;
-  visibility: hidden;
-  pointer-events: none;
-  user-select: none;
-  grid-area: 1 / 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1;
 }
 
 /* 4. 8px/4px spacing scale discipline + mobile safe-area */
@@ -3016,21 +3006,67 @@ h1, h2, h3, .hero-title, .sec-title, .sub-title, .bento-title, .btv-kpi-num, .mq
   color: #FFFFFF;
   text-decoration-color: #FFFFFF;
 }
-/* Clean navbar CTA pill (crisp border, zero neon halo) */
-.btn-live-nav {
-  min-height: 38px;
+/* Clean navbar CTA pill + exact geometric centering across all buttons/pills */
+.nav-pill a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
   padding: 0 16px;
-  background: rgba(255, 255, 255, 0.10);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  line-height: 1;
+  text-align: center;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.15;
+}
+.btn-live-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 20px;
+  line-height: 1;
+  text-align: center;
+  background: rgba(24, 25, 31, 0.84);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid var(--glass-border-strong);
   color: #FFFFFF;
   text-decoration: none;
-  box-shadow: none;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42), var(--specular);
 }
 .btn-live-nav:hover {
   background: #FFFFFF;
   color: #090A0D;
   border-color: #FFFFFF;
   box-shadow: none;
+}
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 40px;
+  padding: 0 18px;
+  line-height: 1;
+  font-weight: 600;
+}
+.filter-pill[aria-selected="true"] {
+  font-weight: 600;
+}
+.modal-close,
+.rail-arrow,
+.btv-cookie-actions button,
+.footer-cookie-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1;
 }
 /* Remove decorative gradient wash on sub-hero */
 .sub-hero-btv {
@@ -3039,16 +3075,6 @@ h1, h2, h3, .hero-title, .sec-title, .sub-title, .bento-title, .btv-kpi-num, .mq
 }
 
 /* ===== ANTONIO BARINAS TV · PAUTAS & MEDIA KIT SYSTEM (STRICT 8PX SCALE) ===== */
-.hero-eyebrow {
-  display: block;
-  margin: 0 0 16px;
-  font-family: var(--font-display);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.74);
-}
 .hero-dock.hero-dock-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
@@ -3061,20 +3087,31 @@ h1, h2, h3, .hero-title, .sec-title, .sub-title, .bento-title, .btv-kpi-num, .mq
   gap: 4px;
 }
 .tt-mode-tab {
-  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 36px;
   padding: 0 16px;
+  line-height: 1;
+  font-weight: 600;
+}
+.tt-mode-tab[aria-selected="true"] {
+  font-weight: 600;
 }
 .tt-head-actions .btn {
-  min-height: 44px;
-  padding: 0 16px;
+  min-height: 46px;
+  padding: 0 18px;
 }
 @media (pointer: coarse) {
   .tt-mode-tab,
+  .filter-pill,
   .footer-cookie-btn,
   .consent-box .inline-link {
     min-height: 44px;
     display: inline-flex;
     align-items: center;
+    justify-content: center;
   }
 }
 .reel-top-badge {
@@ -3361,7 +3398,8 @@ h1, h2, h3, .hero-title, .sec-title, .sub-title, .bento-title, .btv-kpi-num, .mq
   }
 }
 @media (max-width: 640px) {
-  .btv-header .live-capsule {
+  .btv-header .live-capsule,
+  .btv-header .btn-live-nav {
     display: none;
   }
   .nav-row {
